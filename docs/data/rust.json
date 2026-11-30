@@ -34,19 +34,6 @@
   "model": "claude-opus-5-5",
   "date": "2026-10-12"
  },
- "ka_3529471675": {
-  "sills_photo": 6,
-  "sills": 1,
-  "arches": 0,
-  "other": 2,
-  "chassis": "W124",
-  "note": "W124 260E; binnenkant deur toont roestplekken, dorpel lijkt redelijk, wielkasten niet zichtbaar roestig.",
-  "photos": 10,
-  "key": "a037ba6a87d4",
-  "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-10-12"
- },
  "ka_3519407178": {
   "sills_photo": 7,
   "sills": 0,
@@ -692,5 +679,18 @@
   "v": 3,
   "model": "claude-opus-5-5",
   "date": "2026-11-28"
+ },
+ "ka_3584635909": {
+  "sills_photo": 6,
+  "sills": 1,
+  "arches": 1,
+  "other": 2,
+  "chassis": "W124",
+  "note": "W124 lange limousine (V124); dorpel licht verweerd, deukjes en lakschade, motorkap met plekjes.",
+  "photos": 11,
+  "key": "f914321f1c4b",
+  "v": 3,
+  "model": "claude-opus-5-5",
+  "date": "2026-11-30"
  }
 }
