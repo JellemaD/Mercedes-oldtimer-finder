@@ -86,15 +86,6 @@
   "model": "claude-opus-5-5",
   "date": "2026-10-12"
  },
- "ka_3502760063": {
-  "sills": null,
-  "other": 2,
-  "note": "Wielkast achter in primer gerepareerd, ruitsponning roestig, dorpels grotendeels verborgen door bekleding.",
-  "photos": 1,
-  "key": "ef2b2120b382",
-  "model": "claude-opus-5-5",
-  "date": "2026-10-12"
- },
  "ka_3491098127": {
   "sills_photo": 7,
   "sills": 1,
@@ -247,19 +238,6 @@
   "note": "W124 250D, dorpels op afstand redelijk schoon; kleine plekjes bij wielkast en tankklep.",
   "photos": 10,
   "key": "9a67569df231",
-  "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-10-12"
- },
- "as24_it_96f7051e-1aae-45e3-9a33-7c1a906b4ecf": {
-  "sills_photo": 3,
-  "sills": 0,
-  "arches": 0,
-  "other": 0,
-  "chassis": "ander",
-  "note": "Dit is een W126 S-klasse; dorpel op foto 3 lijkt schoon, geen roest zichtbaar.",
-  "photos": 6,
-  "key": "e895e2bfe7db",
   "v": 3,
   "model": "claude-opus-5-5",
   "date": "2026-10-12"
