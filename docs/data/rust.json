@@ -657,5 +657,31 @@
   "v": 3,
   "model": "claude-opus-5-5",
   "date": "2026-12-09"
+ },
+ "mp_m2470449476": {
+  "sills_photo": 1,
+  "sills": 1,
+  "arches": 1,
+  "other": 1,
+  "chassis": "W124",
+  "note": "W124 sedan, verwaarloosd; dorpels halfdichtbij zichtbaar, lichte roestplekjes vermoedelijk bij wielkasten en dorpels.",
+  "photos": 1,
+  "key": "e23cc3c03d14",
+  "v": 3,
+  "model": "claude-opus-5-5",
+  "date": "2026-12-14"
+ },
+ "mp_m2476979699": {
+  "sills_photo": 2,
+  "sills": 0,
+  "arches": 0,
+  "other": 0,
+  "chassis": "W124",
+  "note": "Nette 260E W124; dorpels op zijfoto zichtbaar zonder duidelijke roest, wielkasten schoon.",
+  "photos": 4,
+  "key": "510e44ed3ee9",
+  "v": 3,
+  "model": "claude-opus-5-5",
+  "date": "2026-12-14"
  }
 }
