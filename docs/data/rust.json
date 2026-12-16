@@ -73,19 +73,6 @@
   "model": "claude-opus-5-5",
   "date": "2026-10-12"
  },
- "cn_71425992": {
-  "sills_photo": 3,
-  "sills": 0,
-  "arches": 0,
-  "other": 0,
-  "chassis": "W201",
-  "note": "Mercedes 190E 2.6, dorpels op foto 3 en 9 redelijk zichtbaar, geen roest gezien.",
-  "photos": 10,
-  "key": "316e79d0a0a0",
-  "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-10-12"
- },
  "ka_3491098127": {
   "sills_photo": 7,
   "sills": 1,
@@ -109,19 +96,6 @@
   "photos": 4,
   "key": "b70ae5359f5a",
   "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-10-12"
- },
- "as24_de_382aea43-df33-4af9-8524-082ff4366450": {
-  "sills_photo": 0,
-  "sills": null,
-  "arches": 0,
-  "other": 0,
-  "chassis": "W123",
-  "note": "W123 sedan, dorpels niet van dichtbij te zien; geen zichtbare roest.",
-  "photos": 4,
-  "key": "eab8ab333493",
-  "v": 2,
   "model": "claude-opus-5-5",
   "date": "2026-10-12"
  },
@@ -264,32 +238,6 @@
   "note": "W124 sedan, dorpels deels zichtbaar zonder duidelijke roest; krassen en lichte vlekjes op lak.",
   "photos": 4,
   "key": "f7a092855777",
-  "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-11-10"
- },
- "ka_3564682921": {
-  "sills_photo": 3,
-  "sills": 0,
-  "arches": 0,
-  "other": 1,
-  "chassis": "W124",
-  "note": "W124 coupé, dorpels lijken schoon; linkervoorspatbord in primer, mogelijk gerepareerd.",
-  "photos": 15,
-  "key": "c6e463146377",
-  "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-11-10"
- },
- "olx_674975006": {
-  "sills_photo": 0,
-  "sills": null,
-  "arches": 0,
-  "other": 0,
-  "chassis": "W124",
-  "note": "Gele W124 taxi oogt schoon; dorpels nergens van dichtbij te zien, zitten achter zijbeplating.",
-  "photos": 5,
-  "key": "f09673c3c512",
   "v": 3,
   "model": "claude-opus-5-5",
   "date": "2026-11-10"
@@ -683,5 +631,31 @@
   "v": 3,
   "model": "claude-opus-5-5",
   "date": "2026-12-14"
+ },
+ "mp_m2476622258": {
+  "sills_photo": 2,
+  "sills": 1,
+  "arches": 1,
+  "other": 1,
+  "chassis": "W124",
+  "note": "Verweerde lak; mogelijk kleine roestplekjes bij wielkasten en onderkant deuren, niet scherp te zien.",
+  "photos": 4,
+  "key": "6d915d2eeb18",
+  "v": 3,
+  "model": "claude-opus-5-5",
+  "date": "2026-12-16"
+ },
+ "ka_3599566221": {
+  "sills_photo": 8,
+  "sills": 0,
+  "arches": 0,
+  "other": 0,
+  "chassis": "W124",
+  "note": "Nette W124; dorpel op foto 8 zichtbaar zonder roest, carrosserie oogt schoon.",
+  "photos": 11,
+  "key": "49f3696cb672",
+  "v": 3,
+  "model": "claude-opus-5-5",
+  "date": "2026-12-16"
  }
 }
