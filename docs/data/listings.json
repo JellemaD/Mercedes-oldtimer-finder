@@ -28,8 +28,8 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "marktplaats",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -96,8 +96,8 @@
    "opknapper/sloop"
   ],
   "source_module": "autoscout24",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -163,12 +163,17 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
-  "also_on": [],
+  "also_on": [
+   {
+    "source": "AutoScout24",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-230-e-aus-2-hand-erst-126000-km-shd-h-kennzeich-benzin-weiss-cat_ma47gr202535-0b481c92-d00f-426f-936d-9f965bae6c7b"
+   }
+  ],
   "trip": {
    "fuel": "benzine",
    "l100": 10.5,
@@ -193,10 +198,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.7,
-   "prijs": 3.5,
+   "prijs": 3.7,
    "bouwjaar": 5.4
   },
-  "score": 61.0,
+  "score": 61.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -230,8 +235,8 @@
   ],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -260,10 +265,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 6.2,
-   "prijs": 4.3,
+   "prijs": 4.5,
    "bouwjaar": 6.0
   },
-  "score": 64.5,
+  "score": 64.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -294,8 +299,8 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -324,10 +329,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 8.7,
-   "prijs": 3.5,
+   "prijs": 3.7,
    "bouwjaar": 4.2
   },
-  "score": 60.8,
+  "score": 61.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -358,8 +363,8 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -388,10 +393,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 0.2,
+   "prijs": 0.4,
    "bouwjaar": 6.0
   },
-  "score": 57.8,
+  "score": 58.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -422,8 +427,8 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -488,8 +493,8 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -554,8 +559,8 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -584,10 +589,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.2,
-   "prijs": 4.2,
+   "prijs": 4.3,
    "bouwjaar": 3.6
   },
-  "score": 54.8,
+  "score": 54.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -618,8 +623,8 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "first_seen": "2026-12-16",
   "price_prev": null,
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
@@ -648,10 +653,234 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.3,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 6.0
   },
-  "score": 60.2,
+  "score": 60.3,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "as24_de_951a186f-20e5-4375-8882-ebf16fb83f92",
+  "source": "AutoScout24",
+  "country": "DE",
+  "url": "https://www.autoscout24.de/angebote/mercedes-benz-190-e-2-3-16-ruef-1hd-dt-fzg-lorinser-orig-zusta-benzin-schwarz-cat_ma47gr1846ge628va3182mt2713tr480493-951a186f-20e5-4375-8882-ebf16fb83f92",
+  "title": "Mercedes-Benz 190 E 2.3-16 RÜF |1Hd|DT.FZG|LORINSER|ORIG.ZUSTA",
+  "price": 48990,
+  "year": 1987,
+  "mileage": 76028,
+  "location": "86551 Aichach",
+  "image": "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_161338c5-e5c0-40a4-828b-cfaeef037ea7.jpg/250x188.webp",
+  "images": [
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_161338c5-e5c0-40a4-828b-cfaeef037ea7.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_4a42bf61-db86-4fd4-88ba-823e04fd5113.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_1b885094-e5e0-4651-ab4c-9c9c7e51626d.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_3ba88838-f5d8-4921-b805-7603d0a05551.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_ccba359c-f211-44dc-9e7a-2d00b9379341.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_1e3a06eb-02e4-4102-9240-9322393187bc.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_25b26f6a-df5f-445e-bfc3-b677f6058481.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_c4a4f91f-7332-4cb3-af73-364ee88afd10.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_934c69e9-96f7-425a-add1-d81c17210bfd.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_e69f769e-17c7-4731-a7f6-38b0f3bc0d7d.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_633f436c-8853-4812-b894-be19d940458b.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_cd70d037-7f72-4c3e-935c-8690d8bcf469.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_5b1e51a8-c84e-41ef-8ee4-efbe11db0bbe.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_7161dea2-5bc5-4225-bb6d-9e2f0336d324.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_d2752b37-0318-409d-a04d-242230d894d1.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/951a186f-20e5-4375-8882-ebf16fb83f92_5418d02c-964c-45eb-a7a8-574e5c559610.jpg/250x188.webp"
+  ],
+  "series": "W201",
+  "model": "190E 2.3-16",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 0,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "autoscout24",
+  "first_seen": "2026-12-16",
+  "price_prev": null,
+  "last_seen": "2026-12-16",
+  "active": true,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 10.5,
+   "toll": {
+    "km": 732,
+    "fuel_cost": 169,
+    "toll": 0,
+    "cost": 169,
+    "hours": 7.7
+   },
+   "free": {
+    "km": 732,
+    "fuel_cost": 169,
+    "toll": 0,
+    "cost": 169,
+    "hours": 7.7
+   }
+  },
+  "trip_cost": 169,
+  "punten": {
+   "roest": 24.0,
+   "motor": 5.4,
+   "staat": 6.0,
+   "km": 9.4,
+   "prijs": 0.0,
+   "bouwjaar": 6.0
+  },
+  "score": 50.8,
+  "ai_reject": false,
+  "let_op": [
+   "16V Cosworth: niet geschikt voor LPG"
+  ],
+  "rust": null
+ },
+ {
+  "id": "as24_de_0b481c92-d00f-426f-936d-9f965bae6c7b",
+  "source": "AutoScout24",
+  "country": "DE",
+  "url": "https://www.autoscout24.de/angebote/mercedes-benz-230-e-aus-2-hand-erst-126000-km-shd-h-kennzeich-benzin-weiss-cat_ma47gr202535-0b481c92-d00f-426f-936d-9f965bae6c7b",
+  "title": "Mercedes-Benz 230 E aus 2. Hand erst 126000 km SHD*H-Kennzeich",
+  "price": 7998,
+  "year": 1986,
+  "mileage": 126800,
+  "location": "88339 Bad-Waldsee",
+  "image": "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_55516f65-4d7a-415a-9019-597d80786c4c.jpg/250x188.webp",
+  "images": [
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_55516f65-4d7a-415a-9019-597d80786c4c.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_87938080-4a5c-497c-aa14-68bad82577fc.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_7ef32617-db58-4213-ba3d-6ed6e5977a02.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_22cd878a-87b6-4c9e-81e9-b5f096069970.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_1f6a7813-123f-457b-9de2-39578ebcef74.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_d6b4f245-9c1d-4a1c-8ddc-dd56372e10c1.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_fb8d4ddd-d9c1-4e17-ae86-c46c69348925.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_031853e3-7887-4fa9-9d83-eefa6bd5058c.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_72cabcd6-5576-4f57-bfe7-6df66e52224c.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_a8179796-38ae-4784-9e07-ea9480945daa.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_ebd29c7d-00ad-4bc2-b669-e60e55be19be.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_87b2a0ae-798f-49a7-9e07-4d9b0a18d966.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_949fc131-bce6-4178-8059-655baf0806b8.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_0de952b7-7f67-40e4-b49e-e1ee408c0efb.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_5ab689fb-2442-4770-b034-12a3446ce440.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/0b481c92-d00f-426f-936d-9f965bae6c7b_3bbaa2b2-7c72-4de7-b4bd-8622fd2761dc.jpg/250x188.webp"
+  ],
+  "series": "W124",
+  "model": "230E",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 2,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "autoscout24",
+  "first_seen": "2026-12-16",
+  "price_prev": null,
+  "last_seen": "2026-12-16",
+  "active": true,
+  "dup_of": "ka_3599792040",
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 10.5,
+   "toll": {
+    "km": 713,
+    "fuel_cost": 165,
+    "toll": 0,
+    "cost": 165,
+    "hours": 7.5
+   },
+   "free": {
+    "km": 713,
+    "fuel_cost": 165,
+    "toll": 0,
+    "cost": 165,
+    "hours": 7.5
+   }
+  },
+  "trip_cost": 165,
+  "punten": {
+   "roest": 24.0,
+   "motor": 14.4,
+   "staat": 6.0,
+   "km": 7.7,
+   "prijs": 3.7,
+   "bouwjaar": 5.4
+  },
+  "score": 61.2,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "ka_3600641080",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-e-260/3600641080-216-3918",
+  "title": "Mercedes-Benz E 260",
+  "price": 5499,
+  "year": 1987,
+  "mileage": 150000,
+  "location": "04442 Zwenkau",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f472617f-e68a-49b5-92b2-0410d6687415?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f472617f-e68a-49b5-92b2-0410d6687415?rule=$_59.AUTO"
+  ],
+  "series": "W124",
+  "model": "260E",
+  "fuel": "benzine",
+  "cyl": 6,
+  "lpg_score": 3,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "first_seen": "2026-12-16",
+  "price_prev": null,
+  "last_seen": "2026-12-16",
+  "active": true,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 11.5,
+   "toll": {
+    "km": 619,
+    "fuel_cost": 157,
+    "toll": 0,
+    "cost": 157,
+    "hours": 6.5
+   },
+   "free": {
+    "km": 619,
+    "fuel_cost": 157,
+    "toll": 0,
+    "cost": 157,
+    "hours": 6.5
+   }
+  },
+  "trip_cost": 157,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 6.0,
+   "km": 6.9,
+   "prijs": 5.7,
+   "bouwjaar": 6.0
+  },
+  "score": 66.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -794,10 +1023,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 5.2,
-   "prijs": 8.6,
+   "prijs": 8.3,
    "bouwjaar": 6.0
   },
-  "score": 85.6,
+  "score": 85.3,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -1004,10 +1233,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.9,
-   "prijs": 5.0,
+   "prijs": 5.2,
    "bouwjaar": 6.0
   },
-  "score": 62.3,
+  "score": 62.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -1093,9 +1322,9 @@
   "year": 1986,
   "mileage": 208899,
   "location": "IJsselstein",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d394eeaa-5cb0-467c-83ac-94cd425db760?rule=ecg_mp_eps$_82.jpg",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/83e01387-a3f3-4a0f-ba37-dc87ff6cd034?rule=ecg_mp_eps$_82.jpg",
   "images": [
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d394eeaa-5cb0-467c-83ac-94cd425db760?rule=ecg_mp_eps$_82.jpg",
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/83e01387-a3f3-4a0f-ba37-dc87ff6cd034?rule=ecg_mp_eps$_82.jpg",
    "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/42d3ecef-fdec-48ef-8dd8-b19be3b41d75?rule=ecg_mp_eps$_82.jpg",
    "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aff54c05-4c8b-418c-a243-bd89b0400f1b?rule=ecg_mp_eps$_82.jpg",
    "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/053a4979-a308-4887-87e4-48a88cefe1c0?rule=ecg_mp_eps$_82.jpg"
@@ -1224,10 +1453,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 0.0,
-   "prijs": 7.6,
+   "prijs": 7.7,
    "bouwjaar": 6.0
   },
-  "score": 61.6,
+  "score": 61.7,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -1366,10 +1595,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 0.0,
-   "prijs": 7.6,
+   "prijs": 7.7,
    "bouwjaar": 6.0
   },
-  "score": 61.6,
+  "score": 61.7,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -1432,10 +1661,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 9.0,
-   "prijs": 7.5,
+   "prijs": 7.6,
    "bouwjaar": 6.0
   },
-  "score": 66.9,
+  "score": 67.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -1498,10 +1727,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 0.0,
-   "prijs": 7.6,
+   "prijs": 7.7,
    "bouwjaar": 6.0
   },
-  "score": 59.8,
+  "score": 59.9,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -1564,10 +1793,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.6,
-   "prijs": 8.2,
+   "prijs": 8.1,
    "bouwjaar": 5.4
   },
-  "score": 65.2,
+  "score": 65.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -1630,10 +1859,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 6.9,
-   "prijs": 6.9,
+   "prijs": 7.1,
    "bouwjaar": 6.0
   },
-  "score": 66.0,
+  "score": 66.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -2154,10 +2383,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.6,
-   "prijs": 1.3,
+   "prijs": 1.4,
    "bouwjaar": 6.0
   },
-  "score": 56.7,
+  "score": 56.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -2499,10 +2728,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.4,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 4.8
   },
-  "score": 62.1,
+  "score": 62.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -2791,11 +3020,11 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 3.5,
-   "prijs": 6.3,
+   "prijs": 6.5,
    "bouwjaar": 5.4,
    "al op LPG": 3
   },
-  "score": 64.4,
+  "score": 64.6,
   "ai_reject": false,
   "let_op": [
    "LPG-installatie: keuring en tankdatum checken"
@@ -2926,10 +3155,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.4,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 4.8
   },
-  "score": 62.1,
+  "score": 62.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -3542,10 +3771,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.6,
-   "prijs": 3.9,
+   "prijs": 3.3,
    "bouwjaar": 6.0
   },
-  "score": 65.5,
+  "score": 64.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -3670,10 +3899,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 5.7,
+   "prijs": 5.8,
    "bouwjaar": 4.8
   },
-  "score": 59.2,
+  "score": 59.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -3734,10 +3963,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.8,
-   "prijs": 0.5,
+   "prijs": 0.6,
    "bouwjaar": 6.0
   },
-  "score": 55.1,
+  "score": 55.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -4009,10 +4238,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 3.6,
-   "prijs": 3.7,
+   "prijs": 3.9,
    "bouwjaar": 6.0
   },
-  "score": 57.7,
+  "score": 57.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -4076,10 +4305,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.0,
-   "prijs": 7.8,
+   "prijs": 7.9,
    "bouwjaar": 4.8
   },
-  "score": 57.4,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -4155,10 +4384,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.0,
-   "prijs": 5.4,
+   "prijs": 5.5,
    "bouwjaar": 6.0
   },
-  "score": 63.4,
+  "score": 63.5,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -4231,93 +4460,12 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 0.2,
+   "prijs": 0.4,
    "bouwjaar": 6.0
   },
-  "score": 57.8,
+  "score": 58.0,
   "ai_reject": false,
   "let_op": [],
-  "rust": null
- },
- {
-  "id": "as24_de_5cfd63e0-2434-454d-a6f2-2ab1f76db381",
-  "source": "AutoScout24",
-  "country": "DE",
-  "url": "https://www.autoscout24.de/angebote/mercedes-benz-190-e-2-3-16-ruef-1hd-dt-fzg-lorinser-orig-zusta-benzin-schwarz-cat_ma47gr1846ge628va3182mt2713tr480493-5cfd63e0-2434-454d-a6f2-2ab1f76db381",
-  "title": "Mercedes-Benz 190 E 2.3-16 RÜF |1Hd|DT.FZG|LORINSER|ORIG.ZUSTA",
-  "price": 48990,
-  "year": 1987,
-  "mileage": 76028,
-  "location": "86551 Aichach",
-  "image": "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_780938bd-3a49-4975-8454-56ae8743e3d1.jpg/250x188.webp",
-  "images": [
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_780938bd-3a49-4975-8454-56ae8743e3d1.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_9af06ffb-7009-443c-9a40-2694df5f99bf.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_342e3252-9f8b-4e2f-876c-f09a75576b3e.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_1a4030ba-80e3-4695-ae3d-40c9051d173d.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_88a287a0-dd36-4bc1-87ff-21b8517663e5.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_6421767e-6f28-427f-ba78-47a350ccb86f.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_0e7e7317-7ca8-41eb-9697-0474be8dd74b.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_f0a9ce5b-cba0-4b0a-aa0f-546dfb5ff26d.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_e2086833-969a-4576-aa0b-c7bbb8aa589d.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_621bdf24-bcd4-4906-90e9-2f9bc263ead6.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_fbe79a80-781e-4128-884a-61bdd1406955.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_bc565360-d05e-4775-8bf7-928b88e041a4.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_e3c4c160-99e0-4747-8f77-39499b51ca25.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_a11bf988-291a-417a-bcd2-3a69f0278a63.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_d81f81c3-29e0-4edc-932b-57cdfe8a1d50.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_67cd9416-fcce-4874-8c31-d34f940a98ff.jpg/250x188.webp"
-  ],
-  "series": "W201",
-  "model": "190E 2.3-16",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 0,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "handgeschakeld",
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "autoscout24",
-  "price_prev": null,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 10.5,
-   "toll": {
-    "km": 732,
-    "fuel_cost": 169,
-    "toll": 0,
-    "cost": 169,
-    "hours": 7.7
-   },
-   "free": {
-    "km": 732,
-    "fuel_cost": 169,
-    "toll": 0,
-    "cost": 169,
-    "hours": 7.7
-   }
-  },
-  "trip_cost": 169,
-  "punten": {
-   "roest": 24.0,
-   "motor": 5.4,
-   "staat": 6.0,
-   "km": 9.4,
-   "prijs": 0.0,
-   "bouwjaar": 6.0
-  },
-  "score": 50.8,
-  "ai_reject": false,
-  "let_op": [
-   "16V Cosworth: niet geschikt voor LPG"
-  ],
   "rust": null
  },
  {
@@ -4451,10 +4599,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 0.2,
+   "prijs": 0.4,
    "bouwjaar": 6.0
   },
-  "score": 57.8,
+  "score": 58.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -4649,10 +4797,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.1,
-   "prijs": 4.7,
+   "prijs": 4.8,
    "bouwjaar": 6.0
   },
-  "score": 55.6,
+  "score": 55.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -4850,10 +4998,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.2,
-   "prijs": 3.7,
+   "prijs": 3.9,
    "bouwjaar": 5.4
   },
-  "score": 59.7,
+  "score": 59.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -4984,10 +5132,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 7.5,
+   "prijs": 7.6,
    "bouwjaar": 3.6
   },
-  "score": 57.4,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5051,10 +5199,10 @@
    "motor": 18.0,
    "staat": 9.6,
    "km": 5.4,
-   "prijs": 4.1,
+   "prijs": 4.0,
    "bouwjaar": 5.4
   },
-  "score": 66.5,
+  "score": 66.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5117,10 +5265,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 8.3,
-   "prijs": 7.6,
+   "prijs": 7.8,
    "bouwjaar": 6.0
   },
-  "score": 68.1,
+  "score": 68.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5183,10 +5331,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 7.6,
-   "prijs": 5.5,
+   "prijs": 5.6,
    "bouwjaar": 6.0
   },
-  "score": 68.9,
+  "score": 69.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5318,10 +5466,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 0.9,
-   "prijs": 6.9,
+   "prijs": 7.0,
    "bouwjaar": 6.0
   },
-  "score": 54.6,
+  "score": 54.7,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -5520,10 +5668,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 6.0,
+   "prijs": 5.9,
    "bouwjaar": 4.8
   },
-  "score": 64.3,
+  "score": 64.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5661,10 +5809,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 2.1,
-   "prijs": 4.8,
+   "prijs": 4.9,
    "bouwjaar": 5.4
   },
-  "score": 53.1,
+  "score": 53.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5807,10 +5955,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 2.1,
-   "prijs": 4.8,
+   "prijs": 4.9,
    "bouwjaar": 5.4
   },
-  "score": 53.1,
+  "score": 53.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5960,10 +6108,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.3,
-   "prijs": 5.1,
+   "prijs": 4.6,
    "bouwjaar": 6.0
   },
-  "score": 64.4,
+  "score": 63.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5974,7 +6122,7 @@
   "country": "DE",
   "url": "https://www.autoscout24.de/angebote/mercedes-benz-190-e-oldtimer-benzin-weiss-cat_ma47gr1846ge628va3182mt2713tr480493-3cbbe257-998f-480f-8be8-8ef0da86fc71",
   "title": "Mercedes-Benz 190 E Oldtimer",
-  "price": 10550,
+  "price": 7950,
   "year": 1986,
   "mileage": 226549,
   "location": "40789 Monheim",
@@ -6009,11 +6157,11 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "autoscout24",
-  "price_prev": null,
+  "price_prev": 10550,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-16",
   "active": true,
-  "dup_of": null,
+  "dup_of": "ka_3592733122",
   "also_on": [],
   "trip": {
    "fuel": "benzine",
@@ -6039,10 +6187,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.2,
-   "prijs": 0.0,
+   "prijs": 3.5,
    "bouwjaar": 5.4
   },
-  "score": 50.4,
+  "score": 53.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6103,10 +6251,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.4,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 4.2
   },
-  "score": 65.5,
+  "score": 65.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6167,10 +6315,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.2,
-   "prijs": 2.7,
+   "prijs": 2.8,
    "bouwjaar": 6.0
   },
-  "score": 58.9,
+  "score": 59.0,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -6238,10 +6386,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 0.2,
+   "prijs": 0.4,
    "bouwjaar": 6.0
   },
-  "score": 57.8,
+  "score": 58.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6302,10 +6450,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.7,
-   "prijs": 7.7,
+   "prijs": 7.8,
    "bouwjaar": 4.8
   },
-  "score": 60.0,
+  "score": 60.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6366,10 +6514,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.4,
-   "prijs": 7.0,
+   "prijs": 7.1,
    "bouwjaar": 4.2
   },
-  "score": 60.4,
+  "score": 60.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6505,10 +6653,10 @@
    "motor": 10.8,
    "staat": 9.6,
    "km": 6.4,
-   "prijs": 2.6,
+   "prijs": 2.7,
    "bouwjaar": 4.2
   },
-  "score": 57.6,
+  "score": 57.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6721,10 +6869,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 2.2,
-   "prijs": 2.7,
+   "prijs": 2.8,
    "bouwjaar": 6.0
   },
-  "score": 60.7,
+  "score": 60.8,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -6856,10 +7004,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 6.0,
-   "prijs": 8.3,
+   "prijs": 8.4,
    "bouwjaar": 6.0
   },
-  "score": 68.3,
+  "score": 68.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6923,10 +7071,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 6.0,
-   "prijs": 8.3,
+   "prijs": 8.4,
    "bouwjaar": 6.0
   },
-  "score": 68.3,
+  "score": 68.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -6989,10 +7137,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 3.6,
-   "prijs": 7.5,
+   "prijs": 7.6,
    "bouwjaar": 6.0
   },
-  "score": 59.7,
+  "score": 59.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -7120,10 +7268,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 0.4,
+   "prijs": 0.3,
    "bouwjaar": 5.4
   },
-  "score": 58.6,
+  "score": 58.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -7159,7 +7307,12 @@
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
-  "also_on": [],
+  "also_on": [
+   {
+    "source": "AutoScout24",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-190-e-oldtimer-benzin-weiss-cat_ma47gr1846ge628va3182mt2713tr480493-3cbbe257-998f-480f-8be8-8ef0da86fc71"
+   }
+  ],
   "trip": {
    "fuel": "benzine",
    "l100": 9.0,
@@ -7184,10 +7337,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.2,
-   "prijs": 3.4,
+   "prijs": 3.5,
    "bouwjaar": 5.4
   },
-  "score": 53.8,
+  "score": 53.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -7380,10 +7533,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 9.5,
-   "prijs": 1.2,
+   "prijs": 1.3,
    "bouwjaar": 5.4
   },
-  "score": 56.9,
+  "score": 57.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -7464,12 +7617,12 @@
   "year": 1985,
   "mileage": 230562,
   "location": "Joure",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c699b64c-ecdb-4c7f-b93c-1b6e611fa392?rule=ecg_mp_eps$_82.jpg",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fe6689e6-1e24-4e93-853f-3faa3e7641d6?rule=ecg_mp_eps$_82.jpg",
   "images": [
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c699b64c-ecdb-4c7f-b93c-1b6e611fa392?rule=ecg_mp_eps$_82.jpg",
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1252f4bd-0f5f-4560-a985-088cfb79322e?rule=ecg_mp_eps$_82.jpg",
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/79ec595e-20d5-42c4-8738-c1e69f824f73?rule=ecg_mp_eps$_82.jpg",
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/78781c21-f725-43c8-b257-9fbd3f767981?rule=ecg_mp_eps$_82.jpg"
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fe6689e6-1e24-4e93-853f-3faa3e7641d6?rule=ecg_mp_eps$_82.jpg",
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fc167c37-771e-4c90-a419-2b3a19b02ac8?rule=ecg_mp_eps$_82.jpg",
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0dd950cb-171f-478f-9ea9-87b277033987?rule=ecg_mp_eps$_82.jpg",
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/81ead5f0-639c-4395-9c5b-7d1bbb57e404?rule=ecg_mp_eps$_82.jpg"
   ],
   "series": "W124",
   "model": "230E",
@@ -7601,7 +7754,7 @@
   "country": "DE",
   "url": "https://www.autoscout24.de/angebote/mercedes-benz-230-te-124-t-modell-automatik-kombi-ahk-benzin-weiss-cat_ma47gr202535-99721ee0-a96a-452a-89eb-49b966ccce95",
   "title": "Mercedes-Benz 230 TE *124 T-Modell *Automatik*Kombi*AHK*",
-  "price": 19950,
+  "price": 14450,
   "year": 1987,
   "mileage": 99575,
   "location": "45476 Mülheim an der Ruhr",
@@ -7636,12 +7789,17 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "autoscout24",
-  "price_prev": null,
+  "price_prev": 19950,
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
-  "also_on": [],
+  "also_on": [
+   {
+    "source": "Kleinanzeigen",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-230-te-124-t-modell-automatik-kombi-ahk-/3590036923-216-1282"
+   }
+  ],
   "trip": {
    "fuel": "benzine",
    "l100": 10.5,
@@ -7745,10 +7903,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 2.3,
+   "prijs": 2.2,
    "bouwjaar": 5.4
   },
-  "score": 61.7,
+  "score": 61.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -7783,7 +7941,7 @@
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-16",
   "active": true,
-  "dup_of": null,
+  "dup_of": "as24_de_99721ee0-a96a-452a-89eb-49b966ccce95",
   "also_on": [],
   "trip": {
    "fuel": "benzine",
@@ -8001,10 +8159,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.2,
-   "prijs": 4.9,
+   "prijs": 5.0,
    "bouwjaar": 6.0
   },
-  "score": 55.9,
+  "score": 56.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -8468,10 +8626,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.5,
-   "prijs": 3.7,
+   "prijs": 3.9,
    "bouwjaar": 5.4
   },
-  "score": 58.0,
+  "score": 58.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -8670,10 +8828,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 7.7,
+   "prijs": 7.8,
    "bouwjaar": 4.8
   },
-  "score": 60.5,
+  "score": 60.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -8987,7 +9145,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": "cn_72121614",
   "also_on": [],
@@ -9149,10 +9307,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.1,
-   "prijs": 3.7,
+   "prijs": 3.9,
    "bouwjaar": 5.4
   },
-  "score": 60.6,
+  "score": 60.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -9294,10 +9452,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.8,
-   "prijs": 5.3,
+   "prijs": 4.8,
    "bouwjaar": 5.4
   },
-  "score": 64.5,
+  "score": 64.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -9655,10 +9813,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 1.5,
-   "prijs": 6.3,
+   "prijs": 6.5,
    "bouwjaar": 6.0
   },
-  "score": 60.0,
+  "score": 60.2,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -9913,10 +10071,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.8,
-   "prijs": 5.9,
+   "prijs": 6.0,
    "bouwjaar": 6.0
   },
-  "score": 59.5,
+  "score": 59.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -10045,27 +10203,30 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 7.7,
-   "prijs": 7.8,
+   "prijs": 7.9,
    "bouwjaar": 3.6
   },
-  "score": 61.7,
+  "score": 61.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
  },
  {
-  "id": "sv_8097777333",
-  "source": "Standvirtual",
-  "country": "PT",
-  "url": "https://www.standvirtual.com/carros/anuncio/mercedes-benz-w201-ver-d-2-5-ID8Q1rNP.html",
-  "title": "Mercedes-Benz W201 (1982-1993) 190 D 2.5",
-  "price": 7970,
-  "year": 1986,
-  "mileage": 363000,
-  "location": "Mafra, Lisboa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/vt8s9qgx936b3-STDVTLPT/image;s=640x480",
+  "id": "mp_m2472354770",
+  "source": "Marktplaats",
+  "country": "NL",
+  "url": "https://www.marktplaats.nl/v/auto-s/mercedes-benz/m2472354770-mercedes-benz-190-serie-2-5-d-automaat-1987-oldtimer",
+  "title": "Mercedes-Benz 190-serie 2.5 D Automaat 1987 Oldtimer",
+  "price": 11950,
+  "year": 1987,
+  "mileage": 168498,
+  "location": "Helmond",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ddc8c2e5-ba22-43ea-9a19-ebf100a9cbf8?rule=ecg_mp_eps$_82.jpg",
   "images": [
-   "https://ireland.apollo.olxcdn.com/v1/files/vt8s9qgx936b3-STDVTLPT/image;s=640x480"
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ddc8c2e5-ba22-43ea-9a19-ebf100a9cbf8?rule=ecg_mp_eps$_82.jpg",
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c964822b-dcc4-4014-bfd3-c35bd6c69c3e?rule=ecg_mp_eps$_82.jpg",
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2b3fef4e-5e90-433c-9afd-585d9f30070c?rule=ecg_mp_eps$_82.jpg",
+   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4241d217-99d7-4b47-8992-ba93da7963e3?rule=ecg_mp_eps$_82.jpg"
   ],
   "series": "W201",
   "model": "190D 2.5",
@@ -10075,48 +10236,46 @@
   "has_lpg": false,
   "year_known": true,
   "maybe_w123": false,
-  "gearbox": "handgeschakeld",
+  "gearbox": "automaat",
   "signals_good": [],
   "signals_bad": [],
-  "source_module": "standvirtual",
+  "source_module": "marktplaats",
   "price_prev": null,
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-16",
   "active": true,
-  "dup_of": "olx_673675602",
+  "dup_of": "as24_nl_121e8b4b-68d6-4bd9-9f24-a9130a3ea54e",
   "also_on": [],
   "trip": {
    "fuel": "diesel",
    "l100": 7.5,
    "toll": {
-    "km": 2317,
-    "fuel_cost": 417,
-    "toll": 130,
-    "cost": 547,
-    "hours": 24.4
+    "km": 101,
+    "fuel_cost": 18,
+    "toll": 0,
+    "cost": 18,
+    "hours": 1.1
    },
    "free": {
-    "km": 2664,
-    "fuel_cost": 480,
+    "km": 101,
+    "fuel_cost": 18,
     "toll": 0,
-    "cost": 480,
-    "hours": 41.0
+    "cost": 18,
+    "hours": 1.1
    }
   },
-  "trip_cost": 480,
+  "trip_cost": 18,
   "punten": {
    "roest": 24.0,
    "motor": 16.2,
    "staat": 6.0,
-   "km": 3.3,
-   "prijs": 5.0,
-   "bouwjaar": 5.4
+   "km": 8.0,
+   "prijs": 1.0,
+   "bouwjaar": 6.0
   },
-  "score": 59.9,
+  "score": 61.2,
   "ai_reject": false,
-  "let_op": [
-   "Hoge kilometerstand"
-  ],
+  "let_op": [],
   "rust": null
  },
  {
@@ -10439,10 +10598,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.7,
-   "prijs": 0.5,
+   "prijs": 0.6,
    "bouwjaar": 5.4
   },
-  "score": 53.4,
+  "score": 53.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -10569,10 +10728,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.1,
-   "prijs": 6.0,
+   "prijs": 6.1,
    "bouwjaar": 4.2
   },
-  "score": 58.1,
+  "score": 58.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -10700,10 +10859,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.1,
-   "prijs": 8.2,
+   "prijs": 8.4,
    "bouwjaar": 6.0
   },
-  "score": 65.7,
+  "score": 65.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -10764,10 +10923,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 3.1,
+   "prijs": 3.0,
    "bouwjaar": 5.4
   },
-  "score": 64.4,
+  "score": 64.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -10828,10 +10987,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 3.1,
+   "prijs": 3.0,
    "bouwjaar": 5.4
   },
-  "score": 64.4,
+  "score": 64.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -10932,7 +11091,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -10960,10 +11119,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.4,
-   "prijs": 7.6,
+   "prijs": 7.7,
    "bouwjaar": 4.2
   },
-  "score": 65.2,
+  "score": 65.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -11098,10 +11257,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.5,
-   "prijs": 1.3,
+   "prijs": 1.1,
    "bouwjaar": 6.0
   },
-  "score": 57.8,
+  "score": 57.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -11162,10 +11321,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.2,
-   "prijs": 8.2,
+   "prijs": 8.1,
    "bouwjaar": 5.4
   },
-  "score": 63.8,
+  "score": 63.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -11521,10 +11680,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.9,
-   "prijs": 8.7,
+   "prijs": 8.6,
    "bouwjaar": 6.0
   },
-  "score": 66.6,
+  "score": 66.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -11876,10 +12035,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.9,
-   "prijs": 3.9,
+   "prijs": 4.0,
    "bouwjaar": 5.4
   },
-  "score": 59.0,
+  "score": 59.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -11940,10 +12099,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 5.0,
-   "prijs": 3.3,
+   "prijs": 3.5,
    "bouwjaar": 5.4
   },
-  "score": 58.1,
+  "score": 58.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -12070,10 +12229,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.6,
-   "prijs": 7.8,
+   "prijs": 7.9,
    "bouwjaar": 4.8
   },
-  "score": 63.6,
+  "score": 63.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -12139,10 +12298,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 2.3,
+   "prijs": 2.2,
    "bouwjaar": 5.4
   },
-  "score": 61.7,
+  "score": 61.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -12404,10 +12563,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 7.2,
-   "prijs": 5.3,
+   "prijs": 5.4,
    "bouwjaar": 5.4
   },
-  "score": 60.5,
+  "score": 60.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -12468,10 +12627,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.2,
-   "prijs": 7.4,
+   "prijs": 7.5,
    "bouwjaar": 6.0
   },
-  "score": 60.4,
+  "score": 60.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -12535,10 +12694,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 5.1,
+   "prijs": 5.0,
    "bouwjaar": 4.8
   },
-  "score": 63.6,
+  "score": 63.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -12606,85 +12765,6 @@
    "bouwjaar": 4.2
   },
   "score": 50.4,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
-  "id": "as24_nl_e790b172-dc4c-4448-8130-256c4c4514fd",
-  "source": "AutoScout24",
-  "country": "NL",
-  "url": "https://www.autoscout24.nl/aanbod/mercedes-benz-230-te-online-auction-benzine-grijs-cat_ma47gr202535-e790b172-dc4c-4448-8130-256c4c4514fd",
-  "title": "Mercedes-Benz 230 TE - ONLINE AUCTION",
-  "price": 2000,
-  "year": 1987,
-  "mileage": 156626,
-  "location": "1422 AE UITHOORN",
-  "image": "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_bcbbb4bf-7473-44cc-ba17-2bcc7b4b7c15.jpg/250x188.webp",
-  "images": [
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_bcbbb4bf-7473-44cc-ba17-2bcc7b4b7c15.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_d4d2e068-1ad1-4bad-bb2b-9b2de792a682.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_f1049619-f7d3-4fdd-a344-20aa83eead59.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_7242ad48-b637-4e86-aca9-cca2d31ade23.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_2e184768-13ef-4ff1-af5a-437437cd3de6.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_a279c3ce-99c5-4d49-85c0-94dd02d23f4f.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_addf6fd3-8180-46a3-89f8-2b75c28eb431.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_f52d87b5-ad7f-490c-ab7b-a754b6d6690d.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_d041e439-04ba-4787-830b-a0bbf1a456ab.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_5901a8e9-04a1-47e9-8682-8433c345d9af.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_6a631b33-f3c7-4def-b584-06e920eb19a5.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_6fd35e1f-c00d-4822-a51d-6049bc1de965.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_d47ef95f-bbdb-481b-803f-cd9b7b6652a7.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_c07516f6-8362-4fe1-b01c-56bad178c76d.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_10c2abfd-31a9-42d2-8972-707d22ae9b97.jpg/250x188.webp",
-   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_371a1679-1b43-4a87-827d-d140cd80839f.jpg/250x188.webp"
-  ],
-  "series": "W124",
-  "model": "230TE",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 2,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "handgeschakeld",
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "autoscout24",
-  "price_prev": null,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 10.5,
-   "toll": {
-    "km": 40,
-    "fuel_cost": 9,
-    "toll": 0,
-    "cost": 9,
-    "hours": 0.4
-   },
-   "free": {
-    "km": 40,
-    "fuel_cost": 9,
-    "toll": 0,
-    "cost": 9,
-    "hours": 0.4
-   }
-  },
-  "trip_cost": 9,
-  "punten": {
-   "roest": 24.0,
-   "motor": 14.4,
-   "staat": 6.0,
-   "km": 6.6,
-   "prijs": 9.0,
-   "bouwjaar": 6.0
-  },
-  "score": 66.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -12819,10 +12899,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.1,
-   "prijs": 2.2,
+   "prijs": 2.1,
    "bouwjaar": 5.4
   },
-  "score": 60.7,
+  "score": 60.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -13032,7 +13112,7 @@
   "country": "DE",
   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-300e-w124-spanien-rostfrei-klima-automatik-alu/3579800914-216-1762",
   "title": "Mercedes-Benz 300E W124 Spanien Rostfrei Klima Automatik Alu",
-  "price": 9480,
+  "price": 8990,
   "year": 1987,
   "mileage": 195000,
   "location": "32427 Minden",
@@ -13054,7 +13134,7 @@
   ],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "price_prev": 9780,
+  "price_prev": 9480,
   "first_seen": "2026-11-23",
   "last_seen": "2026-12-16",
   "active": true,
@@ -13084,10 +13164,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 5.3,
-   "prijs": 5.5,
+   "prijs": 5.8,
    "bouwjaar": 6.0
   },
-  "score": 66.6,
+  "score": 66.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -13160,70 +13240,6 @@
   "rust": null
  },
  {
-  "id": "ka_3580463890",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-190-2-0-automatic/3580463890-216-5195",
-  "title": "Mercedes 190 2,0 Automatic",
-  "price": 4500,
-  "year": 1983,
-  "mileage": 212000,
-  "location": "67547 Worms",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/feb34780-ea60-4028-aad2-ceef827b4921?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/feb34780-ea60-4028-aad2-ceef827b4921?rule=$_59.AUTO"
-  ],
-  "series": "W201",
-  "model": "190",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 1,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "automaat",
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "kleinanzeigen",
-  "price_prev": 4700,
-  "first_seen": "2026-11-23",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 9.0,
-   "toll": {
-    "km": 445,
-    "fuel_cost": 88,
-    "toll": 0,
-    "cost": 88,
-    "hours": 4.7
-   },
-   "free": {
-    "km": 445,
-    "fuel_cost": 88,
-    "toll": 0,
-    "cost": 88,
-    "hours": 4.7
-   }
-  },
-  "trip_cost": 88,
-  "punten": {
-   "roest": 24.0,
-   "motor": 10.8,
-   "staat": 6.0,
-   "km": 4.7,
-   "prijs": 8.1,
-   "bouwjaar": 3.6
-  },
-  "score": 57.2,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
   "id": "mp_m2468527240",
   "source": "Marktplaats",
   "country": "NL",
@@ -13282,10 +13298,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.6,
-   "prijs": 6.4,
+   "prijs": 6.5,
    "bouwjaar": 4.8
   },
-  "score": 60.2,
+  "score": 60.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -13349,10 +13365,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.4,
-   "prijs": 4.2,
+   "prijs": 3.6,
    "bouwjaar": 4.8
   },
-  "score": 60.4,
+  "score": 59.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -13416,10 +13432,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.8,
-   "prijs": 2.0,
+   "prijs": 2.1,
    "bouwjaar": 5.4
   },
-  "score": 56.0,
+  "score": 56.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -13665,70 +13681,6 @@
   "rust": null
  },
  {
-  "id": "ka_3579122644",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-300ce-coupe-sportline-m103-oldtimer/3579122644-216-4830",
-  "title": "Mercedes Benz W124 300CE Coupe Sportline M103 Oldtimer",
-  "price": 5500,
-  "year": 1987,
-  "mileage": 293000,
-  "location": "35091 Cölbe",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c44d5126-fd08-4ae4-8fe9-29fc70c15e00?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c44d5126-fd08-4ae4-8fe9-29fc70c15e00?rule=$_59.AUTO"
-  ],
-  "series": "W124",
-  "model": "300CE",
-  "fuel": "benzine",
-  "cyl": 6,
-  "lpg_score": 3,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "kleinanzeigen",
-  "price_prev": null,
-  "first_seen": "2026-11-22",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 12.0,
-   "toll": {
-    "km": 354,
-    "fuel_cost": 94,
-    "toll": 0,
-    "cost": 94,
-    "hours": 3.7
-   },
-   "free": {
-    "km": 354,
-    "fuel_cost": 94,
-    "toll": 0,
-    "cost": 94,
-    "hours": 3.7
-   }
-  },
-  "trip_cost": 94,
-  "punten": {
-   "roest": 24.0,
-   "motor": 18.0,
-   "staat": 6.0,
-   "km": 2.0,
-   "prijs": 9.0,
-   "bouwjaar": 6.0
-  },
-  "score": 65.0,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
   "id": "ka_3578123105",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -13784,10 +13736,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.1,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 6.0
   },
-  "score": 65.4,
+  "score": 65.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -13851,10 +13803,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.3,
-   "prijs": 8.0,
+   "prijs": 7.7,
    "bouwjaar": 6.0
   },
-  "score": 76.3,
+  "score": 76.0,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -13963,7 +13915,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -14055,10 +14007,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.1,
-   "prijs": 7.9,
+   "prijs": 7.8,
    "bouwjaar": 5.4
   },
-  "score": 64.4,
+  "score": 64.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -14192,81 +14144,12 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 7.8,
-   "prijs": 7.0,
+   "prijs": 7.1,
    "bouwjaar": 5.4
   },
-  "score": 66.4,
+  "score": 66.5,
   "ai_reject": false,
   "let_op": [],
-  "rust": null
- },
- {
-  "id": "2dh_m2468046290",
-  "source": "2dehands",
-  "country": "BE",
-  "url": "https://www.2dehands.be/v/auto-s/mercedes-benz/m2468046290-mercedes-glc-300e-43-900-leasing-1-132-m-ref-6775",
-  "title": "Mercedes GLC 300e - 43.900€ - Leasing 1.132€/M - REF 6775",
-  "price": 43900,
-  "year": null,
-  "mileage": 42679,
-  "location": "Waregem",
-  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/7b85fbd0-3115-4818-aaa7-e667e666627d?rule=ecg_mp_eps$_82.jpg",
-  "images": [
-   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/7b85fbd0-3115-4818-aaa7-e667e666627d?rule=ecg_mp_eps$_82.jpg",
-   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a251cbb8-d534-437e-b8b7-e905518126e5?rule=ecg_mp_eps$_82.jpg",
-   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d33cb9e4-6077-4b3f-9747-a11fed9585cb?rule=ecg_mp_eps$_82.jpg",
-   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/fd1c1cb4-2a39-4e4e-a7a3-00c42927a769?rule=ecg_mp_eps$_82.jpg"
-  ],
-  "series": "W124",
-  "model": "300E",
-  "fuel": "benzine",
-  "cyl": 6,
-  "lpg_score": 3,
-  "has_lpg": false,
-  "year_known": false,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "tweedehands",
-  "price_prev": null,
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 12.0,
-   "toll": {
-    "km": 240,
-    "fuel_cost": 63,
-    "toll": 0,
-    "cost": 63,
-    "hours": 2.5
-   },
-   "free": {
-    "km": 240,
-    "fuel_cost": 63,
-    "toll": 0,
-    "cost": 63,
-    "hours": 2.5
-   }
-  },
-  "trip_cost": 63,
-  "punten": {
-   "roest": 24.0,
-   "motor": 18.0,
-   "staat": 6.0,
-   "km": 10.5,
-   "prijs": 0.0,
-   "bouwjaar": 2.4
-  },
-  "score": 60.9,
-  "ai_reject": false,
-  "let_op": [
-   "Bouwjaar onbekend"
-  ],
   "rust": null
  },
  {
@@ -14330,10 +14213,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 9.5,
-   "prijs": 0.0,
+   "prijs": 0.2,
    "bouwjaar": 6.0
   },
-  "score": 61.7,
+  "score": 61.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -14439,7 +14322,7 @@
   "source_module": "wallapop",
   "price_prev": 4000,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -14866,7 +14749,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -14894,10 +14777,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 3.3,
+   "prijs": 3.4,
    "bouwjaar": 4.2
   },
-  "score": 53.1,
+  "score": 53.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15093,10 +14976,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.1,
-   "prijs": 7.1,
+   "prijs": 6.7,
    "bouwjaar": 5.4
   },
-  "score": 67.6,
+  "score": 67.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15186,75 +15069,6 @@
    "note": "W124 300E oogt roestvrij; dorpels alleen van opzij zichtbaar, geen roest gezien.",
    "photos": 16
   }
- },
- {
-  "id": "wp_w67vmegon76x",
-  "source": "Wallapop",
-  "country": "ES",
-  "url": "https://es.wallapop.com/item/mercedes-benz-e300-1986-1325496704",
-  "title": "Mercedes-Benz E300 1986",
-  "price": 4300,
-  "year": 1986,
-  "mileage": null,
-  "location": "Barcelona, Barcelona",
-  "image": "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730139.jpg?pictureSize=W640",
-  "images": [
-   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730139.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730146.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730156.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730164.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730180.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730191.jpg?pictureSize=W640"
-  ],
-  "series": "W124",
-  "model": "300D",
-  "fuel": "diesel",
-  "cyl": 6,
-  "lpg_score": 0,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "handgeschakeld",
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "wallapop",
-  "price_prev": null,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-12-09",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "diesel",
-   "l100": 9.0,
-   "toll": {
-    "km": 1529,
-    "fuel_cost": 330,
-    "toll": 110,
-    "cost": 440,
-    "hours": 16.1
-   },
-   "free": {
-    "km": 1758,
-    "fuel_cost": 380,
-    "toll": 0,
-    "cost": 380,
-    "hours": 27.0
-   }
-  },
-  "trip_cost": 380,
-  "punten": {
-   "roest": 24.0,
-   "motor": 18.0,
-   "staat": 6.0,
-   "km": 4.8,
-   "prijs": 8.4,
-   "bouwjaar": 5.4
-  },
-  "score": 66.6,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
  },
  {
   "id": "ka_3574103768",
@@ -15440,10 +15254,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 3.4,
-   "prijs": 8.8,
+   "prijs": 9.0,
    "bouwjaar": 6.0
   },
-  "score": 62.6,
+  "score": 62.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15504,10 +15318,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 2.7,
-   "prijs": 5.4,
+   "prijs": 5.5,
    "bouwjaar": 5.4
   },
-  "score": 54.3,
+  "score": 54.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15656,10 +15470,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 7.3,
-   "prijs": 1.0,
+   "prijs": 0.3,
    "bouwjaar": 6.0
   },
-  "score": 64.1,
+  "score": 63.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15722,10 +15536,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 7.0,
-   "prijs": 6.6,
+   "prijs": 6.7,
    "bouwjaar": 6.0
   },
-  "score": 62.2,
+  "score": 62.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15862,10 +15676,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.5,
-   "prijs": 1.3,
+   "prijs": 1.4,
    "bouwjaar": 6.0
   },
-  "score": 56.6,
+  "score": 56.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -16150,10 +15964,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 4.2
   },
-  "score": 58.6,
+  "score": 58.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -16214,10 +16028,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.8,
-   "prijs": 6.1,
+   "prijs": 6.2,
    "bouwjaar": 5.4
   },
-  "score": 59.1,
+  "score": 59.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -16543,10 +16357,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.2,
-   "prijs": 7.4,
+   "prijs": 7.5,
    "bouwjaar": 6.0
   },
-  "score": 60.4,
+  "score": 60.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -16788,21 +16602,23 @@
   "source": "Wallapop",
   "country": "ES",
   "url": "https://es.wallapop.com/item/mercedes-benz-w201-190-1986-1323731054",
-  "title": "Mercedes-Benz W201 190d 1986",
+  "title": "Mercedes-Benz 190 2.5D",
   "price": 6500,
   "year": 1986,
   "mileage": 248000,
   "location": "Málaga, Málaga",
-  "image": "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6904086551.jpg?pictureSize=W640",
+  "image": "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923373014.jpg?pictureSize=W640",
   "images": [
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6904086551.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6899653695.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6899653699.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6881382878.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6881382913.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6899653712.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6899653725.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6899653729.jpg?pictureSize=W640"
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923373014.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923370535.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923370552.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923370563.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923370573.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923373025.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923370586.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923370597.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923373038.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lw/45/__/c10420p1323731054/i6923373060.jpg?pictureSize=W640"
   ],
   "series": "W201",
   "model": "190D 2.5",
@@ -16818,7 +16634,7 @@
   "source_module": "wallapop",
   "price_prev": 6800,
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": "ka_3512824318",
   "also_on": [],
@@ -16912,10 +16728,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 4.5,
-   "prijs": 4.3,
+   "prijs": 4.5,
    "bouwjaar": 5.4
   },
-  "score": 60.4,
+  "score": 60.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -17604,10 +17420,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 7.4,
-   "prijs": 3.5,
+   "prijs": 3.6,
    "bouwjaar": 6.0
   },
-  "score": 59.5,
+  "score": 59.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -17799,10 +17615,10 @@
    "motor": 10.8,
    "staat": 9.6,
    "km": 8.0,
-   "prijs": 3.3,
+   "prijs": 3.4,
    "bouwjaar": 3.0
   },
-  "score": 58.7,
+  "score": 58.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -17813,7 +17629,7 @@
   "country": "DE",
   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-coup-verkauf-oder-tausch/3567018848-216-6723",
   "title": "mercedes w124 coupé verkauf oder tausch",
-  "price": 6700,
+  "price": 6600,
   "year": 1987,
   "mileage": 187000,
   "location": "97753 Karlstadt",
@@ -17835,7 +17651,7 @@
   ],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "price_prev": 6800,
+  "price_prev": 6700,
   "first_seen": "2026-11-10",
   "last_seen": "2026-12-16",
   "active": true,
@@ -17865,10 +17681,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 5.6,
-   "prijs": 5.3,
+   "prijs": 5.6,
    "bouwjaar": 6.0
   },
-  "score": 63.1,
+  "score": 63.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -18066,10 +17882,10 @@
    "motor": 10.8,
    "staat": 9.6,
    "km": 8.0,
-   "prijs": 3.3,
+   "prijs": 3.4,
    "bouwjaar": 3.0
   },
-  "score": 58.7,
+  "score": 58.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -18130,10 +17946,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.4,
-   "prijs": 6.4,
+   "prijs": 6.3,
    "bouwjaar": 5.4
   },
-  "score": 65.2,
+  "score": 65.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -18273,10 +18089,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 5.4,
+   "prijs": 5.5,
    "bouwjaar": 3.6
   },
-  "score": 55.3,
+  "score": 55.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -18881,10 +18697,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.0,
-   "prijs": 4.9,
+   "prijs": 5.0,
    "bouwjaar": 3.6
   },
-  "score": 57.3,
+  "score": 57.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19011,10 +18827,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 6.2,
-   "prijs": 6.3,
+   "prijs": 6.5,
    "bouwjaar": 4.8
   },
-  "score": 63.5,
+  "score": 63.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19218,10 +19034,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 6.9,
-   "prijs": 3.7,
+   "prijs": 3.9,
    "bouwjaar": 5.4
   },
-  "score": 62.2,
+  "score": 62.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19285,10 +19101,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 5.4,
+   "prijs": 5.5,
    "bouwjaar": 4.8
   },
-  "score": 55.8,
+  "score": 55.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19527,10 +19343,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.3,
-   "prijs": 2.7,
+   "prijs": 2.1,
    "bouwjaar": 5.4
   },
-  "score": 60.4,
+  "score": 59.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19600,10 +19416,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.4,
-   "prijs": 6.3,
+   "prijs": 6.5,
    "bouwjaar": 6.0
   },
-  "score": 63.1,
+  "score": 63.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19745,10 +19561,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.3,
-   "prijs": 2.7,
+   "prijs": 2.1,
    "bouwjaar": 5.4
   },
-  "score": 60.4,
+  "score": 59.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19875,10 +19691,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 8.0,
-   "prijs": 8.3,
+   "prijs": 8.5,
    "bouwjaar": 6.0
   },
-  "score": 66.7,
+  "score": 66.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -20003,10 +19819,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.5,
-   "prijs": 3.2,
+   "prijs": 3.3,
    "bouwjaar": 6.0
   },
-  "score": 56.5,
+  "score": 56.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -20067,10 +19883,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.5,
-   "prijs": 3.2,
+   "prijs": 3.3,
    "bouwjaar": 6.0
   },
-  "score": 56.5,
+  "score": 56.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -20121,7 +19937,12 @@
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
-  "also_on": [],
+  "also_on": [
+   {
+    "source": "Marktplaats",
+    "url": "https://www.marktplaats.nl/v/auto-s/mercedes-benz/m2472354770-mercedes-benz-190-serie-2-5-d-automaat-1987-oldtimer"
+   }
+  ],
   "trip": {
    "fuel": "diesel",
    "l100": 7.5,
@@ -20416,10 +20237,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.8,
-   "prijs": 4.0,
+   "prijs": 4.1,
    "bouwjaar": 6.0
   },
-  "score": 57.6,
+  "score": 57.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -20482,10 +20303,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 10.7,
-   "prijs": 7.6,
+   "prijs": 7.8,
    "bouwjaar": 6.0
   },
-  "score": 46.5,
+  "score": 46.7,
   "ai_reject": false,
   "let_op": [
    "Roest op dorpels",
@@ -20557,10 +20378,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.5,
-   "prijs": 4.9,
+   "prijs": 5.0,
    "bouwjaar": 3.6
   },
-  "score": 56.8,
+  "score": 56.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -20571,7 +20392,7 @@
   "country": "ES",
   "url": "https://es.wallapop.com/item/mercedes-benz-300d-1996-1221541762",
   "title": "Mercedes-Benz 300d 1987",
-  "price": 1800,
+  "price": 1700,
   "year": 1987,
   "mileage": 284000,
   "location": "Fuente del Maestre, Badajoz",
@@ -20595,9 +20416,9 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "wallapop",
-  "price_prev": 1999,
+  "price_prev": 1800,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -20701,10 +20522,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 6.6,
-   "prijs": 2.9,
+   "prijs": 3.2,
    "bouwjaar": 4.8
   },
-  "score": 62.3,
+  "score": 62.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -20915,10 +20736,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 9.4,
-   "prijs": 0.0,
+   "prijs": 0.2,
    "bouwjaar": 4.8
   },
-  "score": 55.0,
+  "score": 55.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -20959,7 +20780,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": "cn_71845196",
   "also_on": [],
@@ -20987,10 +20808,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 9.4,
-   "prijs": 0.0,
+   "prijs": 0.2,
    "bouwjaar": 4.8
   },
-  "score": 55.0,
+  "score": 55.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -21051,10 +20872,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.7,
-   "prijs": 3.2,
+   "prijs": 3.3,
    "bouwjaar": 5.4
   },
-  "score": 54.1,
+  "score": 54.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -21115,10 +20936,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 11.9,
-   "prijs": 4.7,
+   "prijs": 4.8,
    "bouwjaar": 6.0
   },
-  "score": 63.4,
+  "score": 63.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -21278,10 +21099,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.1,
-   "prijs": 2.0,
+   "prijs": 2.1,
    "bouwjaar": 6.0
   },
-  "score": 56.9,
+  "score": 57.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -21292,7 +21113,7 @@
   "country": "ES",
   "url": "https://es.wallapop.com/item/mercedes-benz-300e-w124-1317549262",
   "title": "Mercedes-Benz 300e w124",
-  "price": 9000,
+  "price": 8750,
   "year": 1987,
   "mileage": 106500,
   "location": "Torre del Mar, Málaga",
@@ -21319,9 +21140,9 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "wallapop",
-  "price_prev": 9500,
+  "price_prev": 9000,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -21349,10 +21170,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 8.3,
-   "prijs": 5.3,
+   "prijs": 5.5,
    "bouwjaar": 6.0
   },
-  "score": 71.6,
+  "score": 71.8,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -21420,10 +21241,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.5,
-   "prijs": 3.2,
+   "prijs": 3.3,
    "bouwjaar": 6.0
   },
-  "score": 58.5,
+  "score": 58.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -21619,10 +21440,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.7,
-   "prijs": 5.5,
+   "prijs": 5.7,
    "bouwjaar": 5.4
   },
-  "score": 60.0,
+  "score": 60.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -21762,10 +21583,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.8,
-   "prijs": 3.4,
+   "prijs": 3.5,
    "bouwjaar": 4.8
   },
-  "score": 56.8,
+  "score": 56.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -21916,70 +21737,6 @@
   "rust": null
  },
  {
-  "id": "ka_3550074196",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-260e/3550074196-216-6257",
-  "title": "Mercedes W124 260E",
-  "price": 16900,
-  "year": 1986,
-  "mileage": 29300,
-  "location": "83059 Kolbermoor",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96523f85-59e4-4b3d-b140-d00937217598?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96523f85-59e4-4b3d-b140-d00937217598?rule=$_59.AUTO"
-  ],
-  "series": "W124",
-  "model": "260E",
-  "fuel": "benzine",
-  "cyl": 6,
-  "lpg_score": 3,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "kleinanzeigen",
-  "price_prev": null,
-  "first_seen": "2026-10-24",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 11.5,
-   "toll": {
-    "km": 852,
-    "fuel_cost": 215,
-    "toll": 0,
-    "cost": 215,
-    "hours": 9.0
-   },
-   "free": {
-    "km": 852,
-    "fuel_cost": 215,
-    "toll": 0,
-    "cost": 215,
-    "hours": 9.0
-   }
-  },
-  "trip_cost": 215,
-  "punten": {
-   "roest": 24.0,
-   "motor": 18.0,
-   "staat": 6.0,
-   "km": 11.0,
-   "prijs": 0.0,
-   "bouwjaar": 5.4
-  },
-  "score": 64.4,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
   "id": "ka_3549690610",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -22114,10 +21871,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.0,
-   "prijs": 7.2,
+   "prijs": 6.8,
    "bouwjaar": 5.4
   },
-  "score": 83.6,
+  "score": 83.2,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -22318,10 +22075,76 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 3.9,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 6.0
   },
-  "score": 66.8,
+  "score": 66.9,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "ka_3384334575",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-e-260-6-zylinder-automatik-oldtimer-/3384334575-216-18652",
+  "title": "Mercedes-Benz W124 E 260 6-Zylinder Automatik *Oldtimer*",
+  "price": 8500,
+  "year": 1987,
+  "mileage": 154000,
+  "location": "35418 Buseck",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f220392-9ec6-4a8d-a926-f31c48fb8a72?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f220392-9ec6-4a8d-a926-f31c48fb8a72?rule=$_59.AUTO"
+  ],
+  "series": "W124",
+  "model": "260E",
+  "fuel": "benzine",
+  "cyl": 6,
+  "lpg_score": 3,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "automaat",
+  "signals_good": [
+   "H-kenteken"
+  ],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": null,
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-16",
+  "active": true,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 11.5,
+   "toll": {
+    "km": 373,
+    "fuel_cost": 94,
+    "toll": 0,
+    "cost": 94,
+    "hours": 3.9
+   },
+   "free": {
+    "km": 373,
+    "fuel_cost": 94,
+    "toll": 0,
+    "cost": 94,
+    "hours": 3.9
+   }
+  },
+  "trip_cost": 94,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 7.8,
+   "km": 6.7,
+   "prijs": 1.2,
+   "bouwjaar": 6.0
+  },
+  "score": 63.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -22385,10 +22208,10 @@
    "motor": 10.8,
    "staat": 9.6,
    "km": 6.2,
-   "prijs": 7.4,
+   "prijs": 7.5,
    "bouwjaar": 3.6
   },
-  "score": 61.6,
+  "score": 61.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -22449,10 +22272,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.3,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 4.8
   },
-  "score": 60.0,
+  "score": 60.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -22520,10 +22343,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.4,
-   "prijs": 0.8,
+   "prijs": 0.7,
    "bouwjaar": 5.4
   },
-  "score": 58.6,
+  "score": 58.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -22777,7 +22600,7 @@
   "source_module": "wallapop",
   "price_prev": 6000,
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -22805,10 +22628,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 5.7,
+   "prijs": 5.8,
    "bouwjaar": 4.8
   },
-  "score": 56.8,
+  "score": 56.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -22844,7 +22667,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -22872,10 +22695,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 0.0,
-   "prijs": 7.2,
+   "prijs": 7.3,
    "bouwjaar": 6.0
   },
-  "score": 54.0,
+  "score": 54.1,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -22944,10 +22767,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 1.3,
+   "prijs": 1.4,
    "bouwjaar": 4.2
   },
-  "score": 54.2,
+  "score": 54.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -23008,10 +22831,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.6,
-   "prijs": 7.3,
+   "prijs": 7.4,
    "bouwjaar": 4.8
   },
-  "score": 61.5,
+  "score": 61.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -23365,10 +23188,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.8,
-   "prijs": 6.2,
+   "prijs": 5.8,
    "bouwjaar": 6.0
   },
-  "score": 67.0,
+  "score": 66.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -23448,70 +23271,6 @@
   "rust": null
  },
  {
-  "id": "ka_3543350519",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-190e-w201/3543350519-216-1916",
-  "title": "Mercedes Benz 190E W201",
-  "price": 5299,
-  "year": 1983,
-  "mileage": 183000,
-  "location": "58239 Schwerte",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e94d144-4e35-4cc5-87a7-f393f8fa53d1?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e94d144-4e35-4cc5-87a7-f393f8fa53d1?rule=$_59.AUTO"
-  ],
-  "series": "W201",
-  "model": "190E",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 1,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "kleinanzeigen",
-  "price_prev": 5499,
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 9.0,
-   "toll": {
-    "km": 222,
-    "fuel_cost": 44,
-    "toll": 0,
-    "cost": 44,
-    "hours": 2.3
-   },
-   "free": {
-    "km": 222,
-    "fuel_cost": 44,
-    "toll": 0,
-    "cost": 44,
-    "hours": 2.3
-   }
-  },
-  "trip_cost": 44,
-  "punten": {
-   "roest": 24.0,
-   "motor": 10.8,
-   "staat": 6.0,
-   "km": 5.7,
-   "prijs": 7.0,
-   "bouwjaar": 3.6
-  },
-  "score": 57.1,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
   "id": "ka_3543812779",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -23571,70 +23330,6 @@
    "bouwjaar": 6.0
   },
   "score": 57.0,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
-  "id": "ka_3543330641",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-230e-baujahr-1986/3543330641-216-7262",
-  "title": "Mercedes 230E Baujahr 1986",
-  "price": 1900,
-  "year": 1986,
-  "mileage": 135000,
-  "location": "87600 Kaufbeuren",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d184a467-8928-4cad-9bfb-d073cd54cdad?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d184a467-8928-4cad-9bfb-d073cd54cdad?rule=$_59.AUTO"
-  ],
-  "series": "W124",
-  "model": "230E",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 2,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "kleinanzeigen",
-  "price_prev": 2300,
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-12-16",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 10.5,
-   "toll": {
-    "km": 763,
-    "fuel_cost": 176,
-    "toll": 0,
-    "cost": 176,
-    "hours": 8.0
-   },
-   "free": {
-    "km": 763,
-    "fuel_cost": 176,
-    "toll": 0,
-    "cost": 176,
-    "hours": 8.0
-   }
-  },
-  "trip_cost": 176,
-  "punten": {
-   "roest": 24.0,
-   "motor": 14.4,
-   "staat": 6.0,
-   "km": 7.4,
-   "prijs": 9.0,
-   "bouwjaar": 5.4
-  },
-  "score": 66.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -23797,82 +23492,6 @@
   "rust": null
  },
  {
-  "id": "wp_x6qq0p725o6y",
-  "source": "Wallapop",
-  "country": "ES",
-  "url": "https://es.wallapop.com/item/mercedes-benz-190-1985-1313107742",
-  "title": "Mercedes-Benz 190 1985",
-  "price": 2900,
-  "year": 1985,
-  "mileage": 150000,
-  "location": "Sant Joan Despí, Barcelona",
-  "image": "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593699.jpg?pictureSize=W640",
-  "images": [
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593699.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593788.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593757.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593732.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593768.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593778.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593748.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593726.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593760.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593743.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593714.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593738.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593720.jpg?pictureSize=W640"
-  ],
-  "series": "W201",
-  "model": "190",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 1,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "wallapop",
-  "price_prev": 2500,
-  "first_seen": "2026-10-15",
-  "last_seen": "2026-12-09",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 9.0,
-   "toll": {
-    "km": 1533,
-    "fuel_cost": 304,
-    "toll": 110,
-    "cost": 414,
-    "hours": 16.1
-   },
-   "free": {
-    "km": 1763,
-    "fuel_cost": 349,
-    "toll": 0,
-    "cost": 349,
-    "hours": 27.1
-   }
-  },
-  "trip_cost": 349,
-  "punten": {
-   "roest": 24.0,
-   "motor": 10.8,
-   "staat": 6.0,
-   "km": 6.9,
-   "prijs": 9.0,
-   "bouwjaar": 4.8
-  },
-  "score": 61.5,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
   "id": "ka_3433495133",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -23936,6 +23555,74 @@
   "score": 63.7,
   "ai_reject": false,
   "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "ka_3218808329",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-190-e-w201-baby-benz/3218808329-216-8561",
+  "title": "Mercedes Benz 190 E, W201, Baby-Benz",
+  "price": 10999,
+  "year": 1985,
+  "mileage": 193000,
+  "location": "97877 Wertheim",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5443dd2-78a1-454a-b0d2-594800fce75a?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5443dd2-78a1-454a-b0d2-594800fce75a?rule=$_59.AUTO"
+  ],
+  "series": "W201",
+  "model": "190E",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 1,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [
+   "opknapper/sloop"
+  ],
+  "source_module": "kleinanzeigen",
+  "price_prev": 11999,
+  "first_seen": "2026-10-15",
+  "last_seen": "2026-12-16",
+  "active": true,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 9.0,
+   "toll": {
+    "km": 501,
+    "fuel_cost": 99,
+    "toll": 0,
+    "cost": 99,
+    "hours": 5.3
+   },
+   "free": {
+    "km": 501,
+    "fuel_cost": 99,
+    "toll": 0,
+    "cost": 99,
+    "hours": 5.3
+   }
+  },
+  "trip_cost": 99,
+  "punten": {
+   "roest": 24.0,
+   "motor": 10.8,
+   "staat": 3.0,
+   "km": 5.4,
+   "prijs": 0.0,
+   "bouwjaar": 4.8
+  },
+  "score": 48.0,
+  "ai_reject": false,
+  "let_op": [
+   "Advertentie noemt: opknapper/sloop"
+  ],
   "rust": null
  },
  {
@@ -24063,10 +23750,10 @@
    "motor": 10.8,
    "staat": 9.6,
    "km": 5.2,
-   "prijs": 4.6,
+   "prijs": 4.7,
    "bouwjaar": 5.4
   },
-  "score": 59.6,
+  "score": 59.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -24144,6 +23831,73 @@
   "rust": null
  },
  {
+  "id": "ka_3428835929",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-230e-w124-/3428835929-216-8962",
+  "title": "Mercedes-Benz 230E (W124)",
+  "price": 8790,
+  "year": 1987,
+  "mileage": 240000,
+  "location": "89428 Syrgenstein",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/224db482-5d69-4088-b62b-13c468be299e?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/224db482-5d69-4088-b62b-13c468be299e?rule=$_59.AUTO"
+  ],
+  "series": "W124",
+  "model": "230E",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 2,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [
+   "H-kenteken",
+   "keuring geldig"
+  ],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": null,
+  "first_seen": "2026-10-13",
+  "last_seen": "2026-12-16",
+  "active": true,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 10.5,
+   "toll": {
+    "km": 659,
+    "fuel_cost": 152,
+    "toll": 0,
+    "cost": 152,
+    "hours": 6.9
+   },
+   "free": {
+    "km": 659,
+    "fuel_cost": 152,
+    "toll": 0,
+    "cost": 152,
+    "hours": 6.9
+   }
+  },
+  "trip_cost": 152,
+  "punten": {
+   "roest": 24.0,
+   "motor": 14.4,
+   "staat": 9.6,
+   "km": 3.8,
+   "prijs": 2.7,
+   "bouwjaar": 6.0
+  },
+  "score": 60.5,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
   "id": "2dh_m2440593084",
   "source": "2dehands",
   "country": "BE",
@@ -24202,10 +23956,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.4,
-   "prijs": 2.7,
+   "prijs": 2.6,
    "bouwjaar": 5.4
   },
-  "score": 63.5,
+  "score": 63.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -24338,10 +24092,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 1.5,
+   "prijs": 0.8,
    "bouwjaar": 6.0
   },
-  "score": 60.3,
+  "score": 59.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -24405,10 +24159,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 2.9,
-   "prijs": 2.3,
+   "prijs": 2.4,
    "bouwjaar": 5.4
   },
-  "score": 51.4,
+  "score": 51.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -24792,10 +24546,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.0,
-   "prijs": 6.1,
+   "prijs": 6.2,
    "bouwjaar": 3.6
   },
-  "score": 57.5,
+  "score": 57.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -25186,10 +24940,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 3.9,
-   "prijs": 6.2,
+   "prijs": 6.3,
    "bouwjaar": 3.6
   },
-  "score": 54.5,
+  "score": 54.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -25344,10 +25098,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.8,
-   "prijs": 4.0,
+   "prijs": 4.1,
    "bouwjaar": 4.2
   },
-  "score": 55.8,
+  "score": 55.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -25590,10 +25344,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.3,
-   "prijs": 7.4,
+   "prijs": 7.0,
    "bouwjaar": 5.4
   },
-  "score": 65.1,
+  "score": 64.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -25746,10 +25500,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.3,
-   "prijs": 7.7,
+   "prijs": 7.4,
    "bouwjaar": 6.0
   },
-  "score": 84.0,
+  "score": 83.7,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -25837,10 +25591,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 0.6,
+   "prijs": 0.7,
    "bouwjaar": 6.0
   },
-  "score": 52.2,
+  "score": 52.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -25921,10 +25675,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.4,
-   "prijs": 8.4,
+   "prijs": 8.1,
    "bouwjaar": 5.4
   },
-  "score": 66.2,
+  "score": 65.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -26083,10 +25837,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.5,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 6.0
   },
-  "score": 65.0,
+  "score": 65.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -26159,10 +25913,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.6,
-   "prijs": 6.4,
+   "prijs": 6.5,
    "bouwjaar": 6.0
   },
-  "score": 63.4,
+  "score": 63.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -26403,10 +26157,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 8.8,
-   "prijs": 7.0,
+   "prijs": 7.1,
    "bouwjaar": 4.8
   },
-  "score": 65.0,
+  "score": 65.1,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -26477,10 +26231,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.1,
-   "prijs": 8.6,
+   "prijs": 8.8,
    "bouwjaar": 6.0
   },
-  "score": 65.1,
+  "score": 65.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -26794,10 +26548,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.4,
-   "prijs": 5.4,
+   "prijs": 5.3,
    "bouwjaar": 4.8
   },
-  "score": 63.6,
+  "score": 63.5,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -26866,10 +26620,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.7,
-   "prijs": 6.7,
+   "prijs": 6.8,
    "bouwjaar": 3.6
   },
-  "score": 55.8,
+  "score": 55.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -27348,10 +27102,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.2,
-   "prijs": 0.6,
+   "prijs": 0.8,
    "bouwjaar": 6.0
   },
-  "score": 55.6,
+  "score": 55.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -27652,10 +27406,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 9.0,
-   "prijs": 8.2,
+   "prijs": 8.3,
    "bouwjaar": 6.0
   },
-  "score": 83.6,
+  "score": 83.7,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -27896,10 +27650,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.4,
-   "prijs": 2.2,
+   "prijs": 2.5,
    "bouwjaar": 6.0
   },
-  "score": 59.0,
+  "score": 59.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -28142,10 +27896,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.3,
-   "prijs": 1.7,
+   "prijs": 1.6,
    "bouwjaar": 6.0
   },
-  "score": 61.0,
+  "score": 60.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -28215,10 +27969,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.2,
-   "prijs": 3.1,
+   "prijs": 3.0,
    "bouwjaar": 6.0
   },
-  "score": 62.3,
+  "score": 62.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -28285,10 +28039,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 5.6,
-   "prijs": 1.5,
+   "prijs": 1.8,
    "bouwjaar": 5.4
   },
-  "score": 56.9,
+  "score": 57.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -28591,10 +28345,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.3,
-   "prijs": 1.1,
+   "prijs": 1.4,
    "bouwjaar": 6.0
   },
-  "score": 57.8,
+  "score": 58.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -29316,10 +29070,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 3.8,
-   "prijs": 4.7,
+   "prijs": 4.8,
    "bouwjaar": 6.0
   },
-  "score": 57.1,
+  "score": 57.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -29473,10 +29227,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 4.9,
+   "prijs": 5.1,
    "bouwjaar": 4.8
   },
-  "score": 62.0,
+  "score": 62.2,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -29554,10 +29308,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 4.6,
+   "prijs": 4.7,
    "bouwjaar": 5.4
   },
-  "score": 58.0,
+  "score": 58.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -29939,10 +29693,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.4,
-   "prijs": 6.2,
+   "prijs": 6.1,
    "bouwjaar": 5.4
   },
-  "score": 63.0,
+  "score": 62.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -30206,7 +29960,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30285,7 +30039,7 @@
   "source_module": "wallapop",
   "price_prev": 3750,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30313,10 +30067,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 5.1,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 4.2
   },
-  "score": 64.4,
+  "score": 64.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -30357,7 +30111,7 @@
   "source_module": "wallapop",
   "price_prev": 10750,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30432,7 +30186,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30460,10 +30214,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 6.5,
-   "prijs": 7.0,
+   "prijs": 6.6,
    "bouwjaar": 5.4
   },
-  "score": 72.7,
+  "score": 72.3,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -30512,7 +30266,7 @@
   "source_module": "wallapop",
   "price_prev": 3950,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30540,83 +30294,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 6.0
   },
-  "score": 61.4,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
-  "id": "wp_wzvg7mopndzl",
-  "source": "Wallapop",
-  "country": "ES",
-  "url": "https://es.wallapop.com/item/mercedes-benz-300d-1989-1288891117",
-  "title": "Mercedes-Benz 300D 1986",
-  "price": 5000,
-  "year": 1986,
-  "mileage": null,
-  "location": "Ejea de los Caballeros, Zaragoza",
-  "image": "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029227.jpg?pictureSize=W640",
-  "images": [
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029227.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029240.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029247.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029254.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029261.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029270.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029280.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029295.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029300.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029307.jpg?pictureSize=W640"
-  ],
-  "series": "W124",
-  "model": "300D",
-  "fuel": "diesel",
-  "cyl": 6,
-  "lpg_score": 0,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "handgeschakeld",
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "wallapop",
-  "price_prev": null,
-  "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "diesel",
-   "l100": 9.0,
-   "toll": {
-    "km": 1521,
-    "fuel_cost": 328,
-    "toll": 110,
-    "cost": 438,
-    "hours": 16.0
-   },
-   "free": {
-    "km": 1749,
-    "fuel_cost": 378,
-    "toll": 0,
-    "cost": 378,
-    "hours": 26.9
-   }
-  },
-  "trip_cost": 378,
-  "punten": {
-   "roest": 24.0,
-   "motor": 18.0,
-   "staat": 6.0,
-   "km": 4.8,
-   "prijs": 7.5,
-   "bouwjaar": 5.4
-  },
-  "score": 65.7,
+  "score": 61.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -30658,7 +30339,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30731,7 +30412,7 @@
   "source_module": "wallapop",
   "price_prev": 4500,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30759,10 +30440,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.0,
-   "prijs": 8.5,
+   "prijs": 8.6,
    "bouwjaar": 6.0
   },
-  "score": 62.3,
+  "score": 62.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -30803,7 +30484,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30831,10 +30512,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 3.9,
-   "prijs": 6.2,
+   "prijs": 6.1,
    "bouwjaar": 4.8
   },
-  "score": 64.7,
+  "score": 64.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -30845,7 +30526,7 @@
   "country": "ES",
   "url": "https://es.wallapop.com/item/mercedes-benz-300-e-1987-w124-1236584335",
   "title": "Mercedes-Benz 300 E 1987 (W124)",
-  "price": 6480,
+  "price": 6280,
   "year": 1987,
   "mileage": 265000,
   "location": "Madrid, Madrid",
@@ -30874,9 +30555,9 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "wallapop",
-  "price_prev": 6980,
+  "price_prev": 6480,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30904,10 +30585,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.9,
-   "prijs": 7.8,
+   "prijs": 8.0,
    "bouwjaar": 6.0
   },
-  "score": 64.7,
+  "score": 64.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -30949,7 +30630,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30977,10 +30658,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 2.9,
-   "prijs": 8.5,
+   "prijs": 8.6,
    "bouwjaar": 5.4
   },
-  "score": 63.0,
+  "score": 63.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -31022,7 +30703,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [
@@ -31102,7 +30783,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31179,7 +30860,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31673,11 +31354,11 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.5,
-   "prijs": 1.9,
+   "prijs": 2.2,
    "bouwjaar": 6.0,
    "al op LPG": 3
   },
-  "score": 59.8,
+  "score": 60.1,
   "ai_reject": false,
   "let_op": [
    "LPG-installatie: keuring en tankdatum checken"
@@ -32276,10 +31957,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 7.5,
-   "prijs": 6.5,
+   "prijs": 6.6,
    "bouwjaar": 4.8
   },
-  "score": 65.0,
+  "score": 65.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -32422,10 +32103,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.7,
-   "prijs": 7.3,
+   "prijs": 7.4,
    "bouwjaar": 6.0
   },
-  "score": 58.8,
+  "score": 58.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -32494,10 +32175,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 6.0
   },
-  "score": 61.4,
+  "score": 61.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -32790,10 +32471,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 3.5,
-   "prijs": 0.6,
+   "prijs": 0.7,
    "bouwjaar": 6.0
   },
-  "score": 50.9,
+  "score": 51.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -33297,10 +32978,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 9.4,
-   "prijs": 8.3,
+   "prijs": 8.4,
    "bouwjaar": 5.4
   },
-  "score": 63.9,
+  "score": 64.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -33375,10 +33056,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.6,
-   "prijs": 6.2,
+   "prijs": 6.3,
    "bouwjaar": 4.8
   },
-  "score": 57.4,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -33453,84 +33134,6 @@
   "rust": null
  },
  {
-  "id": "wp_p614xqyod765",
-  "source": "Wallapop",
-  "country": "ES",
-  "url": "https://es.wallapop.com/item/mercedes-benz-190-1984-1141697931",
-  "title": "Mercedes-Benz 190 1984",
-  "price": 3850,
-  "year": 1984,
-  "mileage": 383039,
-  "location": "Valdemoro, Madrid",
-  "image": "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416669.jpg?pictureSize=W640",
-  "images": [
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416669.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416691.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416719.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416749.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416768.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416784.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416814.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416845.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416856.jpg?pictureSize=W640",
-   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416869.jpg?pictureSize=W640"
-  ],
-  "series": "W201",
-  "model": "190",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 1,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "handgeschakeld",
-  "signals_good": [],
-  "signals_bad": [
-   "geen keuring"
-  ],
-  "source_module": "wallapop",
-  "price_prev": null,
-  "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 9.0,
-   "toll": {
-    "km": 1873,
-    "fuel_cost": 371,
-    "toll": 110,
-    "cost": 481,
-    "hours": 19.7
-   },
-   "free": {
-    "km": 2153,
-    "fuel_cost": 426,
-    "toll": 0,
-    "cost": 426,
-    "hours": 33.1
-   }
-  },
-  "trip_cost": 426,
-  "punten": {
-   "roest": 24.0,
-   "motor": 10.8,
-   "staat": 3.0,
-   "km": 0.0,
-   "prijs": 8.5,
-   "bouwjaar": 4.2
-  },
-  "score": 50.5,
-  "ai_reject": false,
-  "let_op": [
-   "Hoge kilometerstand",
-   "Advertentie noemt: geen keuring"
-  ],
-  "rust": null
- },
- {
   "id": "cj_44815956",
   "source": "CustoJusto",
   "country": "PT",
@@ -33586,10 +33189,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 5.5,
+   "prijs": 5.6,
    "bouwjaar": 5.4
   },
-  "score": 56.5,
+  "score": 56.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -33783,12 +33386,7 @@
   "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
-  "also_on": [
-   {
-    "source": "Standvirtual",
-    "url": "https://www.standvirtual.com/carros/anuncio/mercedes-benz-w201-ver-d-2-5-ID8Q1rNP.html"
-   }
-  ],
+  "also_on": [],
   "trip": {
    "fuel": "diesel",
    "l100": 7.5,
@@ -34009,10 +33607,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.2,
-   "prijs": 0.6,
+   "prijs": 0.8,
    "bouwjaar": 6.0
   },
-  "score": 55.6,
+  "score": 55.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -34139,10 +33737,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 9.0,
-   "prijs": 0.5,
+   "prijs": 0.6,
    "bouwjaar": 6.0
   },
-  "score": 58.1,
+  "score": 58.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -34269,10 +33867,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 6.8,
-   "prijs": 3.2,
+   "prijs": 3.3,
    "bouwjaar": 4.8
   },
-  "score": 57.4,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -34333,10 +33931,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.4,
-   "prijs": 8.4,
+   "prijs": 8.1,
    "bouwjaar": 5.4
   },
-  "score": 66.2,
+  "score": 65.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -34661,10 +34259,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 8.8,
-   "prijs": 7.0,
+   "prijs": 7.1,
    "bouwjaar": 4.8
   },
-  "score": 65.0,
+  "score": 65.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -34983,10 +34581,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.5,
-   "prijs": 5.6,
+   "prijs": 5.1,
    "bouwjaar": 6.0
   },
-  "score": 64.1,
+  "score": 63.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -35133,7 +34731,7 @@
   "country": "DE",
   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-e-260/3500249352-216-3918",
   "title": "Mercedes Benz W124 / E 260",
-  "price": 5999,
+  "price": 5499,
   "year": 1987,
   "mileage": 160000,
   "location": "04442 Zwenkau",
@@ -35153,7 +34751,7 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "kleinanzeigen",
-  "price_prev": null,
+  "price_prev": 5999,
   "first_seen": "2026-10-12",
   "last_seen": "2026-12-16",
   "active": true,
@@ -35183,10 +34781,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.5,
-   "prijs": 5.4,
+   "prijs": 5.7,
    "bouwjaar": 6.0
   },
-  "score": 65.9,
+  "score": 66.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -35361,7 +34959,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -35389,10 +34987,10 @@
    "motor": 18.0,
    "staat": 9.6,
    "km": 3.3,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 4.8
   },
-  "score": 70.6,
+  "score": 70.5,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -35590,10 +35188,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 6.9,
-   "prijs": 4.7,
+   "prijs": 4.8,
    "bouwjaar": 5.4
   },
-  "score": 59.6,
+  "score": 59.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -35654,10 +35252,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.1,
-   "prijs": 6.7,
+   "prijs": 6.8,
    "bouwjaar": 6.0
   },
-  "score": 61.6,
+  "score": 61.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -35861,10 +35459,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.4,
-   "prijs": 5.3,
+   "prijs": 5.4,
    "bouwjaar": 4.2
   },
-  "score": 56.7,
+  "score": 56.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -35900,7 +35498,7 @@
   "source_module": "wallapop",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-16",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -35928,10 +35526,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 8.7,
-   "prijs": 1.0,
+   "prijs": 1.3,
    "bouwjaar": 5.4
   },
-  "score": 59.5,
+  "score": 59.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -36253,10 +35851,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.7,
-   "prijs": 1.9,
+   "prijs": 2.1,
    "bouwjaar": 4.8
   },
-  "score": 54.2,
+  "score": 54.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -36383,10 +35981,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.5,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 6.0
   },
-  "score": 65.0,
+  "score": 65.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -36515,6 +36113,73 @@
    "bouwjaar": 6.0
   },
   "score": 67.7,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "ka_3444071722",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-300-e-500e-umbau-/3444071722-216-1573",
+  "title": "Mercedes-Benz W124 -300 E (500E-Umbau)",
+  "price": 20000,
+  "year": 1985,
+  "mileage": 160000,
+  "location": "42289 Heckinghausen",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45917a40-7011-4412-b4a6-750a0f559564?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45917a40-7011-4412-b4a6-750a0f559564?rule=$_59.AUTO"
+  ],
+  "series": "W124",
+  "model": "300E",
+  "fuel": "benzine",
+  "cyl": 6,
+  "lpg_score": 3,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [
+   "roestvrij",
+   "H-kenteken"
+  ],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": null,
+  "first_seen": "2026-10-12",
+  "last_seen": "2026-12-16",
+  "active": true,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 12.0,
+   "toll": {
+    "km": 209,
+    "fuel_cost": 55,
+    "toll": 0,
+    "cost": 55,
+    "hours": 2.2
+   },
+   "free": {
+    "km": 209,
+    "fuel_cost": 55,
+    "toll": 0,
+    "cost": 55,
+    "hours": 2.2
+   }
+  },
+  "trip_cost": 55,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 9.6,
+   "km": 6.5,
+   "prijs": 0.0,
+   "bouwjaar": 4.8
+  },
+  "score": 62.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -36855,10 +36520,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.1,
-   "prijs": 5.0,
+   "prijs": 5.2,
    "bouwjaar": 5.4
   },
-  "score": 60.9,
+  "score": 61.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -36922,12 +36587,93 @@
    "motor": 10.8,
    "staat": 9.6,
    "km": 1.8,
-   "prijs": 1.2,
+   "prijs": 1.3,
    "bouwjaar": 3.6
   },
-  "score": 51.0,
+  "score": 51.1,
   "ai_reject": false,
   "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "as24_de_5cfd63e0-2434-454d-a6f2-2ab1f76db381",
+  "source": "AutoScout24",
+  "country": "DE",
+  "url": "https://www.autoscout24.de/angebote/mercedes-benz-190-e-2-3-16-ruef-1hd-dt-fzg-lorinser-orig-zusta-benzin-schwarz-cat_ma47gr1846ge628va3182mt2713tr480493-5cfd63e0-2434-454d-a6f2-2ab1f76db381",
+  "title": "Mercedes-Benz 190 E 2.3-16 RÜF |1Hd|DT.FZG|LORINSER|ORIG.ZUSTA",
+  "price": 48990,
+  "year": 1987,
+  "mileage": 76028,
+  "location": "86551 Aichach",
+  "image": "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_780938bd-3a49-4975-8454-56ae8743e3d1.jpg/250x188.webp",
+  "images": [
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_780938bd-3a49-4975-8454-56ae8743e3d1.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_9af06ffb-7009-443c-9a40-2694df5f99bf.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_342e3252-9f8b-4e2f-876c-f09a75576b3e.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_1a4030ba-80e3-4695-ae3d-40c9051d173d.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_88a287a0-dd36-4bc1-87ff-21b8517663e5.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_6421767e-6f28-427f-ba78-47a350ccb86f.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_0e7e7317-7ca8-41eb-9697-0474be8dd74b.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_f0a9ce5b-cba0-4b0a-aa0f-546dfb5ff26d.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_e2086833-969a-4576-aa0b-c7bbb8aa589d.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_621bdf24-bcd4-4906-90e9-2f9bc263ead6.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_fbe79a80-781e-4128-884a-61bdd1406955.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_bc565360-d05e-4775-8bf7-928b88e041a4.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_e3c4c160-99e0-4747-8f77-39499b51ca25.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_a11bf988-291a-417a-bcd2-3a69f0278a63.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_d81f81c3-29e0-4edc-932b-57cdfe8a1d50.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/5cfd63e0-2434-454d-a6f2-2ab1f76db381_67cd9416-fcce-4874-8c31-d34f940a98ff.jpg/250x188.webp"
+  ],
+  "series": "W201",
+  "model": "190E 2.3-16",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 0,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "autoscout24",
+  "price_prev": null,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 10.5,
+   "toll": {
+    "km": 732,
+    "fuel_cost": 169,
+    "toll": 0,
+    "cost": 169,
+    "hours": 7.7
+   },
+   "free": {
+    "km": 732,
+    "fuel_cost": 169,
+    "toll": 0,
+    "cost": 169,
+    "hours": 7.7
+   }
+  },
+  "trip_cost": 169,
+  "punten": {
+   "roest": 24.0,
+   "motor": 5.4,
+   "staat": 6.0,
+   "km": 9.4,
+   "prijs": 0.0,
+   "bouwjaar": 6.0
+  },
+  "score": 50.8,
+  "ai_reject": false,
+  "let_op": [
+   "16V Cosworth: niet geschikt voor LPG"
+  ],
   "rust": null
  },
  {
@@ -37193,10 +36939,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.6,
-   "prijs": 1.3,
+   "prijs": 1.4,
    "bouwjaar": 6.0
   },
-  "score": 56.7,
+  "score": 56.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -37392,10 +37138,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 10.5,
-   "prijs": 6.2,
+   "prijs": 6.4,
    "bouwjaar": 6.0
   },
-  "score": 67.1,
+  "score": 67.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -37459,10 +37205,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 5.5,
+   "prijs": 5.4,
    "bouwjaar": 5.4
   },
-  "score": 63.7,
+  "score": 63.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -37525,10 +37271,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 7.1,
-   "prijs": 3.2,
+   "prijs": 3.3,
    "bouwjaar": 6.0
   },
-  "score": 58.9,
+  "score": 59.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -37867,10 +37613,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 9.5,
-   "prijs": 0.5,
+   "prijs": 0.6,
    "bouwjaar": 3.6
   },
-  "score": 54.4,
+  "score": 54.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -38069,10 +37815,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 0.2,
+   "prijs": 0.4,
    "bouwjaar": 6.0
   },
-  "score": 57.8,
+  "score": 58.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -38136,10 +37882,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.0,
-   "prijs": 6.1,
+   "prijs": 6.2,
    "bouwjaar": 3.6
   },
-  "score": 57.5,
+  "score": 57.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -38351,10 +38097,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.8,
-   "prijs": 5.1,
+   "prijs": 5.0,
    "bouwjaar": 6.0
   },
-  "score": 62.9,
+  "score": 62.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -38548,10 +38294,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 3.1,
-   "prijs": 6.3,
+   "prijs": 6.5,
    "bouwjaar": 5.4
   },
-  "score": 59.2,
+  "score": 59.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -38620,10 +38366,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.6,
-   "prijs": 2.7,
+   "prijs": 2.8,
    "bouwjaar": 5.4
   },
-  "score": 57.5,
+  "score": 57.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -39033,10 +38779,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.0,
-   "prijs": 8.2,
+   "prijs": 8.3,
    "bouwjaar": 6.0
   },
-  "score": 67.2,
+  "score": 67.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -39235,10 +38981,10 @@
    "motor": 14.4,
    "staat": 3.0,
    "km": 10.4,
-   "prijs": 7.4,
+   "prijs": 7.5,
    "bouwjaar": 6.0
   },
-  "score": 65.2,
+  "score": 65.3,
   "ai_reject": false,
   "let_op": [
    "Advertentie noemt: opknapper/sloop"
@@ -39304,10 +39050,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.6,
-   "prijs": 2.0,
+   "prijs": 2.1,
    "bouwjaar": 6.0
   },
-  "score": 57.4,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -39445,6 +39191,72 @@
   "rust": null
  },
  {
+  "id": "sv_8097777333",
+  "source": "Standvirtual",
+  "country": "PT",
+  "url": "https://www.standvirtual.com/carros/anuncio/mercedes-benz-w201-ver-d-2-5-ID8Q1rNP.html",
+  "title": "Mercedes-Benz W201 (1982-1993) 190 D 2.5",
+  "price": 7970,
+  "year": 1986,
+  "mileage": 363000,
+  "location": "Mafra, Lisboa",
+  "image": "https://ireland.apollo.olxcdn.com/v1/files/vt8s9qgx936b3-STDVTLPT/image;s=640x480",
+  "images": [
+   "https://ireland.apollo.olxcdn.com/v1/files/vt8s9qgx936b3-STDVTLPT/image;s=640x480"
+  ],
+  "series": "W201",
+  "model": "190D 2.5",
+  "fuel": "diesel",
+  "cyl": 5,
+  "lpg_score": 0,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "standvirtual",
+  "price_prev": null,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "diesel",
+   "l100": 7.5,
+   "toll": {
+    "km": 2317,
+    "fuel_cost": 417,
+    "toll": 130,
+    "cost": 547,
+    "hours": 24.4
+   },
+   "free": {
+    "km": 2664,
+    "fuel_cost": 480,
+    "toll": 0,
+    "cost": 480,
+    "hours": 41.0
+   }
+  },
+  "trip_cost": 480,
+  "punten": {
+   "roest": 24.0,
+   "motor": 16.2,
+   "staat": 6.0,
+   "km": 3.3,
+   "prijs": 5.0,
+   "bouwjaar": 5.4
+  },
+  "score": 59.9,
+  "ai_reject": false,
+  "let_op": [
+   "Hoge kilometerstand"
+  ],
+  "rust": null
+ },
+ {
   "id": "2dh_m2472030801",
   "source": "2dehands",
   "country": "BE",
@@ -39569,81 +39381,14 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.9,
-   "prijs": 4.0,
+   "prijs": 4.2,
    "bouwjaar": 4.8
   },
-  "score": 60.1,
+  "score": 60.3,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
   ],
-  "rust": null
- },
- {
-  "id": "mp_m2472354770",
-  "source": "Marktplaats",
-  "country": "NL",
-  "url": "https://www.marktplaats.nl/v/auto-s/mercedes-benz/m2472354770-mercedes-benz-190-serie-2-5-d-automaat-1987-oldtimer",
-  "title": "Mercedes-Benz 190-serie 2.5 D Automaat 1987 Oldtimer",
-  "price": 11950,
-  "year": 1987,
-  "mileage": 168498,
-  "location": "Helmond",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ddc8c2e5-ba22-43ea-9a19-ebf100a9cbf8?rule=ecg_mp_eps$_82.jpg",
-  "images": [
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ddc8c2e5-ba22-43ea-9a19-ebf100a9cbf8?rule=ecg_mp_eps$_82.jpg",
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c964822b-dcc4-4014-bfd3-c35bd6c69c3e?rule=ecg_mp_eps$_82.jpg",
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2b3fef4e-5e90-433c-9afd-585d9f30070c?rule=ecg_mp_eps$_82.jpg",
-   "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4241d217-99d7-4b47-8992-ba93da7963e3?rule=ecg_mp_eps$_82.jpg"
-  ],
-  "series": "W201",
-  "model": "190D 2.5",
-  "fuel": "diesel",
-  "cyl": 5,
-  "lpg_score": 0,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "automaat",
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "marktplaats",
-  "price_prev": null,
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-09",
-  "active": false,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "diesel",
-   "l100": 7.5,
-   "toll": {
-    "km": 101,
-    "fuel_cost": 18,
-    "toll": 0,
-    "cost": 18,
-    "hours": 1.1
-   },
-   "free": {
-    "km": 101,
-    "fuel_cost": 18,
-    "toll": 0,
-    "cost": 18,
-    "hours": 1.1
-   }
-  },
-  "trip_cost": 18,
-  "punten": {
-   "roest": 24.0,
-   "motor": 16.2,
-   "staat": 6.0,
-   "km": 8.0,
-   "prijs": 1.0,
-   "bouwjaar": 6.0
-  },
-  "score": 61.2,
-  "ai_reject": false,
-  "let_op": [],
   "rust": null
  },
  {
@@ -40044,10 +39789,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 2.3,
+   "prijs": 2.2,
    "bouwjaar": 4.8
   },
-  "score": 61.1,
+  "score": 61.0,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -40318,10 +40063,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 6.0
   },
-  "score": 61.4,
+  "score": 61.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -40397,10 +40142,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 6.0
   },
-  "score": 61.4,
+  "score": 61.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -40731,10 +40476,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 7.5,
+   "prijs": 7.7,
    "bouwjaar": 6.0
   },
-  "score": 63.4,
+  "score": 63.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -40798,10 +40543,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 0.9,
-   "prijs": 4.5,
+   "prijs": 4.0,
    "bouwjaar": 5.4
   },
-  "score": 58.8,
+  "score": 58.3,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -41419,10 +41164,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.6,
-   "prijs": 0.9,
+   "prijs": 1.0,
    "bouwjaar": 6.0
   },
-  "score": 56.3,
+  "score": 56.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -42130,10 +41875,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.8,
-   "prijs": 5.5,
+   "prijs": 5.6,
    "bouwjaar": 5.4
   },
-  "score": 60.5,
+  "score": 60.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -42194,10 +41939,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.8,
-   "prijs": 6.7,
+   "prijs": 6.8,
    "bouwjaar": 5.4
   },
-  "score": 59.7,
+  "score": 59.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -42328,10 +42073,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 5.9,
-   "prijs": 8.8,
+   "prijs": 8.9,
    "bouwjaar": 5.4
   },
-  "score": 66.3,
+  "score": 66.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -42456,10 +42201,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.0,
-   "prijs": 3.2,
+   "prijs": 3.1,
    "bouwjaar": 5.4
   },
-  "score": 59.6,
+  "score": 59.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -42732,6 +42477,85 @@
   "rust": null
  },
  {
+  "id": "as24_nl_e790b172-dc4c-4448-8130-256c4c4514fd",
+  "source": "AutoScout24",
+  "country": "NL",
+  "url": "https://www.autoscout24.nl/aanbod/mercedes-benz-230-te-online-auction-benzine-grijs-cat_ma47gr202535-e790b172-dc4c-4448-8130-256c4c4514fd",
+  "title": "Mercedes-Benz 230 TE - ONLINE AUCTION",
+  "price": 2000,
+  "year": 1987,
+  "mileage": 156626,
+  "location": "1422 AE UITHOORN",
+  "image": "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_bcbbb4bf-7473-44cc-ba17-2bcc7b4b7c15.jpg/250x188.webp",
+  "images": [
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_bcbbb4bf-7473-44cc-ba17-2bcc7b4b7c15.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_d4d2e068-1ad1-4bad-bb2b-9b2de792a682.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_f1049619-f7d3-4fdd-a344-20aa83eead59.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_7242ad48-b637-4e86-aca9-cca2d31ade23.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_2e184768-13ef-4ff1-af5a-437437cd3de6.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_a279c3ce-99c5-4d49-85c0-94dd02d23f4f.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_addf6fd3-8180-46a3-89f8-2b75c28eb431.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_f52d87b5-ad7f-490c-ab7b-a754b6d6690d.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_d041e439-04ba-4787-830b-a0bbf1a456ab.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_5901a8e9-04a1-47e9-8682-8433c345d9af.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_6a631b33-f3c7-4def-b584-06e920eb19a5.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_6fd35e1f-c00d-4822-a51d-6049bc1de965.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_d47ef95f-bbdb-481b-803f-cd9b7b6652a7.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_c07516f6-8362-4fe1-b01c-56bad178c76d.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_10c2abfd-31a9-42d2-8972-707d22ae9b97.jpg/250x188.webp",
+   "https://prod.pictures.autoscout24.net/listing-images/e790b172-dc4c-4448-8130-256c4c4514fd_371a1679-1b43-4a87-827d-d140cd80839f.jpg/250x188.webp"
+  ],
+  "series": "W124",
+  "model": "230TE",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 2,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "autoscout24",
+  "price_prev": null,
+  "first_seen": "2026-11-24",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 10.5,
+   "toll": {
+    "km": 40,
+    "fuel_cost": 9,
+    "toll": 0,
+    "cost": 9,
+    "hours": 0.4
+   },
+   "free": {
+    "km": 40,
+    "fuel_cost": 9,
+    "toll": 0,
+    "cost": 9,
+    "hours": 0.4
+   }
+  },
+  "trip_cost": 9,
+  "punten": {
+   "roest": 24.0,
+   "motor": 14.4,
+   "staat": 6.0,
+   "km": 6.6,
+   "prijs": 9.0,
+   "bouwjaar": 6.0
+  },
+  "score": 66.0,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
   "id": "ka_3581230924",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -42933,10 +42757,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 2.1,
-   "prijs": 3.6,
+   "prijs": 3.9,
    "bouwjaar": 5.4
   },
-  "score": 55.5,
+  "score": 55.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -43000,10 +42824,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 3.8,
-   "prijs": 1.0,
+   "prijs": 1.3,
    "bouwjaar": 6.0
   },
-  "score": 55.2,
+  "score": 55.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -43212,10 +43036,74 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.8,
-   "prijs": 2.0,
+   "prijs": 2.1,
    "bouwjaar": 5.4
   },
-  "score": 56.0,
+  "score": 56.1,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "ka_3580463890",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-190-2-0-automatic/3580463890-216-5195",
+  "title": "Mercedes 190 2,0 Automatic",
+  "price": 4500,
+  "year": 1983,
+  "mileage": 212000,
+  "location": "67547 Worms",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/feb34780-ea60-4028-aad2-ceef827b4921?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/feb34780-ea60-4028-aad2-ceef827b4921?rule=$_59.AUTO"
+  ],
+  "series": "W201",
+  "model": "190",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 1,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "automaat",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": 4700,
+  "first_seen": "2026-11-23",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 9.0,
+   "toll": {
+    "km": 445,
+    "fuel_cost": 88,
+    "toll": 0,
+    "cost": 88,
+    "hours": 4.7
+   },
+   "free": {
+    "km": 445,
+    "fuel_cost": 88,
+    "toll": 0,
+    "cost": 88,
+    "hours": 4.7
+   }
+  },
+  "trip_cost": 88,
+  "punten": {
+   "roest": 24.0,
+   "motor": 10.8,
+   "staat": 6.0,
+   "km": 4.7,
+   "prijs": 8.1,
+   "bouwjaar": 3.6
+  },
+  "score": 57.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -43424,11 +43312,11 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.2,
-   "prijs": 2.7,
+   "prijs": 2.6,
    "bouwjaar": 5.4,
    "al op LPG": 3
   },
-  "score": 64.3,
+  "score": 64.2,
   "ai_reject": false,
   "let_op": [
    "LPG-installatie: keuring en tankdatum checken"
@@ -44079,6 +43967,70 @@
   "rust": null
  },
  {
+  "id": "ka_3579122644",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-300ce-coupe-sportline-m103-oldtimer/3579122644-216-4830",
+  "title": "Mercedes Benz W124 300CE Coupe Sportline M103 Oldtimer",
+  "price": 5500,
+  "year": 1987,
+  "mileage": 293000,
+  "location": "35091 Cölbe",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c44d5126-fd08-4ae4-8fe9-29fc70c15e00?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c44d5126-fd08-4ae4-8fe9-29fc70c15e00?rule=$_59.AUTO"
+  ],
+  "series": "W124",
+  "model": "300CE",
+  "fuel": "benzine",
+  "cyl": 6,
+  "lpg_score": 3,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": null,
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 12.0,
+   "toll": {
+    "km": 354,
+    "fuel_cost": 94,
+    "toll": 0,
+    "cost": 94,
+    "hours": 3.7
+   },
+   "free": {
+    "km": 354,
+    "fuel_cost": 94,
+    "toll": 0,
+    "cost": 94,
+    "hours": 3.7
+   }
+  },
+  "trip_cost": 94,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 6.0,
+   "km": 2.0,
+   "prijs": 9.0,
+   "bouwjaar": 6.0
+  },
+  "score": 65.0,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
   "id": "ka_3578314387",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -44401,10 +44353,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.6,
-   "prijs": 0.9,
+   "prijs": 1.0,
    "bouwjaar": 6.0
   },
-  "score": 56.3,
+  "score": 56.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -44465,12 +44417,81 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.6,
-   "prijs": 8.4,
+   "prijs": 8.5,
    "bouwjaar": 6.0
   },
-  "score": 61.8,
+  "score": 61.9,
   "ai_reject": false,
   "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "2dh_m2468046290",
+  "source": "2dehands",
+  "country": "BE",
+  "url": "https://www.2dehands.be/v/auto-s/mercedes-benz/m2468046290-mercedes-glc-300e-43-900-leasing-1-132-m-ref-6775",
+  "title": "Mercedes GLC 300e - 43.900€ - Leasing 1.132€/M - REF 6775",
+  "price": 43900,
+  "year": null,
+  "mileage": 42679,
+  "location": "Waregem",
+  "image": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/7b85fbd0-3115-4818-aaa7-e667e666627d?rule=ecg_mp_eps$_82.jpg",
+  "images": [
+   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/7b85fbd0-3115-4818-aaa7-e667e666627d?rule=ecg_mp_eps$_82.jpg",
+   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a251cbb8-d534-437e-b8b7-e905518126e5?rule=ecg_mp_eps$_82.jpg",
+   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d33cb9e4-6077-4b3f-9747-a11fed9585cb?rule=ecg_mp_eps$_82.jpg",
+   "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/fd1c1cb4-2a39-4e4e-a7a3-00c42927a769?rule=ecg_mp_eps$_82.jpg"
+  ],
+  "series": "W124",
+  "model": "300E",
+  "fuel": "benzine",
+  "cyl": 6,
+  "lpg_score": 3,
+  "has_lpg": false,
+  "year_known": false,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "tweedehands",
+  "price_prev": null,
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 12.0,
+   "toll": {
+    "km": 240,
+    "fuel_cost": 63,
+    "toll": 0,
+    "cost": 63,
+    "hours": 2.5
+   },
+   "free": {
+    "km": 240,
+    "fuel_cost": 63,
+    "toll": 0,
+    "cost": 63,
+    "hours": 2.5
+   }
+  },
+  "trip_cost": 63,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 6.0,
+   "km": 10.5,
+   "prijs": 0.0,
+   "bouwjaar": 2.4
+  },
+  "score": 60.9,
+  "ai_reject": false,
+  "let_op": [
+   "Bouwjaar onbekend"
+  ],
   "rust": null
  },
  {
@@ -44531,10 +44552,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 6.0,
-   "prijs": 5.9,
+   "prijs": 6.0,
    "bouwjaar": 6.0
   },
-  "score": 67.7,
+  "score": 67.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -44677,10 +44698,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.9,
-   "prijs": 6.9,
+   "prijs": 7.1,
    "bouwjaar": 6.0
   },
-  "score": 64.2,
+  "score": 64.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -44812,10 +44833,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 6.1,
-   "prijs": 7.2,
+   "prijs": 7.3,
    "bouwjaar": 5.4
   },
-  "score": 61.3,
+  "score": 61.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -45300,10 +45321,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 3.8,
-   "prijs": 6.7,
+   "prijs": 6.8,
    "bouwjaar": 4.8
   },
-  "score": 56.1,
+  "score": 56.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -45364,10 +45385,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.0,
-   "prijs": 4.6,
+   "prijs": 4.7,
    "bouwjaar": 4.2
   },
-  "score": 57.6,
+  "score": 57.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -45762,6 +45783,75 @@
   "rust": null
  },
  {
+  "id": "wp_w67vmegon76x",
+  "source": "Wallapop",
+  "country": "ES",
+  "url": "https://es.wallapop.com/item/mercedes-benz-e300-1986-1325496704",
+  "title": "Mercedes-Benz E300 1986",
+  "price": 4300,
+  "year": 1986,
+  "mileage": null,
+  "location": "Barcelona, Barcelona",
+  "image": "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730139.jpg?pictureSize=W640",
+  "images": [
+   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730139.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730146.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730156.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730164.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730180.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lx/5z/__/c10420p1325496704/i6872730191.jpg?pictureSize=W640"
+  ],
+  "series": "W124",
+  "model": "300D",
+  "fuel": "diesel",
+  "cyl": 6,
+  "lpg_score": 0,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "wallapop",
+  "price_prev": null,
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-12-09",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "diesel",
+   "l100": 9.0,
+   "toll": {
+    "km": 1529,
+    "fuel_cost": 330,
+    "toll": 110,
+    "cost": 440,
+    "hours": 16.1
+   },
+   "free": {
+    "km": 1758,
+    "fuel_cost": 380,
+    "toll": 0,
+    "cost": 380,
+    "hours": 27.0
+   }
+  },
+  "trip_cost": 380,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 6.0,
+   "km": 4.8,
+   "prijs": 8.4,
+   "bouwjaar": 5.4
+  },
+  "score": 66.6,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
   "id": "ka_3574712830",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -46077,10 +46167,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 2.4,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 5.4
   },
-  "score": 56.7,
+  "score": 56.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -46835,11 +46925,11 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.2,
-   "prijs": 5.4,
+   "prijs": 5.6,
    "bouwjaar": 4.8,
    "al op LPG": 3
   },
-  "score": 63.8,
+  "score": 64.0,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)",
@@ -46982,10 +47072,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 9.2,
-   "prijs": 8.0,
+   "prijs": 8.1,
    "bouwjaar": 6.0
   },
-  "score": 64.0,
+  "score": 64.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -47115,10 +47205,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.1,
-   "prijs": 7.5,
+   "prijs": 7.6,
    "bouwjaar": 5.4
   },
-  "score": 58.8,
+  "score": 58.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -47534,10 +47624,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 6.9,
-   "prijs": 6.5,
+   "prijs": 6.6,
    "bouwjaar": 6.0
   },
-  "score": 62.0,
+  "score": 62.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -47732,10 +47822,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 4.9,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 4.2
   },
-  "score": 59.8,
+  "score": 59.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -48418,10 +48508,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 7.4,
+   "prijs": 7.5,
    "bouwjaar": 2.4
   },
-  "score": 55.4,
+  "score": 55.5,
   "ai_reject": false,
   "let_op": [
    "Bouwjaar onbekend"
@@ -48556,10 +48646,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.0,
-   "prijs": 4.8,
+   "prijs": 4.9,
    "bouwjaar": 3.6
   },
-  "score": 56.2,
+  "score": 56.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -48692,10 +48782,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 5.2,
-   "prijs": 5.9,
+   "prijs": 6.0,
    "bouwjaar": 5.4
   },
-  "score": 59.1,
+  "score": 59.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -48830,10 +48920,10 @@
    "motor": 18.0,
    "staat": 9.6,
    "km": 8.5,
-   "prijs": 5.9,
+   "prijs": 5.5,
    "bouwjaar": 6.0
   },
-  "score": 48.0,
+  "score": 47.6,
   "ai_reject": false,
   "let_op": [
    "Roest op dorpels",
@@ -48975,10 +49065,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.1,
-   "prijs": 7.8,
+   "prijs": 8.0,
    "bouwjaar": 6.0
   },
-  "score": 65.3,
+  "score": 65.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -49303,10 +49393,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.2,
-   "prijs": 6.7,
+   "prijs": 6.8,
    "bouwjaar": 6.0
   },
-  "score": 61.7,
+  "score": 61.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -50068,10 +50158,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.9,
-   "prijs": 5.0,
+   "prijs": 5.2,
    "bouwjaar": 6.0
   },
-  "score": 62.3,
+  "score": 62.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -50135,10 +50225,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 3.6,
-   "prijs": 3.0,
+   "prijs": 3.2,
    "bouwjaar": 6.0
   },
-  "score": 57.0,
+  "score": 57.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -50266,10 +50356,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.0,
-   "prijs": 4.8,
+   "prijs": 4.9,
    "bouwjaar": 3.6
   },
-  "score": 56.2,
+  "score": 56.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -50412,10 +50502,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 2.5,
-   "prijs": 2.3,
+   "prijs": 2.6,
    "bouwjaar": 5.4
   },
-  "score": 54.6,
+  "score": 54.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -50546,10 +50636,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 8.3,
-   "prijs": 3.4,
+   "prijs": 3.5,
    "bouwjaar": 4.2
   },
-  "score": 56.7,
+  "score": 56.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -50824,10 +50914,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 6.2,
+   "prijs": 6.4,
    "bouwjaar": 5.4
   },
-  "score": 63.9,
+  "score": 64.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -51087,10 +51177,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 3.1,
-   "prijs": 6.0,
+   "prijs": 5.6,
    "bouwjaar": 5.4
   },
-  "score": 64.3,
+  "score": 63.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -51153,10 +51243,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 6.7,
-   "prijs": 6.3,
+   "prijs": 6.4,
    "bouwjaar": 4.8
   },
-  "score": 64.0,
+  "score": 64.1,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -51290,10 +51380,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 2.4,
-   "prijs": 8.1,
+   "prijs": 8.2,
    "bouwjaar": 5.4
   },
-  "score": 58.5,
+  "score": 58.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -51407,10 +51497,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.9,
-   "prijs": 4.0,
+   "prijs": 3.5,
    "bouwjaar": 2.4
   },
-  "score": 59.3,
+  "score": 58.8,
   "ai_reject": false,
   "let_op": [
    "Bouwjaar onbekend"
@@ -51545,10 +51635,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 8.1,
-   "prijs": 2.0,
+   "prijs": 2.1,
    "bouwjaar": 3.6
   },
-  "score": 56.3,
+  "score": 56.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -51816,10 +51906,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.4,
-   "prijs": 2.7,
+   "prijs": 2.6,
    "bouwjaar": 6.0
   },
-  "score": 60.1,
+  "score": 60.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -51883,10 +51973,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 6.0,
+   "prijs": 5.9,
    "bouwjaar": 4.8
   },
-  "score": 64.3,
+  "score": 64.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -52014,10 +52104,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 7.5,
+   "prijs": 7.2,
    "bouwjaar": 6.0
   },
-  "score": 67.5,
+  "score": 67.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -52504,10 +52594,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.7,
-   "prijs": 0.5,
+   "prijs": 0.6,
    "bouwjaar": 5.4
   },
-  "score": 53.4,
+  "score": 53.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -52568,10 +52658,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.1,
-   "prijs": 8.4,
+   "prijs": 8.1,
    "bouwjaar": 5.4
   },
-  "score": 64.9,
+  "score": 64.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -52701,10 +52791,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 6.9,
-   "prijs": 6.9,
+   "prijs": 7.1,
    "bouwjaar": 6.0
   },
-  "score": 83.8,
+  "score": 84.0,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -52775,10 +52865,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 2.6,
+   "prijs": 2.7,
    "bouwjaar": 2.4
   },
-  "score": 50.6,
+  "score": 50.7,
   "ai_reject": false,
   "let_op": [
    "Bouwjaar onbekend"
@@ -53195,10 +53285,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.2,
-   "prijs": 5.0,
+   "prijs": 5.1,
    "bouwjaar": 6.0
   },
-  "score": 56.0,
+  "score": 56.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -53259,10 +53349,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.2,
-   "prijs": 5.3,
+   "prijs": 5.4,
    "bouwjaar": 4.8
   },
-  "score": 57.1,
+  "score": 57.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -53529,10 +53619,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.5,
-   "prijs": 2.8,
+   "prijs": 3.1,
    "bouwjaar": 5.4
   },
-  "score": 57.1,
+  "score": 57.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -53608,10 +53698,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.2,
-   "prijs": 5.0,
+   "prijs": 5.2,
    "bouwjaar": 5.4
   },
-  "score": 59.0,
+  "score": 59.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -53739,10 +53829,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.5,
-   "prijs": 3.7,
+   "prijs": 3.9,
    "bouwjaar": 5.4
   },
-  "score": 58.0,
+  "score": 58.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -53818,10 +53908,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 9.2,
-   "prijs": 0.9,
+   "prijs": 1.1,
    "bouwjaar": 6.0
   },
-  "score": 60.5,
+  "score": 60.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54150,10 +54240,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.7,
-   "prijs": 6.3,
+   "prijs": 6.4,
    "bouwjaar": 6.0
   },
-  "score": 60.8,
+  "score": 60.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54284,10 +54374,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 4.3,
+   "prijs": 4.5,
    "bouwjaar": 5.4
   },
-  "score": 58.9,
+  "score": 59.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54348,10 +54438,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 5.9,
+   "prijs": 6.0,
    "bouwjaar": 5.4
   },
-  "score": 59.3,
+  "score": 59.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54412,10 +54502,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 9.2,
-   "prijs": 0.9,
+   "prijs": 1.1,
    "bouwjaar": 6.0
   },
-  "score": 60.5,
+  "score": 60.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54476,10 +54566,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 0.0,
-   "prijs": 4.9,
+   "prijs": 5.0,
    "bouwjaar": 4.8
   },
-  "score": 50.5,
+  "score": 50.6,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -54746,10 +54836,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 3.9,
-   "prijs": 6.2,
+   "prijs": 6.3,
    "bouwjaar": 3.6
   },
-  "score": 54.5,
+  "score": 54.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54810,10 +54900,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 5.1,
-   "prijs": 5.2,
+   "prijs": 5.4,
    "bouwjaar": 6.0
   },
-  "score": 60.7,
+  "score": 60.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54879,10 +54969,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 3.1,
-   "prijs": 7.3,
+   "prijs": 7.5,
    "bouwjaar": 6.0
   },
-  "score": 62.6,
+  "score": 62.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -55012,10 +55102,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 2.5,
-   "prijs": 8.7,
+   "prijs": 8.8,
    "bouwjaar": 5.4
   },
-  "score": 61.0,
+  "score": 61.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -55224,10 +55314,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.5,
-   "prijs": 7.5,
+   "prijs": 7.6,
    "bouwjaar": 3.6
   },
-  "score": 57.4,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -55423,10 +55513,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 9.5,
-   "prijs": 0.2,
+   "prijs": 0.3,
    "bouwjaar": 4.8
   },
-  "score": 57.1,
+  "score": 57.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -56090,10 +56180,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.3,
-   "prijs": 5.9,
+   "prijs": 6.0,
    "bouwjaar": 3.6
   },
-  "score": 55.6,
+  "score": 55.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -56225,10 +56315,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 6.2,
-   "prijs": 0.1,
+   "prijs": 0.0,
    "bouwjaar": 6.0
   },
-  "score": 62.1,
+  "score": 62.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -56557,10 +56647,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.8,
-   "prijs": 6.5,
+   "prijs": 6.6,
    "bouwjaar": 5.4
   },
-  "score": 58.5,
+  "score": 58.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -56833,10 +56923,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.8,
-   "prijs": 3.5,
+   "prijs": 3.4,
    "bouwjaar": 6.0
   },
-  "score": 63.3,
+  "score": 63.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -56899,10 +56989,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 6.2,
-   "prijs": 0.1,
+   "prijs": 0.0,
    "bouwjaar": 6.0
   },
-  "score": 62.1,
+  "score": 62.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -57106,10 +57196,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.8,
-   "prijs": 3.4,
+   "prijs": 3.5,
    "bouwjaar": 4.8
   },
-  "score": 56.8,
+  "score": 56.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -57322,6 +57412,70 @@
   "rust": null
  },
  {
+  "id": "ka_3550074196",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-260e/3550074196-216-6257",
+  "title": "Mercedes W124 260E",
+  "price": 16900,
+  "year": 1986,
+  "mileage": 29300,
+  "location": "83059 Kolbermoor",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96523f85-59e4-4b3d-b140-d00937217598?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96523f85-59e4-4b3d-b140-d00937217598?rule=$_59.AUTO"
+  ],
+  "series": "W124",
+  "model": "260E",
+  "fuel": "benzine",
+  "cyl": 6,
+  "lpg_score": 3,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": null,
+  "first_seen": "2026-10-24",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 11.5,
+   "toll": {
+    "km": 852,
+    "fuel_cost": 215,
+    "toll": 0,
+    "cost": 215,
+    "hours": 9.0
+   },
+   "free": {
+    "km": 852,
+    "fuel_cost": 215,
+    "toll": 0,
+    "cost": 215,
+    "hours": 9.0
+   }
+  },
+  "trip_cost": 215,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 6.0,
+   "km": 11.0,
+   "prijs": 0.0,
+   "bouwjaar": 5.4
+  },
+  "score": 64.4,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
   "id": "mp_m2456977027",
   "source": "Marktplaats",
   "country": "NL",
@@ -57455,72 +57609,6 @@
   "rust": null
  },
  {
-  "id": "ka_3384334575",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-e-260-6-zylinder-automatik-oldtimer-/3384334575-216-18652",
-  "title": "Mercedes-Benz W124 E 260 6-Zylinder Automatik *Oldtimer*",
-  "price": 8500,
-  "year": 1987,
-  "mileage": 154000,
-  "location": "35418 Buseck",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f220392-9ec6-4a8d-a926-f31c48fb8a72?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f220392-9ec6-4a8d-a926-f31c48fb8a72?rule=$_59.AUTO"
-  ],
-  "series": "W124",
-  "model": "260E",
-  "fuel": "benzine",
-  "cyl": 6,
-  "lpg_score": 3,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": "automaat",
-  "signals_good": [
-   "H-kenteken"
-  ],
-  "signals_bad": [],
-  "source_module": "kleinanzeigen",
-  "price_prev": null,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-12-10",
-  "active": false,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 11.5,
-   "toll": {
-    "km": 373,
-    "fuel_cost": 94,
-    "toll": 0,
-    "cost": 94,
-    "hours": 3.9
-   },
-   "free": {
-    "km": 373,
-    "fuel_cost": 94,
-    "toll": 0,
-    "cost": 94,
-    "hours": 3.9
-   }
-  },
-  "trip_cost": 94,
-  "punten": {
-   "roest": 24.0,
-   "motor": 18.0,
-   "staat": 7.8,
-   "km": 6.7,
-   "prijs": 1.8,
-   "bouwjaar": 6.0
-  },
-  "score": 64.3,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
   "id": "ka_3364349140",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -57644,10 +57732,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.1,
-   "prijs": 2.9,
+   "prijs": 3.1,
    "bouwjaar": 5.4
   },
-  "score": 58.8,
+  "score": 59.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -57710,10 +57798,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 6.7,
-   "prijs": 8.3,
+   "prijs": 8.4,
    "bouwjaar": 4.8
   },
-  "score": 66.0,
+  "score": 66.1,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -57843,10 +57931,10 @@
    "motor": 18.0,
    "staat": 9.6,
    "km": 7.3,
-   "prijs": 2.2,
+   "prijs": 1.6,
    "bouwjaar": 6.0
   },
-  "score": 67.1,
+  "score": 66.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -57978,10 +58066,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.1,
-   "prijs": 0.4,
+   "prijs": 0.2,
    "bouwjaar": 5.4
   },
-  "score": 58.9,
+  "score": 58.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -58111,10 +58199,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.0,
-   "prijs": 7.2,
+   "prijs": 6.8,
    "bouwjaar": 5.4
   },
-  "score": 67.6,
+  "score": 67.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -58584,10 +58672,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 1.0,
-   "prijs": 5.7,
+   "prijs": 5.3,
    "bouwjaar": 5.4
   },
-  "score": 60.1,
+  "score": 59.7,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -58921,10 +59009,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 9.5,
-   "prijs": 0.0,
+   "prijs": 0.2,
    "bouwjaar": 6.0
   },
-  "score": 61.7,
+  "score": 61.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -59258,6 +59346,134 @@
   "rust": null
  },
  {
+  "id": "ka_3543350519",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-190e-w201/3543350519-216-1916",
+  "title": "Mercedes Benz 190E W201",
+  "price": 5299,
+  "year": 1983,
+  "mileage": 183000,
+  "location": "58239 Schwerte",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e94d144-4e35-4cc5-87a7-f393f8fa53d1?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e94d144-4e35-4cc5-87a7-f393f8fa53d1?rule=$_59.AUTO"
+  ],
+  "series": "W201",
+  "model": "190E",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 1,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": 5499,
+  "first_seen": "2026-10-18",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 9.0,
+   "toll": {
+    "km": 222,
+    "fuel_cost": 44,
+    "toll": 0,
+    "cost": 44,
+    "hours": 2.3
+   },
+   "free": {
+    "km": 222,
+    "fuel_cost": 44,
+    "toll": 0,
+    "cost": 44,
+    "hours": 2.3
+   }
+  },
+  "trip_cost": 44,
+  "punten": {
+   "roest": 24.0,
+   "motor": 10.8,
+   "staat": 6.0,
+   "km": 5.7,
+   "prijs": 7.1,
+   "bouwjaar": 3.6
+  },
+  "score": 57.2,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "ka_3543330641",
+  "source": "Kleinanzeigen",
+  "country": "DE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-230e-baujahr-1986/3543330641-216-7262",
+  "title": "Mercedes 230E Baujahr 1986",
+  "price": 1900,
+  "year": 1986,
+  "mileage": 135000,
+  "location": "87600 Kaufbeuren",
+  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d184a467-8928-4cad-9bfb-d073cd54cdad?rule=$_59.AUTO",
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d184a467-8928-4cad-9bfb-d073cd54cdad?rule=$_59.AUTO"
+  ],
+  "series": "W124",
+  "model": "230E",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 2,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "kleinanzeigen",
+  "price_prev": 2300,
+  "first_seen": "2026-10-18",
+  "last_seen": "2026-12-16",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 10.5,
+   "toll": {
+    "km": 763,
+    "fuel_cost": 176,
+    "toll": 0,
+    "cost": 176,
+    "hours": 8.0
+   },
+   "free": {
+    "km": 763,
+    "fuel_cost": 176,
+    "toll": 0,
+    "cost": 176,
+    "hours": 8.0
+   }
+  },
+  "trip_cost": 176,
+  "punten": {
+   "roest": 24.0,
+   "motor": 14.4,
+   "staat": 6.0,
+   "km": 7.4,
+   "prijs": 9.0,
+   "bouwjaar": 5.4
+  },
+  "score": 66.2,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
   "id": "ka_3543410075",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -59313,10 +59529,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.7,
-   "prijs": 4.7,
+   "prijs": 4.8,
    "bouwjaar": 3.6
   },
-  "score": 56.8,
+  "score": 56.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -59377,10 +59593,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.7,
-   "prijs": 7.4,
+   "prijs": 7.5,
    "bouwjaar": 4.8
   },
-  "score": 59.7,
+  "score": 59.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -59980,10 +60196,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.1,
-   "prijs": 6.3,
+   "prijs": 5.9,
    "bouwjaar": 5.4
   },
-  "score": 66.8,
+  "score": 66.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -60058,6 +60274,82 @@
   "rust": null
  },
  {
+  "id": "wp_x6qq0p725o6y",
+  "source": "Wallapop",
+  "country": "ES",
+  "url": "https://es.wallapop.com/item/mercedes-benz-190-1985-1313107742",
+  "title": "Mercedes-Benz 190 1985",
+  "price": 2900,
+  "year": 1985,
+  "mileage": 150000,
+  "location": "Sant Joan Despí, Barcelona",
+  "image": "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593699.jpg?pictureSize=W640",
+  "images": [
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593699.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593788.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593757.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593732.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593768.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593778.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593748.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593726.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593760.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593743.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593714.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593738.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lp/sg/__/c10420p1313107742/i6797593720.jpg?pictureSize=W640"
+  ],
+  "series": "W201",
+  "model": "190",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 1,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": null,
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "wallapop",
+  "price_prev": 2500,
+  "first_seen": "2026-10-15",
+  "last_seen": "2026-12-09",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 9.0,
+   "toll": {
+    "km": 1533,
+    "fuel_cost": 304,
+    "toll": 110,
+    "cost": 414,
+    "hours": 16.1
+   },
+   "free": {
+    "km": 1763,
+    "fuel_cost": 349,
+    "toll": 0,
+    "cost": 349,
+    "hours": 27.1
+   }
+  },
+  "trip_cost": 349,
+  "punten": {
+   "roest": 24.0,
+   "motor": 10.8,
+   "staat": 6.0,
+   "km": 6.9,
+   "prijs": 9.0,
+   "bouwjaar": 4.8
+  },
+  "score": 61.5,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
   "id": "ka_3541331490",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -60113,10 +60405,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 5.3,
+   "prijs": 5.4,
    "bouwjaar": 5.4
   },
-  "score": 57.5,
+  "score": 57.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -60179,80 +60471,12 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 6.8,
-   "prijs": 2.4,
+   "prijs": 2.6,
    "bouwjaar": 6.0
   },
-  "score": 61.4,
+  "score": 61.6,
   "ai_reject": false,
   "let_op": [],
-  "rust": null
- },
- {
-  "id": "ka_3218808329",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-190-e-w201-baby-benz/3218808329-216-8561",
-  "title": "Mercedes Benz 190 E, W201, Baby-Benz",
-  "price": 10999,
-  "year": 1985,
-  "mileage": 193000,
-  "location": "97877 Wertheim",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5443dd2-78a1-454a-b0d2-594800fce75a?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5443dd2-78a1-454a-b0d2-594800fce75a?rule=$_59.AUTO"
-  ],
-  "series": "W201",
-  "model": "190E",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 1,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [],
-  "signals_bad": [
-   "opknapper/sloop"
-  ],
-  "source_module": "kleinanzeigen",
-  "price_prev": 11999,
-  "first_seen": "2026-10-15",
-  "last_seen": "2026-12-12",
-  "active": false,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 9.0,
-   "toll": {
-    "km": 501,
-    "fuel_cost": 99,
-    "toll": 0,
-    "cost": 99,
-    "hours": 5.3
-   },
-   "free": {
-    "km": 501,
-    "fuel_cost": 99,
-    "toll": 0,
-    "cost": 99,
-    "hours": 5.3
-   }
-  },
-  "trip_cost": 99,
-  "punten": {
-   "roest": 24.0,
-   "motor": 10.8,
-   "staat": 3.0,
-   "km": 5.4,
-   "prijs": 0.0,
-   "bouwjaar": 4.8
-  },
-  "score": 48.0,
-  "ai_reject": false,
-  "let_op": [
-   "Advertentie noemt: opknapper/sloop"
-  ],
   "rust": null
  },
  {
@@ -60459,70 +60683,154 @@
   "rust": null
  },
  {
-  "id": "ka_3428835929",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-230e-w124-/3428835929-216-8962",
-  "title": "Mercedes-Benz 230E (W124)",
-  "price": 8790,
-  "year": 1987,
-  "mileage": 240000,
-  "location": "89428 Syrgenstein",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/224db482-5d69-4088-b62b-13c468be299e?rule=$_59.AUTO",
+  "id": "wp_wzvg7mopndzl",
+  "source": "Wallapop",
+  "country": "ES",
+  "url": "https://es.wallapop.com/item/mercedes-benz-300d-1989-1288891117",
+  "title": "Mercedes-Benz 300D 1986",
+  "price": 5000,
+  "year": 1986,
+  "mileage": null,
+  "location": "Ejea de los Caballeros, Zaragoza",
+  "image": "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029227.jpg?pictureSize=W640",
   "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/224db482-5d69-4088-b62b-13c468be299e?rule=$_59.AUTO"
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029227.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029240.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029247.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029254.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029261.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029270.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029280.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029295.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029300.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/lb/de/__/c10420p1288891117/i6663029307.jpg?pictureSize=W640"
   ],
   "series": "W124",
-  "model": "230E",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 2,
+  "model": "300D",
+  "fuel": "diesel",
+  "cyl": 6,
+  "lpg_score": 0,
   "has_lpg": false,
   "year_known": true,
   "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [
-   "H-kenteken",
-   "keuring geldig"
-  ],
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
   "signals_bad": [],
-  "source_module": "kleinanzeigen",
+  "source_module": "wallapop",
   "price_prev": null,
-  "first_seen": "2026-10-13",
-  "last_seen": "2026-12-10",
+  "first_seen": "2026-10-12",
+  "last_seen": "2026-12-09",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "diesel",
+   "l100": 9.0,
+   "toll": {
+    "km": 1521,
+    "fuel_cost": 328,
+    "toll": 110,
+    "cost": 438,
+    "hours": 16.0
+   },
+   "free": {
+    "km": 1749,
+    "fuel_cost": 378,
+    "toll": 0,
+    "cost": 378,
+    "hours": 26.9
+   }
+  },
+  "trip_cost": 378,
+  "punten": {
+   "roest": 24.0,
+   "motor": 18.0,
+   "staat": 6.0,
+   "km": 4.8,
+   "prijs": 7.5,
+   "bouwjaar": 5.4
+  },
+  "score": 65.7,
+  "ai_reject": false,
+  "let_op": [],
+  "rust": null
+ },
+ {
+  "id": "wp_p614xqyod765",
+  "source": "Wallapop",
+  "country": "ES",
+  "url": "https://es.wallapop.com/item/mercedes-benz-190-1984-1141697931",
+  "title": "Mercedes-Benz 190 1984",
+  "price": 3850,
+  "year": 1984,
+  "mileage": 383039,
+  "location": "Valdemoro, Madrid",
+  "image": "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416669.jpg?pictureSize=W640",
+  "images": [
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416669.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416691.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416719.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416749.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416768.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416784.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416814.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416845.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416856.jpg?pictureSize=W640",
+   "https://cdn.wallapop.com/images/10420/iv/qj/__/c10420p1141697931/i5719416869.jpg?pictureSize=W640"
+  ],
+  "series": "W201",
+  "model": "190",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 1,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": false,
+  "gearbox": "handgeschakeld",
+  "signals_good": [],
+  "signals_bad": [
+   "geen keuring"
+  ],
+  "source_module": "wallapop",
+  "price_prev": null,
+  "first_seen": "2026-10-12",
+  "last_seen": "2026-12-09",
   "active": false,
   "dup_of": null,
   "also_on": [],
   "trip": {
    "fuel": "benzine",
-   "l100": 10.5,
+   "l100": 9.0,
    "toll": {
-    "km": 659,
-    "fuel_cost": 152,
-    "toll": 0,
-    "cost": 152,
-    "hours": 6.9
+    "km": 1873,
+    "fuel_cost": 371,
+    "toll": 110,
+    "cost": 481,
+    "hours": 19.7
    },
    "free": {
-    "km": 659,
-    "fuel_cost": 152,
+    "km": 2153,
+    "fuel_cost": 426,
     "toll": 0,
-    "cost": 152,
-    "hours": 6.9
+    "cost": 426,
+    "hours": 33.1
    }
   },
-  "trip_cost": 152,
+  "trip_cost": 426,
   "punten": {
    "roest": 24.0,
-   "motor": 14.4,
-   "staat": 9.6,
-   "km": 3.8,
-   "prijs": 2.4,
-   "bouwjaar": 6.0
+   "motor": 10.8,
+   "staat": 3.0,
+   "km": 0.0,
+   "prijs": 8.6,
+   "bouwjaar": 4.2
   },
-  "score": 60.2,
+  "score": 50.6,
   "ai_reject": false,
-  "let_op": [],
+  "let_op": [
+   "Hoge kilometerstand",
+   "Advertentie noemt: geen keuring"
+  ],
   "rust": null
  },
  {
@@ -60581,10 +60889,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.2,
-   "prijs": 6.1,
+   "prijs": 6.2,
    "bouwjaar": 5.4
   },
-  "score": 58.5,
+  "score": 58.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -60858,10 +61166,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.7,
-   "prijs": 1.1,
+   "prijs": 1.3,
    "bouwjaar": 6.0
   },
-  "score": 56.2,
+  "score": 56.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -60924,10 +61232,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 3.7,
-   "prijs": 3.1,
+   "prijs": 3.0,
    "bouwjaar": 6.0
   },
-  "score": 62.6,
+  "score": 62.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -60988,77 +61296,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 3.9,
-   "prijs": 3.6,
+   "prijs": 3.8,
    "bouwjaar": 5.4
   },
-  "score": 57.3,
-  "ai_reject": false,
-  "let_op": [],
-  "rust": null
- },
- {
-  "id": "ka_3444071722",
-  "source": "Kleinanzeigen",
-  "country": "DE",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-300-e-500e-umbau-/3444071722-216-1573",
-  "title": "Mercedes-Benz W124 -300 E (500E-Umbau)",
-  "price": 20000,
-  "year": 1985,
-  "mileage": 160000,
-  "location": "42289 Heckinghausen",
-  "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/eaff0a03-a2af-4edf-ad2b-b4b796d82d6d?rule=$_59.AUTO",
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/eaff0a03-a2af-4edf-ad2b-b4b796d82d6d?rule=$_59.AUTO"
-  ],
-  "series": "W124",
-  "model": "300E",
-  "fuel": "benzine",
-  "cyl": 6,
-  "lpg_score": 3,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": false,
-  "gearbox": null,
-  "signals_good": [
-   "roestvrij",
-   "H-kenteken"
-  ],
-  "signals_bad": [],
-  "source_module": "kleinanzeigen",
-  "price_prev": null,
-  "first_seen": "2026-10-12",
-  "last_seen": "2026-12-10",
-  "active": false,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 12.0,
-   "toll": {
-    "km": 209,
-    "fuel_cost": 55,
-    "toll": 0,
-    "cost": 55,
-    "hours": 2.2
-   },
-   "free": {
-    "km": 209,
-    "fuel_cost": 55,
-    "toll": 0,
-    "cost": 55,
-    "hours": 2.2
-   }
-  },
-  "trip_cost": 55,
-  "punten": {
-   "roest": 24.0,
-   "motor": 18.0,
-   "staat": 9.6,
-   "km": 6.5,
-   "prijs": 0.0,
-   "bouwjaar": 4.8
-  },
-  "score": 62.9,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -61119,10 +61360,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.3,
-   "prijs": 3.0,
+   "prijs": 2.9,
    "bouwjaar": 6.0
   },
-  "score": 64.3,
+  "score": 64.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -61514,10 +61755,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.1,
-   "prijs": 4.7,
+   "prijs": 4.8,
    "bouwjaar": 3.6
   },
-  "score": 54.2,
+  "score": 54.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -61787,10 +62028,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 9.7,
-   "prijs": 6.5,
+   "prijs": 6.6,
    "bouwjaar": 4.2
   },
-  "score": 61.2,
+  "score": 61.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -61983,10 +62224,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 1.4,
-   "prijs": 6.9,
+   "prijs": 7.1,
    "bouwjaar": 6.0
   },
-  "score": 58.7,
+  "score": 58.9,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -62049,10 +62290,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.6,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 5.4
   },
-  "score": 64.9,
+  "score": 64.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -62263,10 +62504,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 3.8,
-   "prijs": 3.4,
+   "prijs": 3.3,
    "bouwjaar": 6.0
   },
-  "score": 63.0,
+  "score": 62.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -62327,10 +62568,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.4,
-   "prijs": 7.9,
+   "prijs": 7.6,
    "bouwjaar": 6.0
   },
-  "score": 66.3,
+  "score": 66.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -62528,10 +62769,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 6.7,
-   "prijs": 2.8,
+   "prijs": 2.9,
    "bouwjaar": 6.0
   },
-  "score": 58.1,
+  "score": 58.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -62599,10 +62840,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.4,
-   "prijs": 0.6,
+   "prijs": 0.7,
    "bouwjaar": 5.4
   },
-  "score": 54.2,
+  "score": 54.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -62824,10 +63065,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 8.4,
-   "prijs": 5.7,
+   "prijs": 5.9,
    "bouwjaar": 6.0
   },
-  "score": 64.5,
+  "score": 64.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -63099,10 +63340,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 8.1,
-   "prijs": 3.0,
+   "prijs": 3.1,
    "bouwjaar": 3.6
   },
-  "score": 57.3,
+  "score": 57.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -63373,10 +63614,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.9,
-   "prijs": 6.1,
+   "prijs": 6.3,
    "bouwjaar": 6.0
   },
-  "score": 61.4,
+  "score": 61.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -63439,10 +63680,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 7.7,
-   "prijs": 5.0,
+   "prijs": 5.1,
    "bouwjaar": 3.6
   },
-  "score": 58.9,
+  "score": 59.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -63849,10 +64090,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.9,
-   "prijs": 1.9,
+   "prijs": 1.8,
    "bouwjaar": 6.0
   },
-  "score": 60.8,
+  "score": 60.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -63979,10 +64220,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.4,
-   "prijs": 3.5,
+   "prijs": 3.6,
    "bouwjaar": 6.0
   },
-  "score": 57.7,
+  "score": 57.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -64259,10 +64500,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 8.0,
+   "prijs": 8.1,
    "bouwjaar": 4.2
   },
-  "score": 59.0,
+  "score": 59.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -64595,10 +64836,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 0.1,
+   "prijs": 0.2,
    "bouwjaar": 6.0
   },
-  "score": 54.1,
+  "score": 54.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -64674,10 +64915,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.4,
-   "prijs": 0.5,
+   "prijs": 0.7,
    "bouwjaar": 3.6
   },
-  "score": 52.3,
+  "score": 52.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -64738,10 +64979,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 7.4,
-   "prijs": 0.5,
+   "prijs": 0.7,
    "bouwjaar": 3.6
   },
-  "score": 52.3,
+  "score": 52.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -64817,10 +65058,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 2.2,
-   "prijs": 8.0,
+   "prijs": 8.2,
    "bouwjaar": 5.4
   },
-  "score": 60.0,
+  "score": 60.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -65045,10 +65286,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 6.1,
-   "prijs": 6.0,
+   "prijs": 6.1,
    "bouwjaar": 4.8
   },
-  "score": 57.7,
+  "score": 57.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -65109,10 +65350,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.4,
-   "prijs": 5.9,
+   "prijs": 6.1,
    "bouwjaar": 5.4
   },
-  "score": 62.1,
+  "score": 62.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -65242,10 +65483,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 6.1,
-   "prijs": 6.0,
+   "prijs": 6.1,
    "bouwjaar": 4.8
   },
-  "score": 59.5,
+  "score": 59.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -65372,10 +65613,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 3.7,
-   "prijs": 0.5,
+   "prijs": 0.6,
    "bouwjaar": 3.6
   },
-  "score": 48.6,
+  "score": 48.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -65792,10 +66033,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 7.7,
-   "prijs": 6.1,
+   "prijs": 6.2,
    "bouwjaar": 3.6
   },
-  "score": 60.0,
+  "score": 60.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -65858,10 +66099,10 @@
    "motor": 10.8,
    "staat": 7.8,
    "km": 6.9,
-   "prijs": 4.7,
+   "prijs": 4.8,
    "bouwjaar": 5.4
   },
-  "score": 59.6,
+  "score": 59.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -65922,10 +66163,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 4.1,
-   "prijs": 5.5,
+   "prijs": 5.1,
    "bouwjaar": 5.4
   },
-  "score": 63.0,
+  "score": 62.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -66050,10 +66291,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.9,
-   "prijs": 6.4,
+   "prijs": 6.3,
    "bouwjaar": 5.4
   },
-  "score": 65.7,
+  "score": 65.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -66114,10 +66355,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.9,
-   "prijs": 6.4,
+   "prijs": 6.3,
    "bouwjaar": 5.4
   },
-  "score": 65.7,
+  "score": 65.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -66178,10 +66419,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 4.1,
-   "prijs": 5.4,
+   "prijs": 5.5,
    "bouwjaar": 6.0
   },
-  "score": 56.3,
+  "score": 56.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -66245,10 +66486,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 4.6,
+   "prijs": 4.8,
    "bouwjaar": 5.4
   },
-  "score": 59.2,
+  "score": 59.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -66454,10 +66695,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.6,
-   "prijs": 3.3,
+   "prijs": 3.4,
    "bouwjaar": 4.8
   },
-  "score": 54.5,
+  "score": 54.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -66869,10 +67110,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 2.8,
-   "prijs": 2.6,
+   "prijs": 2.7,
    "bouwjaar": 4.2
   },
-  "score": 50.4,
+  "score": 50.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -67074,10 +67315,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.9,
-   "prijs": 0.1,
+   "prijs": 0.0,
    "bouwjaar": 6.0
   },
-  "score": 58.0,
+  "score": 57.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -67204,10 +67445,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 0.0,
-   "prijs": 5.4,
+   "prijs": 4.9,
    "bouwjaar": 5.4
   },
-  "score": 58.8,
+  "score": 58.3,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -67356,10 +67597,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 8.9,
+   "prijs": 9.0,
    "bouwjaar": 4.8
   },
-  "score": 60.2,
+  "score": 60.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -67559,10 +67800,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.1,
-   "prijs": 8.6,
+   "prijs": 8.8,
    "bouwjaar": 6.0
   },
-  "score": 65.1,
+  "score": 65.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -67623,10 +67864,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.8,
-   "prijs": 7.7,
+   "prijs": 7.8,
    "bouwjaar": 5.4
   },
-  "score": 65.3,
+  "score": 65.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -67690,10 +67931,10 @@
    "motor": 18.0,
    "staat": 9.6,
    "km": 4.3,
-   "prijs": 6.8,
+   "prijs": 6.7,
    "bouwjaar": 6.0
   },
-  "score": 84.7,
+  "score": 84.6,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -67776,10 +68017,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.9,
-   "prijs": 2.3,
+   "prijs": 2.2,
    "bouwjaar": 5.4
   },
-  "score": 61.6,
+  "score": 61.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -67987,10 +68228,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 5.4,
-   "prijs": 5.6,
+   "prijs": 5.5,
    "bouwjaar": 6.0
   },
-  "score": 50.8,
+  "score": 50.7,
   "ai_reject": false,
   "let_op": [
    "Beetje roest op dorpels",
@@ -68061,10 +68302,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 2.3,
+   "prijs": 2.2,
    "bouwjaar": 5.4
   },
-  "score": 61.7,
+  "score": 61.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -68191,10 +68432,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 2.3,
-   "prijs": 3.2,
+   "prijs": 2.6,
    "bouwjaar": 6.0
   },
-  "score": 61.3,
+  "score": 60.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -68255,10 +68496,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.0,
-   "prijs": 2.3,
+   "prijs": 2.2,
    "bouwjaar": 5.4
   },
-  "score": 61.7,
+  "score": 61.6,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -68520,10 +68761,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.1,
-   "prijs": 0.2,
+   "prijs": 0.3,
    "bouwjaar": 4.2
   },
-  "score": 50.3,
+  "score": 50.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -68587,10 +68828,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 3.8,
-   "prijs": 2.3,
+   "prijs": 2.5,
    "bouwjaar": 6.0
   },
-  "score": 60.1,
+  "score": 60.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -68733,10 +68974,10 @@
    "motor": 10.8,
    "staat": 6.0,
    "km": 5.4,
-   "prijs": 0.6,
+   "prijs": 0.7,
    "bouwjaar": 4.8
   },
-  "score": 51.6,
+  "score": 51.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -69074,10 +69315,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 7.3,
-   "prijs": 1.0,
+   "prijs": 0.3,
    "bouwjaar": 6.0
   },
-  "score": 64.1,
+  "score": 63.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -69140,10 +69381,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 4.5,
-   "prijs": 6.6,
+   "prijs": 6.5,
    "bouwjaar": 6.0
   },
-  "score": 66.9,
+  "score": 66.8,
   "ai_reject": false,
   "let_op": [
    "4MATIC: duur in onderhoud"
@@ -69208,10 +69449,10 @@
    "motor": 18.0,
    "staat": 3.0,
    "km": 9.9,
-   "prijs": 6.8,
+   "prijs": 6.7,
    "bouwjaar": 6.0
   },
-  "score": 83.7,
+  "score": 83.6,
   "ai_reject": false,
   "let_op": [
    "Advertentie noemt: geen keuring"
