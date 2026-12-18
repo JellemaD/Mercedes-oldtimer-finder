@@ -216,19 +216,6 @@
   "model": "claude-opus-5-5",
   "date": "2026-11-10"
  },
- "mp_m2462450645": {
-  "sills_photo": 3,
-  "sills": 0,
-  "arches": 0,
-  "other": 1,
-  "chassis": "W124",
-  "note": "W124 sedan, dorpels deels zichtbaar zonder duidelijke roest; krassen en lichte vlekjes op lak.",
-  "photos": 4,
-  "key": "f7a092855777",
-  "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-11-10"
- },
  "ka_3556355347": {
   "sills_photo": 14,
   "sills": 2,
@@ -332,19 +319,6 @@
   "v": 3,
   "model": "claude-opus-5-5",
   "date": "2026-11-15"
- },
- "mp_m2466274203": {
-  "sills_photo": 2,
-  "sills": 1,
-  "arches": 1,
-  "other": 2,
-  "chassis": "W124",
-  "note": "W124 met verfschade en roestplekjes op kofferklep/achterscherm; dorpels lijken redelijk, lichte plekjes.",
-  "photos": 4,
-  "key": "a2c96f30d83b",
-  "v": 3,
-  "model": "claude-opus-5-5",
-  "date": "2026-11-16"
  },
  "ka_3562095864": {
   "sills_photo": 6,

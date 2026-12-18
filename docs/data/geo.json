@@ -146,6 +146,10 @@
 5.3378043
 ],
 "BE|Hechtel + Deel Helchteren": null,
+"BE|Herenthout": [
+51.1392427,
+4.7543972
+],
 "BE|Heusden": [
 51.0327567,
 5.2797107
@@ -428,6 +432,10 @@
 "DE|10365 Lichtenberg": [
 52.5208199,
 13.495787
+],
+"DE|10551 Tiergarten": [
+52.5307826,
+13.3370456
 ],
 "DE|10585 Charlottenburg": [
 52.5152076,
@@ -1352,6 +1360,10 @@
 "DE|49377 Vechta": [
 52.7414245,
 8.2854509
+],
+"DE|49459 Lembruch": [
+52.5280891,
+8.3655945
 ],
 "DE|49477 Ibbenbüren": [
 52.2799935,
@@ -3438,6 +3450,10 @@
 52.2014528,
 4.4301915
 ],
+"NL|2271 EA Voorburg": [
+52.0703583,
+4.3683514
+],
 "NL|2281BW Rijswijk": [
 52.059498,
 4.3419946
@@ -3769,6 +3785,10 @@
 "NL|Dordrecht": [
 51.814429,
 4.6692438
+],
+"NL|Drunen": [
+51.6862832,
+5.130986
 ],
 "NL|Eerbeek": [
 52.1050018,
@@ -4205,6 +4225,10 @@
 "PT|São Sebastião, Setúbal": [
 38.530494,
 -8.8847941
+],
+"PT|União de Freguesias da cidade de Santarém, Santarém": [
+39.2421231,
+-8.6752394
 ],
 "PT|Venda Do Pinheiro E Santo Estêvão Das Galés, Lisboa": [
 38.9055452,
