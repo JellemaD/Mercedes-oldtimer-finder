@@ -29,6 +29,8 @@ UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36')
 DELAY = 1.5
 TIMEOUT = 30
+RETRIES = 2              # extra attempts after a connection error or timeout
+RETRY_WAIT = [15, 60]    # seconds before attempt 2 and 3
 MAX_IMAGES = 16  # photos kept per listing for the rust check (rust.py sends them all)
 
 # Search terms per series. Sources pick what fits their search box.
@@ -56,7 +58,22 @@ _last = 0.0
 
 def fetch(url, mode='requests', headers=None, params=None):
     """GET with polite delay. mode: requests | nav | wallapop | cffi (Chrome TLS impersonation).
-    Returns the response; raises for HTTP errors. Body is always decoded as UTF-8 via text_of()."""
+    Returns the response; raises for HTTP errors. Body is always decoded as UTF-8 via text_of().
+    A connection error or timeout (site briefly unreachable from the runner) is retried
+    RETRIES times with RETRY_WAIT seconds in between; HTTP errors (403, 404) are not retried."""
+    for attempt in range(RETRIES + 1):
+        try:
+            return _fetch_once(url, mode, headers, params)
+        except Exception as e:
+            transient = isinstance(e, (requests.ConnectionError, requests.Timeout)) or \
+                type(e).__module__.startswith('curl_cffi') and 'HTTPError' not in type(e).__name__
+            if not transient or attempt == RETRIES:
+                raise
+            print(f'   {type(e).__name__} op {url}, nieuwe poging over {RETRY_WAIT[attempt]} s')
+            time.sleep(RETRY_WAIT[attempt])
+
+
+def _fetch_once(url, mode, headers, params):
     global _last
     wait = DELAY - (time.time() - _last)
     if wait > 0:
