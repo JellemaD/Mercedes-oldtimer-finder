@@ -298,6 +298,31 @@
       "toegevoegd": "2026-11-20",
       "bron": "pagina",
       "issue": 1
+    },
+    {
+      "id": "dieselpomp",
+      "naam": "Dieselpomp (Einspritzpumpe)",
+      "kant": "niet opgegeven",
+      "nummer": "",
+      "waarom": "Toegevoegd via de onderdelenpagina op 18-12-2026 (issue #2). De brandstofpomp lekt en ze krijgen hem niet goed de auto loopt nu niet goed",
+      "prio": 2,
+      "status": "zoeken",
+      "zoek": {
+        "nl": [
+          "w124 dieselpomp"
+        ],
+        "de": [
+          "w124 einspritzpumpe"
+        ]
+      },
+      "match": [
+        "(?:dieselpomp|brandstofpomp|injectiepomp|inspuitpomp|einspritzpumpe|kraftstoffpumpe|f(?:ö|oe|o)rderpumpe)"
+      ],
+      "niet": [],
+      "foto": "",
+      "toegevoegd": "2026-12-18",
+      "bron": "pagina",
+      "issue": 2
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:13:01+00:00",
+ "updated": "2026-12-18T08:38:31+00:00",
  "auto": {
   "kenteken": "57-RVV-3",
   "type": "Mercedes-Benz 250 D (W124 sedan, Mopf 0 / vormopf)",
@@ -118,9 +118,456 @@
    "toegevoegd": "2026-11-20",
    "bron": "pagina",
    "issue": 1
+  },
+  {
+   "id": "dieselpomp",
+   "naam": "Dieselpomp (Einspritzpumpe)",
+   "kant": "niet opgegeven",
+   "nummer": "",
+   "waarom": "Toegevoegd via de onderdelenpagina op 18-12-2026 (issue #2). De brandstofpomp lekt en ze krijgen hem niet goed de auto loopt nu niet goed",
+   "prio": 2,
+   "status": "zoeken",
+   "foto": "",
+   "toegevoegd": "2026-12-18",
+   "bron": "pagina",
+   "issue": 2
   }
  ],
  "treffers": [
+  {
+   "id": "ka_3602083561",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/original-mercedes-w124-rueckleuchte-links-fahrerseite-rs/3602083561-223-9284",
+   "title": "Original Mercedes w124 Rückleuchte links Fahrerseite RS",
+   "price": 45,
+   "location": "70176 Stuttgart-West",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f19684df-96aa-4121-9e46-6927efc3ed5a?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Original Mercedes w124 Rückleuchte von RS. Das Teil ist in gutem Zustand. Zwei stellen die poliert... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3602061116",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-original-rueckleuchten/3602061116-223-1843",
+   "title": "Mercedes W124 Original Rückleuchten",
+   "price": 120,
+   "location": "59555 Lippstadt",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96b0256b-dc79-4094-9c56-cb65060b702d?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Hiermit biete ich originale Rückleuchten Satz für MB w124 an. Preis gilt für beide zusammen. Viele... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3600181537",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bosch-einspritzpumpe-mercedes-w124-300d-om603/3600181537-223-18624",
+   "title": "Bosch Einspritzpumpe Mercedes W124 300D OM603",
+   "price": 550,
+   "location": "24806 Hohn",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9a4e95b1-6c3f-4b9a-963a-d3e931624f18?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Verkaufe eine voll funktionsfähige mechanische Bosch Reiheneinspritzpumpe für den Mercedes-Benz... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3598016955",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/einspritzpumpe-w124-neuwertig-voll-funktionsfaehig/3598016955-223-9245",
+   "title": "Einspritzpumpe W124 neuwertig voll funktionsfähig",
+   "price": 900,
+   "location": "74072 Heilbronn",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2debc6df-2b44-471d-b27f-e133226c5336?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Direkt kaufen",
+     "Versand möglich"
+    ]
+   },
+   "text": "Einspritzpumpe W124 neuwertig voll funktionsfähig · Direkt kaufen · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3512894814",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/6010700501-0400074936-mercedes-w124-einspritzpumpe-/3512894814-223-42",
+   "title": "6010700501 0400074936 Mercedes W124 Einspritzpumpe",
+   "price": 299,
+   "location": "28199 Neustadt",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/ee4ccb8c-6579-46dd-956b-99300284f7d8?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Wir bieten zum Verkauf 6010700501 0400074936 Mercedes W124 Einspritzpumpe Artikel ist technisch in... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_2226656080",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/dieselpumpe-einspritzpumpe-mercedes-w124-6010700501-0400074965/2226656080-223-1494",
+   "title": "Dieselpumpe Einspritzpumpe Mercedes W124 6010700501 0400074965",
+   "price": 300,
+   "location": "57234 Wilnsdorf",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb67c108-06a4-4db8-aff7-d06d306cb9f2?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Details ► Zustand: Gebraucht ► Hersteller: Mercedes-Benz AG Ausbaufahrzeug: Gebrauchtes... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3589712739",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-etc-250d-diesel-einspritzpumpe-5-zylinder-bosch/3589712739-223-4833",
+   "title": "Mercedes W124, etc. 250D Diesel Einspritzpumpe 5-Zylinder Bosch",
+   "price": 260,
+   "location": "35037 Marburg",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17a68c01-ffb5-44b4-9ad1-dc8cda770aa2?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Ich biete eine gebrauchte Einspritzpumpe der Marke Bosch für einen 5-Zylinder Mercedes 250D Motor... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3499426326",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w-124-200-d-250-d-einspritzpumpe-neu-6020706301-6010304901/3499426326-223-23468",
+   "title": "Mercedes W 124 200 D / 250 D Einspritzpumpe NEU 6020706301 / 6010304901",
+   "price": 280,
+   "location": "21079 Harburg",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/835eafb6-96bc-4ff4-bf16-3a2da826d21f?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "hier biete ich aus unserem Vereinsbestand je eine neue Einspritzpumpe für Mercedes W 124 200 D bzw... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3580199055",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-g-wolf-w124-om602-einspritzpumpe-6020703301/3580199055-223-2438",
+   "title": "Mercedes G Wolf W124 OM602 Einspritzpumpe 6020703301",
+   "price": 300,
+   "location": "38239 Salzgitter",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07200256-eddc-4d64-8e02-1970b1271b4e?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Verkaufe hier die abgebildete Einspritzpumpe von einem Mercedes mit OM602 Motor. Die Pumpe war in... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3558166432",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-om603-bosch-einspritzpumpe-rheieneinspritzpumpe/3558166432-223-1972",
+   "title": "Mercedes W124 OM603 Bosch Einspritzpumpe Rheieneinspritzpumpe",
+   "price": 520,
+   "location": "47829 Krefeld",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77910314-5e21-40ab-8f4e-d390fab87973?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Direkt kaufen",
+     "Versand möglich"
+    ]
+   },
+   "text": "Verkaufe eine originale Bosch-Reiheneinspritzpumpe für einen Mercedes-Benz Dieselmotor. Daten vom... · Direkt kaufen · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3515970667",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-300d-einspritzpumpe/3515970667-223-2207",
+   "title": "Mercedes W124 300D Einspritzpumpe",
+   "price": 850,
+   "location": "38820 Halberstadt",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/4878507d-6081-4cac-8346-c63a90de3b11?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Siehe Bild. Voll Funktionstüchtig. Privatverkauf. · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3515405899",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-300d-einspritzpumpe/3515405899-223-2207",
+   "title": "Mercedes W124 300D Einspritzpumpe",
+   "price": 750,
+   "location": "38820 Halberstadt",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a50405f1-964a-440e-817e-0b87e450eb2a?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Siehe Bild. Vollfunktionstüchtig. Privatverkauf. Versand 15€. · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_3195509544",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bosch-einspritzpumpe-pes-4m-55c-320-rs169-mercedes-w124-200td-/3195509544-223-5950",
+   "title": "Bosch Einspritzpumpe PES 4M 55C 320 RS169, Mercedes W124, 200TD,",
+   "price": 290,
+   "location": "93437 Furth im Wald",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b08bce7a-b1ea-46a7-a8f4-5e42184b0f77?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Bosch Einspritzpumpe / Reiheneinspritzpumpe Bezeichnung auf Pumpe: 601 070 48 01 ER 0035 PES... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "ka_2659402721",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bosch-einspritzpumpe-pes-5m-55c-320-rs-177-mercedes-benz-w124-250/2659402721-223-5950",
+   "title": "Bosch Einspritzpumpe PES 5M 55C 320 RS 177 Mercedes-Benz W124 250",
+   "price": 420,
+   "location": "93437 Furth im Wald",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/03/03f66f85-9b33-4b09-8740-79606cd7d595?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Bosch Einspritzpumpe für Mercedes-Benz W124 250 TD Bezeichnung auf Pumpe: 602 070 63 01 ER 0033 PES... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "mp_m2478141171",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2478141171-mercedes-s124-w124-station-caro-interieur-compleet",
+   "title": "Mercedes S124 / W124 station Caro interieur compleet",
+   "price": 550,
+   "location": "Kerkrade",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/27f48b5f-fb74-4ebb-ad9e-41f53da77d77?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2913,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Mercedes s124/ w124 station/combi compleet stoffen interieur te koop. Net en origineel mercedes s124 interieur met klassieke geruite stoffen bekleding. Inclusief voorstoelen, achterbank, hoofdsteunen en bijpassende deurpanelen. Mooie originele uitvoe...",
+   "onderdelen": [
+    "beplanking-achterscherm"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "mp_m2420784410",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420784410-dieselpomp-van-een-mercedes-e-klasse",
+   "title": "Dieselpomp van een Mercedes E-Klasse",
+   "price": 484,
+   "location": "Doetinchem",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8fa4c766-f05f-43a3-b418-0933cd3d0f14?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2908,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o3868 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "mp_m2471358768",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2471358768-motorblok-mercedes-w124-kombi-300td-om603-met-brandstofpomp",
+   "title": "Motorblok Mercedes w124 KOMBI 300TD om603 met brandstofpomp",
+   "price": 1250,
+   "location": "Someren",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b67724c0-27e7-4391-a459-23559fd9c10e?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2915,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Motorblok mercedes w124 kombi 300td om603 met brandstofpomp (603.912) Motor met dieselpomp en spruitstukken dit is een uitvoering met niveauregelingspomp wat de motor geschikt maakt voor een w124 stationwagen. Prijs is zonder versnellingsbak, startmo...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "mp_m2469368586",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2469368586-motorblok-mercedes-w124-300d-om603-met-brandstofpomp-603-91",
+   "title": "Motorblok Mercedes w124 300D om603 met brandstofpomp (603.91",
+   "price": 1250,
+   "location": "Someren",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7aa56ffd-b764-4779-a9a2-418cc3ef60e7?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2915,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Motorblok mercedes w124 300d om603 met brandstofpomp (603.912) Motor met dieselpomp en spruitstukken geen versnellingsbak, startmotor, dynamo, stuurpomp, luchtfilter inbegrepen (tegen meerprijs mogelijk). Prijs is met inlevering oude motor. Deze moto...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-18",
+   "active": true
+  },
   {
    "id": "ka_3303417034",
    "source": "Kleinanzeigen",
@@ -142,7 +589,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-17",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -166,7 +613,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -188,7 +635,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -197,7 +644,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-heckleuchte-rueckleuchte-original/3600787571-223-4554",
    "title": "Mercedes W124 Heckleuchte Rückleuchte original",
-   "price": 85,
+   "price": 65,
    "location": "61137 Schöneck",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148d1f75-c1a6-4abd-bd5c-bae16f4beffd?rule=$_59.AUTO",
    "attrs": {
@@ -211,8 +658,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-16",
-   "price_prev": null,
-   "last_seen": "2026-12-17",
+   "price_prev": 85,
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -236,7 +683,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -261,7 +708,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -285,7 +732,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -309,7 +756,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-13",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -334,7 +781,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-13",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -356,7 +803,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-13",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -378,7 +825,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-12",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -403,7 +850,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-11",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -428,7 +875,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-11",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -452,7 +899,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-11",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -476,7 +923,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-10",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -500,7 +947,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-10",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -524,7 +971,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-09",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -546,7 +993,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-09",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -570,56 +1017,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "id": "ka_3593929409",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-limousine-ruecklichter-rueckleuchten-paar-set/3593929409-223-8648",
-   "title": "Mercedes Benz W124 Limousine Rücklichter Rückleuchten Paar Set",
-   "price": 100,
-   "location": "72461 Albstadt",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8630145-cd55-472e-af06-339aebe7da92?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Angeboten wird: 2x Mercedes Benz W124 Limousine Rückleuchten (1x Links, 1x... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-08",
-   "price_prev": null,
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "id": "ka_3593596440",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchten/3593596440-223-27671",
-   "title": "Mercedes W124 Rückleuchten",
-   "price": 70,
-   "location": "28325 Ellenerbrok-Schevemoor",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ef5d26a-3d37-4f8b-8e25-9048e2b8847b?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Direkt kaufen",
-     "Versand möglich"
-    ]
-   },
-   "text": "Moin, guter Zustand, ein kleiner Riss vorhanden siehe Bild. Funktioniert aber einwandfrei. Bei... · Direkt kaufen · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-08",
-   "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -643,31 +1041,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "id": "ka_3593393092",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-limousine-rueckleuchten-original/3593393092-223-1496",
-   "title": "Mercedes Benz W124 Limousine Rückleuchten original",
-   "price": 85,
-   "location": "51570 Windeck",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/104401ed-6cc3-41be-a22b-ad8e09669468?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "sehr guter gebrauchter Zustand siehe Bilder Keine Garantie oder Rücknahme · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-08",
-   "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -691,29 +1065,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-01",
    "price_prev": null,
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "id": "ka_3170686188",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchten-ruecklicht-rechts-und-links/3170686188-223-1421",
-   "title": "Mercedes W124 Rückleuchten Rücklicht Rechts und links",
-   "price": 55,
-   "location": "58791 Werdohl",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b67bfcf-7e70-4a22-94e0-7c8093582608?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Mercedes W124 Rückleuchten Guter Zustand keine Risse Versand möglich Überweisung oder PayPal...",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-26",
-   "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -737,7 +1089,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-25",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -762,7 +1114,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-25",
    "price_prev": 25,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -786,7 +1138,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-24",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -810,7 +1162,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -834,7 +1186,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -858,7 +1210,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -882,7 +1234,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -907,7 +1259,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": 60,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -931,7 +1283,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -956,7 +1308,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": 89,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -980,7 +1332,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": 120,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1004,7 +1356,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1028,7 +1380,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1052,7 +1404,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1076,7 +1428,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1098,7 +1450,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1122,7 +1474,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1146,7 +1498,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1170,7 +1522,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1194,7 +1546,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1218,7 +1570,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1242,7 +1594,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1266,7 +1618,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1291,7 +1643,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1315,7 +1667,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1339,7 +1691,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1363,7 +1715,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1387,7 +1739,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1411,7 +1763,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": 80,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1435,7 +1787,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1459,7 +1811,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1483,7 +1835,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1503,7 +1855,7 @@
    "source_module": "w124board",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1523,7 +1875,7 @@
    "source_module": "w124board",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1547,7 +1899,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1571,7 +1923,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1595,7 +1947,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1619,7 +1971,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1643,7 +1995,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1667,31 +2019,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-17",
-   "active": true
-  },
-  {
-   "id": "ka_3574064979",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w-124-rueckleuchte-schwarz-nos-original-selten/3574064979-223-2492",
-   "title": "Mercedes W 124 Rückleuchte schwarz NOS original selten",
-   "price": 125,
-   "location": "48455 Bad Bentheim",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/12/129d0378-de0e-487f-8ddf-910d01177dd4?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Mercedes W 124 Rückleuchte schwarz NOS original selten , guter Zustand. Bei Fragen gerne melden · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1716,7 +2044,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-09",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1740,7 +2068,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-02",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1762,7 +2090,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-31",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1784,7 +2112,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-29",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1808,7 +2136,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1832,7 +2160,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1857,7 +2185,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1881,7 +2209,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1905,7 +2233,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1929,7 +2257,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1953,7 +2281,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -1977,7 +2305,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2001,7 +2329,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2025,7 +2353,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2049,7 +2377,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2071,7 +2399,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": 60,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2093,7 +2421,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2118,7 +2446,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2141,7 +2469,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2163,7 +2491,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2187,7 +2515,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2212,7 +2540,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2237,7 +2565,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
@@ -2356,6 +2684,79 @@
    "first_seen": "2026-12-09",
    "price_prev": null,
    "last_seen": "2026-12-10",
+   "active": false
+  },
+  {
+   "id": "ka_3593929409",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-limousine-ruecklichter-rueckleuchten-paar-set/3593929409-223-8648",
+   "title": "Mercedes Benz W124 Limousine Rücklichter Rückleuchten Paar Set",
+   "price": 100,
+   "location": "72461 Albstadt",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8630145-cd55-472e-af06-339aebe7da92?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Angeboten wird: 2x Mercedes Benz W124 Limousine Rückleuchten (1x Links, 1x... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-08",
+   "price_prev": null,
+   "last_seen": "2026-12-17",
+   "active": false
+  },
+  {
+   "id": "ka_3593596440",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchten/3593596440-223-27671",
+   "title": "Mercedes W124 Rückleuchten",
+   "price": 70,
+   "location": "28325 Ellenerbrok-Schevemoor",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ef5d26a-3d37-4f8b-8e25-9048e2b8847b?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Direkt kaufen",
+     "Versand möglich"
+    ]
+   },
+   "text": "Moin, guter Zustand, ein kleiner Riss vorhanden siehe Bild. Funktioniert aber einwandfrei. Bei... · Direkt kaufen · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-08",
+   "price_prev": null,
+   "last_seen": "2026-12-17",
+   "active": false
+  },
+  {
+   "id": "ka_3593393092",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-limousine-rueckleuchten-original/3593393092-223-1496",
+   "title": "Mercedes Benz W124 Limousine Rückleuchten original",
+   "price": 85,
+   "location": "51570 Windeck",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/104401ed-6cc3-41be-a22b-ad8e09669468?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "sehr guter gebrauchter Zustand siehe Bilder Keine Garantie oder Rücknahme · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-08",
+   "price_prev": null,
+   "last_seen": "2026-12-17",
    "active": false
   },
   {
@@ -2812,6 +3213,28 @@
    "active": false
   },
   {
+   "id": "ka_3170686188",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchten-ruecklicht-rechts-und-links/3170686188-223-1421",
+   "title": "Mercedes W124 Rückleuchten Rücklicht Rechts und links",
+   "price": 55,
+   "location": "58791 Werdohl",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b67bfcf-7e70-4a22-94e0-7c8093582608?rule=$_59.AUTO",
+   "attrs": {
+    "tags": []
+   },
+   "text": "Mercedes W124 Rückleuchten Guter Zustand keine Risse Versand möglich Überweisung oder PayPal...",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-11-26",
+   "price_prev": null,
+   "last_seen": "2026-12-17",
+   "active": false
+  },
+  {
    "id": "ka_3582032903",
    "source": "Kleinanzeigen",
    "country": "DE",
@@ -3122,6 +3545,30 @@
    "first_seen": "2026-11-21",
    "price_prev": 175,
    "last_seen": "2026-12-05",
+   "active": false
+  },
+  {
+   "id": "ka_3574064979",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w-124-rueckleuchte-schwarz-nos-original-selten/3574064979-223-2492",
+   "title": "Mercedes W 124 Rückleuchte schwarz NOS original selten",
+   "price": 125,
+   "location": "48455 Bad Bentheim",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/12/129d0378-de0e-487f-8ddf-910d01177dd4?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Mercedes W 124 Rückleuchte schwarz NOS original selten , guter Zustand. Bei Fragen gerne melden · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-11-20",
+   "price_prev": null,
+   "last_seen": "2026-12-17",
    "active": false
   },
   {
@@ -3999,37 +4446,37 @@
   {
    "module": "kleinanzeigen",
    "ok": true,
-   "found": 118,
-   "matched": 74,
+   "found": 143,
+   "matched": 83,
    "error": null,
    "name": "Kleinanzeigen",
    "country": "DE",
-   "secs": 33,
-   "last_run": "2026-12-17T11:12:22+00:00",
-   "last_ok": "2026-12-17T11:12:22+00:00"
+   "secs": 39,
+   "last_run": "2026-12-18T08:37:25+00:00",
+   "last_ok": "2026-12-18T08:37:25+00:00"
   },
   {
    "module": "marktplaats",
    "ok": true,
-   "found": 111,
-   "matched": 13,
+   "found": 123,
+   "matched": 17,
    "error": null,
    "name": "Marktplaats",
    "country": "NL",
-   "secs": 26,
-   "last_run": "2026-12-17T11:12:48+00:00",
-   "last_ok": "2026-12-17T11:12:48+00:00"
+   "secs": 28,
+   "last_run": "2026-12-18T08:37:53+00:00",
+   "last_ok": "2026-12-18T08:37:53+00:00"
   },
   {
    "module": "mercedesforum",
-   "ok": true,
-   "found": 150,
+   "ok": false,
+   "found": 0,
    "matched": 0,
-   "error": null,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mercedesforum.nl', port=443): Max retries exceeded with url: /forum/viewforum.php?f=49&start=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mercedesforum.nl', port=443) at 0x7f6d88b82e40>, 'Connection to www.mercedesforum.nl timed out. (conn",
    "name": "MercedesForum.nl",
    "country": "NL",
-   "secs": 7,
-   "last_run": "2026-12-17T11:12:54+00:00",
+   "secs": 32,
+   "last_run": "2026-12-18T08:38:25+00:00",
    "last_ok": "2026-12-17T11:12:54+00:00"
   },
   {
@@ -4041,8 +4488,8 @@
    "name": "W124-Board.de",
    "country": "DE",
    "secs": 6,
-   "last_run": "2026-12-17T11:13:01+00:00",
-   "last_ok": "2026-12-17T11:13:01+00:00"
+   "last_run": "2026-12-18T08:38:31+00:00",
+   "last_ok": "2026-12-18T08:38:31+00:00"
   }
  ]
 }
