@@ -464,17 +464,17 @@
   "date": "2026-11-22"
  },
  "ka_3577538032": {
-  "sills_photo": 1,
+  "sills_photo": 11,
   "sills": 0,
   "arches": 0,
-  "other": 0,
+  "other": 1,
   "chassis": "W124",
-  "note": "W124 coupé (C124) facelift; dorpels door hek zichtbaar, geen duidelijke roest te zien.",
-  "photos": 2,
-  "key": "c7b8e8e2d05c",
+  "note": "W124 coupé, dorpels lijken schoon; lichte vlekjes op kofferklep, verder weinig roest zichtbaar.",
+  "photos": 14,
+  "key": "27ce8b3ec874",
   "v": 3,
   "model": "claude-opus-5-5",
-  "date": "2026-11-22"
+  "date": "2026-12-19"
  },
  "as24_de_dadd013d-2553-4b0c-af08-13da13dbb482": {
   "sills_photo": 5,
