@@ -713,6 +713,14 @@
 53.0971969,
 8.8439629
 ],
+"DE|28355 Bremen, Stadt": [
+53.0980013,
+8.9349614
+],
+"DE|28355 Oberneuland": [
+53.0980013,
+8.9349614
+],
 "DE|28832 Achim": [
 53.020392,
 9.039728
@@ -2009,6 +2017,10 @@
 48.7576239,
 9.1462483
 ],
+"DE|70327 Untertürkheim": [
+48.7792772,
+9.2579024
+],
 "DE|70376 Bad Cannstatt": [
 48.8161256,
 9.2034924
@@ -2352,6 +2364,10 @@
 "DE|77656 Offenburg": [
 48.4594035,
 7.9234795
+],
+"DE|77694 Kehl": [
+48.5713905,
+7.8495212
 ],
 "DE|77749 Niederschopfheim": [
 48.4155747,
@@ -3758,6 +3774,10 @@
 52.1795738,
 5.9300775
 ],
+"NL|Assen": [
+52.997225,
+6.5506458
+],
 "NL|Badhoevedorp": [
 52.3388803,
 4.7844704
@@ -3861,6 +3881,10 @@
 "NL|Etten-Leur": [
 51.5695905,
 4.635707
+],
+"NL|Gorinchem": [
+51.8412156,
+4.9814784
 ],
 "NL|Gouderak": [
 51.9850806,
@@ -4218,6 +4242,8 @@
 38.8033024,
 -9.3348119
 ],
+"PT|Almargem Do Bispo, Pêro Pinheiro E Montelavar, Lisboa": null,
+"PT|Almargem do Bispo, Pêro Pinheiro e Montelavar, Lisboa": null,
 "PT|Almodôvar E Graça Dos Padrões, Beja": [
 37.481751,
 -8.0348228
