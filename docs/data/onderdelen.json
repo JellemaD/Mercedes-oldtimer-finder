@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:17:16+00:00",
+ "updated": "2026-12-22T11:59:50+00:00",
  "auto": {
   "kenteken": "57-RVV-3",
   "type": "Mercedes-Benz 250 D (W124 sedan, Mopf 0 / vormopf)",
@@ -135,6 +135,124 @@
  ],
  "treffers": [
   {
+   "id": "ka_3605484119",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/original-hella-rueckleuchten-set-links-rechts-w-124-c-124-a-124/3605484119-223-966",
+   "title": "Original Hella Rückleuchten Set Links + Rechts W 124 C 124 A 124",
+   "price": 115,
+   "location": "51109 Köln Brück",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48c33569-c5dd-49a5-af45-29a854c3c42e?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Zum Verkauf steht ein originales Paar Heckleuchten (links und rechts) des Herstellers HELLA für die... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-22",
+   "price_prev": null,
+   "last_seen": "2026-12-22",
+   "active": true
+  },
+  {
+   "id": "ka_3605445230",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-rueckleuchten/3605445230-223-16518",
+   "title": "Mercedes-Benz w124 Rückleuchten",
+   "price": 180,
+   "location": "19061 Krebsförden",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/28/28a33685-b4c8-402a-b41d-018c5c14d7e7?rule=$_59.AUTO",
+   "attrs": {
+    "tags": []
+   },
+   "text": "Ich verkaufe hier ein Set aus zwei Rückleuchten für den Mercedes-Benz W124. Die Leuchten befinden...",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-22",
+   "price_prev": null,
+   "last_seen": "2026-12-22",
+   "active": true
+  },
+  {
+   "id": "mp_m2479632058",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/klein-materiaal/m2479632058-nieuwe-mercedes-w124-clipjes-afdekkapjes",
+   "title": "Nieuwe Mercedes W124 clipjes / afdekkapjes",
+   "price": null,
+   "location": "Jubbega",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8f6148b7-5f8f-4eeb-b85b-9a5f02cd638d?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2914,
+    "priceType": "SEE_DESCRIPTION",
+    "gearbox": null
+   },
+   "text": "Nieuwe clipjes / bevestigingskapjes geschikt voor mercedes-benz w124. Te gebruiken onder de motorkap of bij de brandstofpomp. Verkeert in nieuwe staat. Prijs is 1,50 euro per stuk, 5 stuks voor 5,00 euro of 10 stuks voor 7,50 euro.",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-22",
+   "price_prev": null,
+   "last_seen": "2026-12-22",
+   "active": true
+  },
+  {
+   "id": "mp_m2479570887",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479570887-mercedes-w124-sedan-achterlicht-links-of-rechts",
+   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
+   "price": 35,
+   "location": "Cuijk",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/44fa57df-5d9e-4007-8856-2f3d7cded42f?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2921,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €35 per stuk zie andere advertentie voor de duurdere achterlichten extra product informatie:...",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-22",
+   "price_prev": null,
+   "last_seen": "2026-12-22",
+   "active": true
+  },
+  {
+   "id": "mp_m2479570886",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479570886-mercedes-w124-sedan-achterlicht-links-of-rechts",
+   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
+   "price": 50,
+   "location": "Cuijk",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e1e1f3df-975b-4e30-80aa-f210285e3149?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2921,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €50 per stuk zie andere advertentie voor de goedkopere achterlichten extra product informa...",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-22",
+   "price_prev": null,
+   "last_seen": "2026-12-22",
+   "active": true
+  },
+  {
    "id": "ka_3604852104",
    "source": "Kleinanzeigen",
    "country": "DE",
@@ -155,7 +273,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -164,7 +282,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/w124-fifft-inpro-karton-verpackung-schwarz-rueckleuchten/3604372184-223-3408",
    "title": "W124 Fifft Inpro Karton Verpackung schwarz Rückleuchten",
-   "price": 199,
+   "price": 190,
    "location": "12105 Tempelhof",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81ded0dc-11bf-43fc-9feb-f0c6342746f9?rule=$_59.AUTO",
    "attrs": {
@@ -178,8 +296,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
-   "price_prev": null,
-   "last_seen": "2026-12-21",
+   "price_prev": 199,
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -203,7 +321,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -228,7 +346,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -252,7 +370,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -276,7 +394,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -300,7 +418,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -324,7 +442,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -348,7 +466,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -370,7 +488,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -394,7 +512,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -418,7 +536,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -442,7 +560,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -467,7 +585,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -491,7 +609,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -515,7 +633,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -539,7 +657,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -563,7 +681,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -587,7 +705,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -612,7 +730,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -636,7 +754,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -660,7 +778,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -684,7 +802,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -708,7 +826,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -732,7 +850,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -756,103 +874,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-21",
-   "active": true
-  },
-  {
-   "id": "mp_m2420801382",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420801382-dieselpomp-van-een-mercedes-e-klasse",
-   "title": "Dieselpomp van een Mercedes E-Klasse",
-   "price": 484,
-   "location": "Doetinchem",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5c1db72e-5aa0-41a2-8a74-83e0e56f7a0f?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2908,
-    "priceType": "FIXED",
-    "gearbox": null
-   },
-   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o2366 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
-   "onderdelen": [
-    "dieselpomp"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-12-18",
-   "price_prev": null,
-   "last_seen": "2026-12-21",
-   "active": true
-  },
-  {
-   "id": "mp_m2420801331",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420801331-dieselpomp-van-een-mercedes-e-klasse",
-   "title": "Dieselpomp van een Mercedes E-Klasse",
-   "price": 484,
-   "location": "Doetinchem",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5733047c-ac42-48f3-b519-caa6287e32b7?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2908,
-    "priceType": "FIXED",
-    "gearbox": null
-   },
-   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o2365 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
-   "onderdelen": [
-    "dieselpomp"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-12-18",
-   "price_prev": null,
-   "last_seen": "2026-12-21",
-   "active": true
-  },
-  {
-   "id": "mp_m2420801315",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420801315-dieselpomp-van-een-mercedes-e-klasse",
-   "title": "Dieselpomp van een Mercedes E-Klasse",
-   "price": 484,
-   "location": "Doetinchem",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d5d681b1-c095-404d-84f7-4abe6b86e44d?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2908,
-    "priceType": "FIXED",
-    "gearbox": null
-   },
-   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o2363 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
-   "onderdelen": [
-    "dieselpomp"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-12-18",
-   "price_prev": null,
-   "last_seen": "2026-12-21",
-   "active": true
-  },
-  {
-   "id": "mp_m2420784410",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420784410-dieselpomp-van-een-mercedes-e-klasse",
-   "title": "Dieselpomp van een Mercedes E-Klasse",
-   "price": 484,
-   "location": "Doetinchem",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8fa4c766-f05f-43a3-b418-0933cd3d0f14?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2908,
-    "priceType": "FIXED",
-    "gearbox": null
-   },
-   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o3868 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
-   "onderdelen": [
-    "dieselpomp"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-12-18",
-   "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -876,7 +898,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-17",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -900,7 +922,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -922,7 +944,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -946,7 +968,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-16",
    "price_prev": 85,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -970,7 +992,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -995,7 +1017,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1019,7 +1041,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1044,7 +1066,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-13",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1066,29 +1088,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-13",
    "price_prev": null,
-   "last_seen": "2026-12-21",
-   "active": true
-  },
-  {
-   "id": "ka_3597126733",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-fifft-rueckleuchten-rot-selten-/3597126733-223-1182",
-   "title": "Mercedes W124 Fifft Rückleuchten Rot selten!",
-   "price": 499,
-   "location": "41334 Nettetal",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a3da16f-6b6d-468b-91f8-4564866a8d95?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Da ich leider mein Fahrzeug verkauft habe, kaufe ich jetzt auch nun meine seltenen roten...",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-12",
-   "price_prev": 599,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1113,32 +1113,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-11",
    "price_prev": null,
-   "last_seen": "2026-12-21",
-   "active": true
-  },
-  {
-   "id": "ka_3596648372",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/1248201364-1248201464-rueckleuchten-mercedes-w124-limousine/3596648372-223-9140",
-   "title": "1248201364 / 1248201464 Rückleuchten Mercedes W124 Limousine",
-   "price": 45,
-   "location": "91555 Feuchtwangen",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae0594de-be56-4190-a65c-c64ee18c3ac2?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Direkt kaufen",
-     "Versand möglich"
-    ]
-   },
-   "text": "Heckleuchten, Rückleuchten, Rücklichter Für Mercedes Benz W124 Limousine Hersteller: original... · Direkt kaufen · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-11",
-   "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1162,31 +1137,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-10",
    "price_prev": null,
-   "last_seen": "2026-12-21",
-   "active": true
-  },
-  {
-   "id": "ka_3594247472",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchte-links-rechts-ruecklicht-e-klasse/3594247472-223-7737",
-   "title": "Mercedes W124 Rückleuchte links rechts Rücklicht E Klasse",
-   "price": 35,
-   "location": "14776 Brandenburg an der Havel",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/5351f0e5-d611-40fc-bd9d-1b8ca1c16ad8?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Mercedes W124 Rückleuchten links rechts Rücklicht E Klasse Sehr guter original Zustand Preis pro... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-09",
-   "price_prev": 45,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1210,7 +1161,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1234,7 +1185,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1258,7 +1209,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-01",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1282,7 +1233,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1306,7 +1257,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-25",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1331,7 +1282,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-25",
    "price_prev": 25,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1355,7 +1306,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-24",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1379,55 +1330,55 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
-   "id": "mp_m2468444676",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2468444676-mercedes-w124-sedan-achterlicht-links-of-rechts",
-   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
-   "price": 50,
-   "location": "Cuijk",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ca48bb1e-bce7-49eb-ac1a-55ad22a1e57f?rule=ecg_mp_eps$_82.jpg",
+   "id": "ka_3418299887",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-ruckleuchten-hella-original/3418299887-223-24596",
+   "title": "Mercedes w124 ruckleuchten hella original",
+   "price": 495,
+   "location": "52072 Aachen-Laurensberg",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec5b5329-4ea1-4ef5-9047-74073d1db869?rule=$_59.AUTO",
    "attrs": {
-    "categoryId": 2921,
-    "priceType": "FIXED",
-    "gearbox": null
+    "tags": [
+     "Versand möglich"
+    ]
    },
-   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €50 per stuk zie andere advertentie voor de goedkopere achterlichten extra product informa...",
+   "text": "Original HELLA Original Rückleuchten in schwarz für den W124 WELTWEIT VERSAND Zahlung... · Versand möglich",
    "onderdelen": [
     "linker-achterlicht-met-reflector"
    ],
-   "source_module": "marktplaats",
+   "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
-   "id": "mp_m2468444681",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2468444681-mercedes-w124-sedan-achterlicht-links-of-rechts",
-   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
-   "price": 35,
-   "location": "Cuijk",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/42d7e799-5e28-446a-bd8e-20297197ffd1?rule=ecg_mp_eps$_82.jpg",
+   "id": "ka_3173299357",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-e-klasse-rueckleuchte-a1248200164/3173299357-223-8461",
+   "title": "Mercedes W124 E-Klasse Rückleuchte A1248200164",
+   "price": 100,
+   "location": "73269 Hochdorf",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/5258e5e7-fa75-4fd5-9afd-23733468161c?rule=$_59.AUTO",
    "attrs": {
-    "categoryId": 2921,
-    "priceType": "FIXED",
-    "gearbox": null
+    "tags": [
+     "Versand möglich"
+    ]
    },
-   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €35 per stuk zie andere advertentie voor de duurdere achterlichten extra product informatie:...",
+   "text": "ZP AUTOTEILE - MIT ÜBER 100.000 AUTOTEILEN EINER DER GRÖẞTEN GEBRAUCHT- UND NEUWAGENTEILEVERKÄUFER... · Versand möglich",
    "onderdelen": [
     "linker-achterlicht-met-reflector"
    ],
-   "source_module": "marktplaats",
+   "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1451,7 +1402,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1476,7 +1427,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": 60,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1500,7 +1451,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1525,7 +1476,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": 60,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1549,7 +1500,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": 120,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1573,7 +1524,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1597,7 +1548,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1621,7 +1572,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1645,7 +1596,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1667,7 +1618,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1691,7 +1642,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1715,7 +1666,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1739,7 +1690,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1763,7 +1714,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1787,7 +1738,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1811,7 +1762,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1835,7 +1786,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1860,7 +1811,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1884,7 +1835,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1908,7 +1859,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1932,7 +1883,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1956,7 +1907,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -1980,7 +1931,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": 80,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2004,7 +1955,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2028,7 +1979,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2052,7 +2003,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2116,7 +2067,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2140,7 +2091,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2164,7 +2115,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2188,7 +2139,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2212,7 +2163,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2236,7 +2187,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2260,7 +2211,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2285,7 +2236,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-09",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2309,7 +2260,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-02",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2331,7 +2282,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-31",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2353,7 +2304,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-29",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2377,7 +2328,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2401,7 +2352,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2426,7 +2377,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2450,7 +2401,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2474,7 +2425,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2498,7 +2449,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2522,7 +2473,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2546,7 +2497,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2570,7 +2521,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2594,7 +2545,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2618,7 +2569,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2640,7 +2591,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": 60,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2665,7 +2616,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2688,7 +2639,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2710,7 +2661,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2734,7 +2685,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2759,7 +2710,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2784,7 +2735,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "active": true
   },
   {
@@ -2809,6 +2760,102 @@
    "first_seen": "2026-12-19",
    "price_prev": null,
    "last_seen": "2026-12-19",
+   "active": false
+  },
+  {
+   "id": "mp_m2420801382",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420801382-dieselpomp-van-een-mercedes-e-klasse",
+   "title": "Dieselpomp van een Mercedes E-Klasse",
+   "price": 484,
+   "location": "Doetinchem",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5c1db72e-5aa0-41a2-8a74-83e0e56f7a0f?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2908,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o2366 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-21",
+   "active": false
+  },
+  {
+   "id": "mp_m2420801331",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420801331-dieselpomp-van-een-mercedes-e-klasse",
+   "title": "Dieselpomp van een Mercedes E-Klasse",
+   "price": 484,
+   "location": "Doetinchem",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5733047c-ac42-48f3-b519-caa6287e32b7?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2908,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o2365 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-21",
+   "active": false
+  },
+  {
+   "id": "mp_m2420801315",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420801315-dieselpomp-van-een-mercedes-e-klasse",
+   "title": "Dieselpomp van een Mercedes E-Klasse",
+   "price": 484,
+   "location": "Doetinchem",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d5d681b1-c095-404d-84f7-4abe6b86e44d?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2908,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o2363 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-21",
+   "active": false
+  },
+  {
+   "id": "mp_m2420784410",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2420784410-dieselpomp-van-een-mercedes-e-klasse",
+   "title": "Dieselpomp van een Mercedes E-Klasse",
+   "price": 484,
+   "location": "Doetinchem",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8fa4c766-f05f-43a3-b418-0933cd3d0f14?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2908,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Zoektermen: a6540700800, 0445b2175607, 654920, mercedes, e-klasse algemene informatie referentienummer: o3868 merk: mercedes model: e-klasse type: e-220d 2.0 Turbo 16v 4-matic, sedan, 4dr, diesel, 1.950Cc, 143kw (194pk), 4x4, om654920, 2016-10 / 2023...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-21",
    "active": false
   },
   {
@@ -2908,6 +2955,53 @@
    "active": false
   },
   {
+   "id": "ka_3597126733",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-fifft-rueckleuchten-rot-selten-/3597126733-223-1182",
+   "title": "Mercedes W124 Fifft Rückleuchten Rot selten!",
+   "price": 499,
+   "location": "41334 Nettetal",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a3da16f-6b6d-468b-91f8-4564866a8d95?rule=$_59.AUTO",
+   "attrs": {
+    "tags": []
+   },
+   "text": "Da ich leider mein Fahrzeug verkauft habe, kaufe ich jetzt auch nun meine seltenen roten...",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-12",
+   "price_prev": 599,
+   "last_seen": "2026-12-21",
+   "active": false
+  },
+  {
+   "id": "ka_3596648372",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/1248201364-1248201464-rueckleuchten-mercedes-w124-limousine/3596648372-223-9140",
+   "title": "1248201364 / 1248201464 Rückleuchten Mercedes W124 Limousine",
+   "price": 45,
+   "location": "91555 Feuchtwangen",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae0594de-be56-4190-a65c-c64ee18c3ac2?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Direkt kaufen",
+     "Versand möglich"
+    ]
+   },
+   "text": "Heckleuchten, Rückleuchten, Rücklichter Für Mercedes Benz W124 Limousine Hersteller: original... · Direkt kaufen · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-11",
+   "price_prev": null,
+   "last_seen": "2026-12-21",
+   "active": false
+  },
+  {
    "id": "ka_3595962514",
    "source": "Kleinanzeigen",
    "country": "DE",
@@ -2975,6 +3069,30 @@
    "first_seen": "2026-12-10",
    "price_prev": null,
    "last_seen": "2026-12-20",
+   "active": false
+  },
+  {
+   "id": "ka_3594247472",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchte-links-rechts-ruecklicht-e-klasse/3594247472-223-7737",
+   "title": "Mercedes W124 Rückleuchte links rechts Rücklicht E Klasse",
+   "price": 35,
+   "location": "14776 Brandenburg an der Havel",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/5351f0e5-d611-40fc-bd9d-1b8ca1c16ad8?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Mercedes W124 Rückleuchten links rechts Rücklicht E Klasse Sehr guter original Zustand Preis pro... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-09",
+   "price_prev": 45,
+   "last_seen": "2026-12-21",
    "active": false
   },
   {
@@ -3741,27 +3859,51 @@
    "active": false
   },
   {
-   "id": "ka_3418299887",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-ruckleuchten-hella-original/3418299887-223-24596",
-   "title": "Mercedes w124 ruckleuchten hella original",
-   "price": 495,
-   "location": "52072 Aachen-Laurensberg",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec5b5329-4ea1-4ef5-9047-74073d1db869?rule=$_59.AUTO",
+   "id": "mp_m2468444676",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2468444676-mercedes-w124-sedan-achterlicht-links-of-rechts",
+   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
+   "price": 50,
+   "location": "Cuijk",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ca48bb1e-bce7-49eb-ac1a-55ad22a1e57f?rule=ecg_mp_eps$_82.jpg",
    "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
+    "categoryId": 2921,
+    "priceType": "FIXED",
+    "gearbox": null
    },
-   "text": "Original HELLA Original Rückleuchten in schwarz für den W124 WELTWEIT VERSAND Zahlung... · Versand möglich",
+   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €50 per stuk zie andere advertentie voor de goedkopere achterlichten extra product informa...",
    "onderdelen": [
     "linker-achterlicht-met-reflector"
    ],
-   "source_module": "kleinanzeigen",
+   "source_module": "marktplaats",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-21",
+   "active": false
+  },
+  {
+   "id": "mp_m2468444681",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2468444681-mercedes-w124-sedan-achterlicht-links-of-rechts",
+   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
+   "price": 35,
+   "location": "Cuijk",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/42d7e799-5e28-446a-bd8e-20297197ffd1?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2921,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €35 per stuk zie andere advertentie voor de duurdere achterlichten extra product informatie:...",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-11-22",
+   "price_prev": null,
+   "last_seen": "2026-12-21",
    "active": false
   },
   {
@@ -3803,30 +3945,6 @@
     ]
    },
    "text": "Weitere 124er Teile auf Anfrage Blinker Bosch rechts und links Die anderen beiden sind von... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-22",
-   "price_prev": null,
-   "last_seen": "2026-12-07",
-   "active": false
-  },
-  {
-   "id": "ka_3173299357",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-e-klasse-rueckleuchte-a1248200164/3173299357-223-8461",
-   "title": "Mercedes W124 E-Klasse Rückleuchte A1248200164",
-   "price": 100,
-   "location": "73269 Hochdorf",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/5258e5e7-fa75-4fd5-9afd-23733468161c?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "ZP AUTOTEILE - MIT ÜBER 100.000 AUTOTEILEN EINER DER GRÖẞTEN GEBRAUCHT- UND NEUWAGENTEILEVERKÄUFER... · Versand möglich",
    "onderdelen": [
     "linker-achterlicht-met-reflector"
    ],
@@ -4386,124 +4504,6 @@
    "active": false
   },
   {
-   "id": "ka_3568901173",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-rueckleuchten/3568901173-223-1130",
-   "title": "Mercedes Benz W124 Rückleuchten",
-   "price": 125,
-   "location": "47475 Kamp-Lintfort",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c5078fb3-d098-47be-b663-7ad44851ba91?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Funktioniert einwandfrei In einem guten Zustand Versand ist möglich 8€",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-11-21",
-   "active": false
-  },
-  {
-   "id": "ka_3568259686",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-original-rueckleuchten/3568259686-223-1843",
-   "title": "Mercedes W124 Original Rückleuchten",
-   "price": 130,
-   "location": "59555 Lippstadt",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/7932a5b2-0cbb-4296-a39e-047a9a04d6a5?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Hiermit biete ich originale Rückleuchten Satz für MB w124 an. Preis gilt für beide zusammen. Viele... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-11-21",
-   "active": false
-  },
-  {
-   "id": "ka_3433422376",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/original-mercedes-w124-e-klasse-kabelbaum-rueckleuchte-r-l-neu-/3433422376-223-8375",
-   "title": "Original Mercedes W124 E-Klasse Kabelbaum Rückleuchte R+L ! NEU !",
-   "price": null,
-   "location": "74626 Bretzfeld",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/42/42df47ac-2797-494a-b68c-1874b78aff6b?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Zum Verkaufen Original SCHLUSSLEUCHTENLEITUNGSSATZ Heckleuchte Rückleuchte Leitungssatz Kabelbaum... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-11-21",
-   "active": false
-  },
-  {
-   "id": "mp_m2456432519",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2456432519-mercedes-w124-sedan-achterlicht-links-of-rechts",
-   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
-   "price": 50,
-   "location": "Cuijk",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fd05c50e-04d2-4a91-a104-bedae00fdf71?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2921,
-    "priceType": "FIXED",
-    "gearbox": null
-   },
-   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €50 per stuk zie andere advertentie voor de goedkopere achterlichten extra product informa...",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-11-21",
-   "active": false
-  },
-  {
-   "id": "mp_m2456432520",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2456432520-mercedes-w124-sedan-achterlicht-links-of-rechts",
-   "title": "Mercedes W124 Sedan Achterlicht Links of Rechts",
-   "price": 35,
-   "location": "Cuijk",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/97a0d5d4-7be4-41f6-aea9-b1937c75e635?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2921,
-    "priceType": "FIXED",
-    "gearbox": null
-   },
-   "text": "Mercedes w124 sedan achterlicht links of rechts mercedes w124 sedan achterlicht links of rechts prijzen vanaf €35 tot €50 de afgebeelde kosten €35 per stuk zie andere advertentie voor de duurdere achterlichten extra product informatie:...",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-11-21",
-   "active": false
-  },
-  {
    "id": "ka_3280180242",
    "source": "Kleinanzeigen",
    "country": "DE",
@@ -4666,48 +4666,48 @@
    "module": "kleinanzeigen",
    "ok": true,
    "found": 148,
-   "matched": 87,
+   "matched": 88,
    "error": null,
    "name": "Kleinanzeigen",
    "country": "DE",
-   "secs": 40,
-   "last_run": "2026-12-21T12:13:53+00:00",
-   "last_ok": "2026-12-21T12:13:53+00:00"
+   "secs": 37,
+   "last_run": "2026-12-22T11:59:09+00:00",
+   "last_ok": "2026-12-22T11:59:09+00:00"
   },
   {
    "module": "marktplaats",
    "ok": true,
-   "found": 135,
-   "matched": 22,
+   "found": 127,
+   "matched": 19,
    "error": null,
    "name": "Marktplaats",
    "country": "NL",
-   "secs": 29,
-   "last_run": "2026-12-21T12:14:22+00:00",
-   "last_ok": "2026-12-21T12:14:22+00:00"
+   "secs": 32,
+   "last_run": "2026-12-22T11:59:41+00:00",
+   "last_ok": "2026-12-22T11:59:41+00:00"
   },
   {
    "module": "mercedesforum",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 150,
    "matched": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mercedesforum.nl', port=443): Max retries exceeded with url: /forum/viewforum.php?f=49&start=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mercedesforum.nl', port=443) at 0x7fa06cf47e30>, 'Connection to www.mercedesforum.nl timed out. (conn",
+   "error": null,
    "name": "MercedesForum.nl",
    "country": "NL",
-   "secs": 167,
-   "last_run": "2026-12-21T12:17:09+00:00",
-   "last_ok": "2026-12-19T10:16:21+00:00"
+   "secs": 7,
+   "last_run": "2026-12-22T11:59:48+00:00",
+   "last_ok": "2026-12-22T11:59:48+00:00"
   },
   {
    "module": "w124board",
-   "ok": true,
-   "found": 46,
-   "matched": 2,
-   "error": null,
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.w124-board.de/teile-f188/p1.html",
    "name": "W124-Board.de",
    "country": "DE",
-   "secs": 6,
-   "last_run": "2026-12-21T12:17:16+00:00",
+   "secs": 2,
+   "last_run": "2026-12-22T11:59:50+00:00",
    "last_ok": "2026-12-21T12:17:16+00:00"
   }
  ]
