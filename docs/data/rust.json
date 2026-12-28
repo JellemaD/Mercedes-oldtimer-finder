@@ -488,5 +488,18 @@
   "v": 3,
   "model": "claude-opus-5-5",
   "date": "2026-12-16"
+ },
+ "ka_3576802856": {
+  "sills_photo": 10,
+  "sills": 0,
+  "arches": 0,
+  "other": 1,
+  "chassis": "W201",
+  "note": "190D 2.5 oogt netjes; dorpels deels zichtbaar, lichte oppervlakteroest onderzijde bodem.",
+  "photos": 16,
+  "key": "525ebd9d0cfb",
+  "v": 3,
+  "model": "claude-opus-5-5",
+  "date": "2026-12-28"
  }
 }
