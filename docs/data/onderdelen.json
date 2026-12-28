@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:26:50+00:00",
+ "updated": "2026-12-28T13:40:13+00:00",
  "auto": {
   "kenteken": "57-RVV-3",
   "type": "Mercedes-Benz 250 D (W124 sedan, Mopf 0 / vormopf)",
@@ -135,6 +135,127 @@
  ],
  "treffers": [
   {
+   "id": "ka_3609532925",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/depo-mercedes-w124-rueckleuchte-links-rot-schwarz-neu/3609532925-223-4989",
+   "title": "DEPO Mercedes W124 Rückleuchte links Rot/Schwarz NEU",
+   "price": 35,
+   "location": "56288 Kastellaun",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a4/a4fd0835-e477-4364-a84b-aa9c8abdb3a1?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Direkt kaufen",
+     "Versand möglich"
+    ]
+   },
+   "text": "Ich verkaufe hier eine neue und unbenutzte linke Rückleuchte (Fahrerseite) in der beliebten... · Direkt kaufen · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-28",
+   "price_prev": null,
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
+   "id": "ka_3608648978",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchten-komplett-links-und-rechts/3608648978-223-8832",
+   "title": "Mercedes W124 Rückleuchten komplett links und rechts",
+   "price": 99,
+   "location": "73488 Ellenberg",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ce/cee4d875-db79-4203-9179-6497951dff66?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Hier wird aus einem alten Lagerbestand und einer Lagerauflösung folgender Artikel... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-28",
+   "price_prev": null,
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
+   "id": "mp_m2481493392",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2481493392-nos-bekleding-achterzijde-achterbank-mercedes-w124-t-model-s",
+   "title": "NOS bekleding achterzijde achterbank Mercedes W124 T-model S",
+   "price": 50,
+   "location": "Schagen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/20438fa7-426f-465b-beff-08ee4e4de560?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2913,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Nos bekleding achterzijde achterbank mercedes w124 t-model s124 nos bekleding achterzijde achterbank rechts zwart voor mercedes-benz w124 t-model s124 dit onderdeel is een nieuw en origineel mercedes-benz onderdeel uit oude voorraad. Origineel onderd...",
+   "onderdelen": [
+    "beplanking-achterscherm"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-28",
+   "price_prev": null,
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
+   "id": "mp_m2481493390",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2481493390-nos-bekleding-achterzijde-achterbank-mercedes-w124-t-model-s",
+   "title": "NOS bekleding achterzijde achterbank Mercedes W124 T-model S",
+   "price": 120,
+   "location": "Schagen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2dc46dad-8ffa-4ac8-8b5f-be41a138bc17?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2913,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Nos bekleding achterzijde achterbank mercedes w124 t-model s124 nos bekleding achterzijde achterbank l+r zwart voor mercedes-benz w124 t-model s124 dit onderdeel is een nieuw en origineel mercedes-benz onderdeel uit oude voorraad. Origineel onderdeel...",
+   "onderdelen": [
+    "beplanking-achterscherm"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-28",
+   "price_prev": null,
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
+   "id": "mp_m2481296719",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/overige-auto-onderdelen/m2481296719-partij-mercedes-w124-onderdelen-nieuw-dorpels-l-r",
+   "title": "Partij Mercedes W124 onderdelen nieuw, dorpels L+R",
+   "price": 297,
+   "location": "Stiens",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/55faa37c-e002-4e58-965e-9f5505287847?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2922,
+    "priceType": "MIN_BID",
+    "gearbox": null
+   },
+   "text": "Partij nieuwe mercedes-benz w124 onderdelen te koop, in één koop. Bijna alles nieuw en ongebruikt in de verpakking, zie de foto's. In de partij: - dorpels links en rechts, nieuw plaatwerk - 4x bosch injecteur 0 437 502 047 met 4 messing injec...",
+   "onderdelen": [
+    "dorpelbekleding"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-28",
+   "price_prev": null,
+   "last_seen": "2026-12-28",
+   "active": true
+  },
+  {
    "id": "ka_3608448156",
    "source": "Kleinanzeigen",
    "country": "DE",
@@ -155,7 +276,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -164,7 +285,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/w124-rueckleuchten-heckleuchten-komplett-ruecklichter-original/3608016345-223-3408",
    "title": "W124 Rückleuchten Heckleuchten komplett Rücklichter original",
-   "price": 80,
+   "price": 70,
    "location": "12105 Tempelhof",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/5383250c-c72a-4f70-829b-b948469b192c?rule=$_59.AUTO",
    "attrs": {
@@ -178,8 +299,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
-   "price_prev": null,
-   "last_seen": "2026-12-27",
+   "price_prev": 80,
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -201,7 +322,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -225,7 +346,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -249,7 +370,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -273,7 +394,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -297,7 +418,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-26",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -321,7 +442,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-26",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -345,7 +466,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -367,7 +488,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -391,7 +512,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -415,7 +536,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -439,7 +560,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-24",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -464,7 +585,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-23",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -488,7 +609,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-23",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -512,31 +633,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-23",
    "price_prev": null,
-   "last_seen": "2026-12-27",
-   "active": true
-  },
-  {
-   "id": "ka_3605484119",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/original-hella-rueckleuchten-set-links-rechts-w-124-c-124-a-124/3605484119-223-966",
-   "title": "Original Hella Rückleuchten Set Links + Rechts W 124 C 124 A 124",
-   "price": 115,
-   "location": "51109 Köln Brück",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48c33569-c5dd-49a5-af45-29a854c3c42e?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Zum Verkauf steht ein originales Paar Heckleuchten (links und rechts) des Herstellers HELLA für die... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-22",
-   "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -545,7 +642,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-rueckleuchten/3605445230-223-16518",
    "title": "Mercedes-Benz w124 Rückleuchten",
-   "price": 160,
+   "price": 180,
    "location": "19061 Krebsförden",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/28/28a33685-b4c8-402a-b41d-018c5c14d7e7?rule=$_59.AUTO",
    "attrs": {
@@ -557,8 +654,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-22",
-   "price_prev": 180,
-   "last_seen": "2026-12-27",
+   "price_prev": 160,
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -582,7 +679,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-22",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -606,7 +703,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-22",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -630,7 +727,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-22",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -639,7 +736,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/w124-fifft-inpro-karton-verpackung-schwarz-rueckleuchten/3604372184-223-3408",
    "title": "W124 Fifft Inpro Karton Verpackung schwarz Rückleuchten",
-   "price": 148,
+   "price": 145,
    "location": "12105 Tempelhof",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81ded0dc-11bf-43fc-9feb-f0c6342746f9?rule=$_59.AUTO",
    "attrs": {
@@ -653,8 +750,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
-   "price_prev": 160,
-   "last_seen": "2026-12-27",
+   "price_prev": 148,
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -663,7 +760,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/w124-neu-rueckleuchte-aric-heckleuchte-schwarz-rot-mopf2-124/3604363365-223-3408",
    "title": "W124 NEU Rückleuchte ARIC Heckleuchte schwarz rot Mopf2 124",
-   "price": 94,
+   "price": 93,
    "location": "12105 Tempelhof",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/89/89eb76c1-fe58-4472-b3cf-8e81eaf2e3ff?rule=$_59.AUTO",
    "attrs": {
@@ -677,8 +774,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
-   "price_prev": 95,
-   "last_seen": "2026-12-27",
+   "price_prev": 94,
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -703,7 +800,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -727,7 +824,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -751,15 +848,15 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
    "id": "mp_m2479201266",
    "source": "Marktplaats",
    "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479201266-w124-achterlichten-2-x-knipperlichten-orgineel",
-   "title": "W124 achterlichten, 2 x knipperlichten orgineel",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479201266-w124-achterlichten-2-x-knipperlichten-origineel",
+   "title": "W124 achterlichten, 2 x knipperlichten origineel",
    "price": null,
    "location": "Leiden",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/07d07cf7-7e6c-41d6-bb4d-8c5e18eea204?rule=ecg_mp_eps$_82.jpg",
@@ -775,7 +872,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -799,7 +896,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -823,31 +920,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
-   "active": true
-  },
-  {
-   "id": "ka_3602061116",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-original-rueckleuchten/3602061116-223-1843",
-   "title": "Mercedes W124 Original Rückleuchten",
-   "price": 120,
-   "location": "59555 Lippstadt",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96b0256b-dc79-4094-9c56-cb65060b702d?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Hiermit biete ich originale Rückleuchten Satz für MB w124 an. Preis gilt für beide zusammen. Viele... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-18",
-   "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -872,7 +945,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -896,7 +969,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -920,7 +993,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -944,7 +1017,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -968,7 +1041,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -992,7 +1065,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1017,7 +1090,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1041,7 +1114,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1065,7 +1138,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1089,7 +1162,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1113,7 +1186,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1137,7 +1210,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1161,7 +1234,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1183,7 +1256,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1192,7 +1265,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/2x-rueckleuchte-links-fuer-mercedes-w124/3599001195-223-14058",
    "title": "2x Rückleuchte links für Mercedes W124",
-   "price": 40,
+   "price": 35,
    "location": "60433 Dornbusch",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c29edec9-1b4e-4f4f-99bd-b3ba8d9f8f2e?rule=$_59.AUTO",
    "attrs": {
@@ -1206,8 +1279,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
-   "price_prev": 45,
-   "last_seen": "2026-12-27",
+   "price_prev": 40,
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1232,29 +1305,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-11",
    "price_prev": null,
-   "last_seen": "2026-12-27",
-   "active": true
-  },
-  {
-   "id": "ka_1691153115",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/rueckleuchten-w124-rechts-links/1691153115-223-1857",
-   "title": "Rückleuchten W124 rechts / links",
-   "price": 90,
-   "location": "40721 Hilden",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/0032bec6-aa6a-4049-983a-f4f886e1c8c0?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Rückleuchten W124 rechts und links Nichtraucherhaushalt Viele Spielsachen und Kinderkleidung,...",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-12-11",
-   "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1278,7 +1329,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-10",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1302,7 +1353,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1326,7 +1377,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1350,7 +1401,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-25",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1375,7 +1426,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-25",
    "price_prev": 25,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1399,7 +1450,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-25",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1423,7 +1474,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-24",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1447,7 +1498,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-23",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1471,7 +1522,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1495,7 +1546,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1519,7 +1570,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1543,7 +1594,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1568,7 +1619,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": 60,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1592,7 +1643,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1617,7 +1668,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": 60,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1641,7 +1692,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": 120,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1665,7 +1716,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1689,7 +1740,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1713,7 +1764,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1737,7 +1788,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1759,7 +1810,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1783,7 +1834,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1807,7 +1858,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1831,7 +1882,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1855,7 +1906,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1879,7 +1930,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1903,7 +1954,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1927,7 +1978,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1952,7 +2003,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -1976,7 +2027,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2000,7 +2051,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2024,7 +2075,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2048,7 +2099,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2072,7 +2123,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": 80,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2096,7 +2147,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2120,7 +2171,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2144,7 +2195,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2164,7 +2215,7 @@
    "source_module": "w124board",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2184,7 +2235,7 @@
    "source_module": "w124board",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2208,7 +2259,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2232,7 +2283,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2257,7 +2308,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-09",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2281,7 +2332,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-02",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2303,7 +2354,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-31",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2325,7 +2376,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-29",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2349,7 +2400,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2373,7 +2424,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2397,7 +2448,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2421,7 +2472,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2445,7 +2496,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2469,7 +2520,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2493,7 +2544,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2517,7 +2568,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2541,7 +2592,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2563,7 +2614,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": 60,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2588,7 +2639,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2611,7 +2662,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2633,7 +2684,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2657,7 +2708,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2682,7 +2733,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2707,7 +2758,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "active": true
   },
   {
@@ -2756,6 +2807,30 @@
    "first_seen": "2026-12-23",
    "price_prev": null,
    "last_seen": "2026-12-25",
+   "active": false
+  },
+  {
+   "id": "ka_3605484119",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/original-hella-rueckleuchten-set-links-rechts-w-124-c-124-a-124/3605484119-223-966",
+   "title": "Original Hella Rückleuchten Set Links + Rechts W 124 C 124 A 124",
+   "price": 115,
+   "location": "51109 Köln Brück",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48c33569-c5dd-49a5-af45-29a854c3c42e?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Zum Verkauf steht ein originales Paar Heckleuchten (links und rechts) des Herstellers HELLA für die... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-22",
+   "price_prev": null,
+   "last_seen": "2026-12-27",
    "active": false
   },
   {
@@ -2850,6 +2925,30 @@
    "first_seen": "2026-12-19",
    "price_prev": null,
    "last_seen": "2026-12-19",
+   "active": false
+  },
+  {
+   "id": "ka_3602061116",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-original-rueckleuchten/3602061116-223-1843",
+   "title": "Mercedes W124 Original Rückleuchten",
+   "price": 120,
+   "location": "59555 Lippstadt",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/96/96b0256b-dc79-4094-9c56-cb65060b702d?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Hiermit biete ich originale Rückleuchten Satz für MB w124 an. Preis gilt für beide zusammen. Viele... · Versand möglich",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-27",
    "active": false
   },
   {
@@ -3256,6 +3355,28 @@
    "first_seen": "2026-12-12",
    "price_prev": 599,
    "last_seen": "2026-12-21",
+   "active": false
+  },
+  {
+   "id": "ka_1691153115",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/rueckleuchten-w124-rechts-links/1691153115-223-1857",
+   "title": "Rückleuchten W124 rechts / links",
+   "price": 90,
+   "location": "40721 Hilden",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/0032bec6-aa6a-4049-983a-f4f886e1c8c0?rule=$_59.AUTO",
+   "attrs": {
+    "tags": []
+   },
+   "text": "Rückleuchten W124 rechts und links Nichtraucherhaushalt Viele Spielsachen und Kinderkleidung,...",
+   "onderdelen": [
+    "linker-achterlicht-met-reflector"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-11",
+   "price_prev": null,
+   "last_seen": "2026-12-27",
    "active": false
   },
   {
@@ -4094,31 +4215,6 @@
    "active": false
   },
   {
-   "id": "ka_3579984480",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-rueckleuchten-links-rechts-a1248200264-a1248200164/3579984480-223-9513",
-   "title": "Mercedes W124 Rückleuchten links & rechts A1248200264 A1248200164",
-   "price": 54,
-   "location": "22113 Oststeinbek",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7af3c2b0-c026-4d88-91c7-b9227c9a8cbe?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Direkt kaufen",
-     "Versand möglich"
-    ]
-   },
-   "text": "Ich verkaufe hier ein Paar original Mercedes-Benz Rückleuchten für die rechte und linke Seite. Es... · Direkt kaufen · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-23",
-   "price_prev": 59,
-   "last_seen": "2026-11-27",
-   "active": false
-  },
-  {
    "id": "mp_m2468444676",
    "source": "Marktplaats",
    "country": "NL",
@@ -4953,37 +5049,37 @@
   {
    "module": "kleinanzeigen",
    "ok": true,
-   "found": 146,
-   "matched": 86,
+   "found": 145,
+   "matched": 85,
    "error": null,
    "name": "Kleinanzeigen",
    "country": "DE",
-   "secs": 38,
-   "last_run": "2026-12-27T11:23:28+00:00",
-   "last_ok": "2026-12-27T11:23:28+00:00"
+   "secs": 39,
+   "last_run": "2026-12-28T13:36:51+00:00",
+   "last_ok": "2026-12-28T13:36:51+00:00"
   },
   {
    "module": "marktplaats",
    "ok": true,
-   "found": 126,
-   "matched": 20,
+   "found": 125,
+   "matched": 23,
    "error": null,
    "name": "Marktplaats",
    "country": "NL",
-   "secs": 28,
-   "last_run": "2026-12-27T11:23:57+00:00",
-   "last_ok": "2026-12-27T11:23:57+00:00"
+   "secs": 26,
+   "last_run": "2026-12-28T13:37:16+00:00",
+   "last_ok": "2026-12-28T13:37:16+00:00"
   },
   {
    "module": "mercedesforum",
    "ok": false,
    "found": 0,
    "matched": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mercedesforum.nl', port=443): Max retries exceeded with url: /forum/viewforum.php?f=49&start=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mercedesforum.nl', port=443) at 0x7fc2acff7740>, 'Connection to www.mercedesforum.nl timed out. (conn",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mercedesforum.nl', port=443): Max retries exceeded with url: /forum/viewforum.php?f=49&start=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mercedesforum.nl', port=443) at 0x7f9fd99bdd60>, 'Connection to www.mercedesforum.nl timed out. (conn",
    "name": "MercedesForum.nl",
    "country": "NL",
-   "secs": 167,
-   "last_run": "2026-12-27T11:26:44+00:00",
+   "secs": 171,
+   "last_run": "2026-12-28T13:40:07+00:00",
    "last_ok": "2026-12-26T11:14:28+00:00"
   },
   {
@@ -4995,8 +5091,8 @@
    "name": "W124-Board.de",
    "country": "DE",
    "secs": 6,
-   "last_run": "2026-12-27T11:26:50+00:00",
-   "last_ok": "2026-12-27T11:26:50+00:00"
+   "last_run": "2026-12-28T13:40:13+00:00",
+   "last_ok": "2026-12-28T13:40:13+00:00"
   }
  ]
 }
