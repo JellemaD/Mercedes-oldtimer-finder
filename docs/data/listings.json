@@ -2819,10 +2819,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 1.2,
+   "prijs": 1.1,
    "bouwjaar": 6.0
   },
-  "score": 58.8,
+  "score": 58.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -7337,10 +7337,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 3.9,
-   "prijs": 7.7,
+   "prijs": 7.6,
    "bouwjaar": 4.8
   },
-  "score": 60.8,
+  "score": 60.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -7761,10 +7761,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 1.2,
+   "prijs": 1.1,
    "bouwjaar": 6.0
   },
-  "score": 58.8,
+  "score": 58.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -10710,10 +10710,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 1.2,
+   "prijs": 1.1,
    "bouwjaar": 6.0
   },
-  "score": 58.8,
+  "score": 58.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -11115,10 +11115,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.2,
-   "prijs": 1.2,
+   "prijs": 1.1,
    "bouwjaar": 6.0
   },
-  "score": 58.8,
+  "score": 58.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15123,72 +15123,6 @@
   "rust": null
  },
  {
-  "id": "cargr_58326006",
-  "source": "car.gr",
-  "country": "GR",
-  "url": "https://www.car.gr/classifieds/cars/view/58326006-mercedes-benz-230",
-  "title": "Mercedes-Benz 230 1985 CE",
-  "price": 11800,
-  "year": 1985,
-  "mileage": 160000,
-  "location": "ΨΥΧΙΚΟ Ν. ΑΤΤΙΚΗΣ 15452",
-  "image": "https://static.car.gr/58326006_0_n.jpg",
-  "images": [
-   "https://static.car.gr/58326006_0_n.jpg"
-  ],
-  "series": "W124",
-  "model": "230",
-  "fuel": "benzine",
-  "cyl": 4,
-  "lpg_score": 2,
-  "has_lpg": false,
-  "year_known": true,
-  "maybe_w123": true,
-  "gearbox": "automaat",
-  "signals_good": [],
-  "signals_bad": [],
-  "source_module": "car_gr",
-  "price_prev": 12900,
-  "first_seen": "2026-11-26",
-  "last_seen": "2026-12-23",
-  "active": true,
-  "dup_of": null,
-  "also_on": [],
-  "trip": {
-   "fuel": "benzine",
-   "l100": 10.5,
-   "toll": {
-    "km": 2661,
-    "fuel_cost": 615,
-    "toll": 90,
-    "cost": 705,
-    "hours": 28.0
-   },
-   "free": {
-    "km": 3061,
-    "fuel_cost": 707,
-    "toll": 0,
-    "cost": 707,
-    "hours": 47.1
-   }
-  },
-  "trip_cost": 705,
-  "punten": {
-   "roest": 24.0,
-   "motor": 14.4,
-   "staat": 6.0,
-   "km": 6.5,
-   "prijs": 0.0,
-   "bouwjaar": 4.8
-  },
-  "score": 55.7,
-  "ai_reject": false,
-  "let_op": [
-   "Mogelijk W123: check chassisnummer (WDB124… = W124)"
-  ],
-  "rust": null
- },
- {
   "id": "ka_3582924629",
   "source": "Kleinanzeigen",
   "country": "DE",
@@ -18858,7 +18792,7 @@
   "source_module": "car_gr",
   "price_prev": 18000,
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -19644,7 +19578,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -20166,7 +20100,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -22908,7 +22842,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -24166,7 +24100,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -25992,10 +25926,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.6,
-   "prijs": 6.3,
+   "prijs": 6.2,
    "bouwjaar": 6.0
   },
-  "score": 63.3,
+  "score": 63.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -27475,10 +27409,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.4,
-   "prijs": 2.1,
+   "prijs": 2.0,
    "bouwjaar": 6.0
   },
-  "score": 58.9,
+  "score": 58.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -28754,10 +28688,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 4.8,
+   "prijs": 4.7,
    "bouwjaar": 4.8
   },
-  "score": 61.9,
+  "score": 61.8,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -30458,7 +30392,7 @@
   "source_module": "car_gr",
   "price_prev": 24500,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [
@@ -30529,7 +30463,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30575,7 +30509,7 @@
   "title": "Mercedes-Benz E 260 1986 Αυτοματο A/C ΙΣΤΟΡΙΚΟ",
   "price": 11000,
   "year": 1986,
-  "mileage": 163600,
+  "mileage": 164456,
   "location": "ΠΑΤΡΑ 26332",
   "image": "https://static.car.gr/336676136_3B_n.jpg",
   "images": [
@@ -30595,7 +30529,7 @@
   "source_module": "car_gr",
   "price_prev": 12000,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30659,7 +30593,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30723,7 +30657,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30787,7 +30721,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30854,7 +30788,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30920,7 +30854,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [
@@ -30991,7 +30925,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31057,7 +30991,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31128,7 +31062,7 @@
   "source_module": "car_gr",
   "price_prev": 3000,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31192,7 +31126,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31256,7 +31190,7 @@
   "source_module": "car_gr",
   "price_prev": 9000,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31327,7 +31261,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31423,10 +31357,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 7.5,
-   "prijs": 6.4,
+   "prijs": 6.3,
    "bouwjaar": 4.8
   },
-  "score": 64.9,
+  "score": 64.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -32478,7 +32412,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-30",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -35202,10 +35136,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 2.0,
-   "prijs": 4.5,
+   "prijs": 4.4,
    "bouwjaar": 6.0
   },
-  "score": 56.9,
+  "score": 56.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -36405,10 +36339,10 @@
    "motor": 14.4,
    "staat": 7.8,
    "km": 5.6,
-   "prijs": 6.0,
+   "prijs": 5.9,
    "bouwjaar": 6.0
   },
-  "score": 63.8,
+  "score": 63.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -38330,10 +38264,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.9,
-   "prijs": 2.2,
+   "prijs": 2.1,
    "bouwjaar": 6.0
   },
-  "score": 59.5,
+  "score": 59.4,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -44974,10 +44908,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 6.9,
-   "prijs": 3.9,
+   "prijs": 3.8,
    "bouwjaar": 4.8
   },
-  "score": 60.0,
+  "score": 59.9,
   "ai_reject": false,
   "let_op": [
    "Mogelijk W123: check chassisnummer (WDB124… = W124)"
@@ -47232,6 +47166,72 @@
   }
  },
  {
+  "id": "cargr_58326006",
+  "source": "car.gr",
+  "country": "GR",
+  "url": "https://www.car.gr/classifieds/cars/view/58326006-mercedes-benz-230",
+  "title": "Mercedes-Benz 230 1985 CE",
+  "price": 11800,
+  "year": 1985,
+  "mileage": 160000,
+  "location": "ΨΥΧΙΚΟ Ν. ΑΤΤΙΚΗΣ 15452",
+  "image": "https://static.car.gr/58326006_0_n.jpg",
+  "images": [
+   "https://static.car.gr/58326006_0_n.jpg"
+  ],
+  "series": "W124",
+  "model": "230",
+  "fuel": "benzine",
+  "cyl": 4,
+  "lpg_score": 2,
+  "has_lpg": false,
+  "year_known": true,
+  "maybe_w123": true,
+  "gearbox": "automaat",
+  "signals_good": [],
+  "signals_bad": [],
+  "source_module": "car_gr",
+  "price_prev": 12900,
+  "first_seen": "2026-11-26",
+  "last_seen": "2026-12-23",
+  "active": false,
+  "dup_of": null,
+  "also_on": [],
+  "trip": {
+   "fuel": "benzine",
+   "l100": 10.5,
+   "toll": {
+    "km": 2661,
+    "fuel_cost": 615,
+    "toll": 90,
+    "cost": 705,
+    "hours": 28.0
+   },
+   "free": {
+    "km": 3061,
+    "fuel_cost": 707,
+    "toll": 0,
+    "cost": 707,
+    "hours": 47.1
+   }
+  },
+  "trip_cost": 705,
+  "punten": {
+   "roest": 24.0,
+   "motor": 14.4,
+   "staat": 6.0,
+   "km": 6.5,
+   "prijs": 0.0,
+   "bouwjaar": 4.8
+  },
+  "score": 55.7,
+  "ai_reject": false,
+  "let_op": [
+   "Mogelijk W123: check chassisnummer (WDB124… = W124)"
+  ],
+  "rust": null
+ },
+ {
   "id": "mp_m2470327821",
   "source": "Marktplaats",
   "country": "NL",
@@ -49221,10 +49221,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.6,
-   "prijs": 6.3,
+   "prijs": 6.2,
    "bouwjaar": 4.8
   },
-  "score": 60.1,
+  "score": 60.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -54811,10 +54811,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.5,
-   "prijs": 2.7,
+   "prijs": 2.6,
    "bouwjaar": 5.4
   },
-  "score": 57.0,
+  "score": 56.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -55152,10 +55152,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.8,
-   "prijs": 4.2,
+   "prijs": 4.1,
    "bouwjaar": 5.4
   },
-  "score": 58.8,
+  "score": 58.7,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -55545,10 +55545,10 @@
    "motor": 14.4,
    "staat": 9.6,
    "km": 6.6,
-   "prijs": 2.8,
+   "prijs": 2.7,
    "bouwjaar": 4.8
   },
-  "score": 62.2,
+  "score": 62.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -61908,10 +61908,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 4.7,
-   "prijs": 0.9,
+   "prijs": 0.8,
    "bouwjaar": 6.0
   },
-  "score": 56.0,
+  "score": 55.9,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -63743,10 +63743,10 @@
    "motor": 14.4,
    "staat": 6.0,
    "km": 8.4,
-   "prijs": 5.6,
+   "prijs": 5.5,
    "bouwjaar": 6.0
   },
-  "score": 64.4,
+  "score": 64.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
