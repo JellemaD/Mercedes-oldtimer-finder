@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:58:30+00:00",
+ "updated": "2026-12-30T12:10:44+00:00",
  "auto": {
   "kenteken": "57-RVV-3",
   "type": "Mercedes-Benz 250 D (W124 sedan, Mopf 0 / vormopf)",
@@ -135,6 +135,175 @@
  ],
  "treffers": [
   {
+   "id": "ka_3611035321",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/suche-bosch-einspritzpumpe-mercedes-w124-250d-om602/3611035321-223-3033",
+   "title": "Suche Bosch Einspritzpumpe Mercedes W124 250D OM602",
+   "price": null,
+   "location": "26605 Aurich",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec513eef-7455-4792-8b04-413fdb752a08?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Gesuch",
+     "Versand möglich"
+    ]
+   },
+   "text": "Moin zusammen, ich suche für meinen Mercedes W124 250D, Baujahr 1993, eine funktionstüchtige... · Gesuch · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-30",
+   "price_prev": null,
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
+   "id": "ka_3610543584",
+   "source": "Kleinanzeigen",
+   "country": "DE",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-w124-om603-bosch-einspritzpumpe-rheieneinspritzpumpe/3610543584-223-1972",
+   "title": "Mercedes W124 OM603 Bosch Einspritzpumpe Rheieneinspritzpumpe",
+   "price": 520,
+   "location": "47829 Krefeld",
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77910314-5e21-40ab-8f4e-d390fab87973?rule=$_59.AUTO",
+   "attrs": {
+    "tags": [
+     "Versand möglich"
+    ]
+   },
+   "text": "Verkaufe eine originale Bosch-Reiheneinspritzpumpe für einen Mercedes-Benz Dieselmotor. Daten vom... · Versand möglich",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "kleinanzeigen",
+   "first_seen": "2026-12-30",
+   "price_prev": null,
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
+   "id": "mp_m2482338600",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2482338600-nos-flankbeplating-voorscherm-rechts-mercedes-benz-w124",
+   "title": "NOS Flankbeplating voorscherm rechts Mercedes-Benz W124",
+   "price": 100,
+   "location": "Schagen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/99969403-97a7-4c2c-aa6d-95c21113f868?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2909,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Nos flankbeplating voorscherm rechts mercedes-benz w124 nos flankbeplating voorscherm rechts mercedes-benz w124 rioblau dit onderdeel is een nieuw en origineel mercedes-benz onderdeel uit oude voorraad. Origineel onderdeelnummer: a1246901440 5309 / a...",
+   "onderdelen": [
+    "beplanking-voorspatbord"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-30",
+   "price_prev": null,
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
+   "id": "mp_m2482336167",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2482336167-nos-bekleding-achterste-stijl-zwart-mercedes-benz-w124-kombi",
+   "title": "NOS bekleding achterste stijl zwart Mercedes-Benz W124 Kombi",
+   "price": 35,
+   "location": "Schagen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/50575e75-e935-4578-b03e-b1b4b71b1324?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2913,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Nos bekleding achterste stijl zwart mercedes-benz w124 kombi nos bekleding achterste stijl links zwart mercedes-benz w124 kombi dit onderdeel is een nieuw en origineel mercedes-benz onderdeel uit oude voorraad. Origineel onderdeelnummer: a1246901525 ...",
+   "onderdelen": [
+    "beplanking-achterscherm"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-30",
+   "price_prev": null,
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
+   "id": "mp_m2482336399",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2482336399-nos-bekleding-achterklep-grijs-voor-mercedes-w124-t-model",
+   "title": "NOS bekleding achterklep grijs voor Mercedes W124 T-model",
+   "price": 175,
+   "location": "Schagen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d453790d-2e10-4f7e-9477-2d794966ae4b?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2913,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Nos bekleding achterklep grijs voor mercedes w124 t-model nos bekleding achterklep grijs voor mercedes-benz w124 t-model dit onderdeel is een nieuw en origineel mercedes-benz onderdeel uit oude voorraad. Origineel onderdeelnummer: a1247400070 7144 on...",
+   "onderdelen": [
+    "beplanking-achterscherm"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-30",
+   "price_prev": null,
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
+   "id": "mp_m2482344431",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2482344431-complete-300-diesel-motor-om603-912-met-5-bak-voor-w124",
+   "title": "Complete 300 diesel Motor om603.912 met 5-bak voor w124",
+   "price": 2000,
+   "location": "Someren",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6c910257-b92f-4a05-b083-91f03ba2df1a?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2915,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Complete 300 diesel motor om603.912 Met 5-bak voor w124 motor compleet met brandstofpomp en handgeschakelde versnellingsbak. Met inlevering oude motor interesse in dit product? Bestel het online in de webshop! Mogelijkheden voor afhalen en bezorgen b...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-30",
+   "price_prev": null,
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
+   "id": "mp_m2482259353",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2482259353-motorblok-mercedes-w124-kombi-300td-om603-met-brandstofpomp",
+   "title": "Motorblok Mercedes w124 KOMBI 300TD om603 met brandstofpomp",
+   "price": 1250,
+   "location": "Someren",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/af7aee10-3bab-44aa-a561-03f5896e577d?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2915,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Motorblok mercedes w124 kombi 300td om603 met brandstofpomp (603.912) Motor met dieselpomp en spruitstukken dit is een uitvoering met niveauregelingspomp wat de motor geschikt maakt voor een w124 stationwagen. Prijs is zonder versnellingsbak, startmo...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-30",
+   "price_prev": null,
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
    "id": "ka_3610272796",
    "source": "Kleinanzeigen",
    "country": "DE",
@@ -156,7 +325,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-29",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -180,7 +349,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-29",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -202,7 +371,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-29",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -224,7 +393,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-29",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -248,7 +417,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-29",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -273,7 +442,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-28",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -297,7 +466,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-28",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -321,7 +490,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-28",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -345,7 +514,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-28",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -369,7 +538,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-28",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -393,7 +562,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -417,7 +586,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": 80,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -439,7 +608,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -463,7 +632,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -487,31 +656,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
-   "active": true
-  },
-  {
-   "id": "mp_m2481012269",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2481012269-mercedes-benz-w124-interieur-bekleding-en-onderdelen",
-   "title": "Mercedes-Benz W124 interieur bekleding en onderdelen",
-   "price": null,
-   "location": "Haarlem",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/402119a2-4d9c-43ad-8786-066a7ca55561?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2913,
-    "priceType": "FAST_BID",
-    "gearbox": null
-   },
-   "text": "Complete set interieuronderdelen en plaatwerk voor een klassieke mercedes-benz w124. Inclusief stoffen stoelen, achterbank en diverse carrosseriedelen. Ideaal voor restauratieprojecten of als vervangingsonderdelen. Normale gebruikerssporen. Motor kap...",
-   "onderdelen": [
-    "beplanking-achterscherm"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-12-27",
-   "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -535,7 +680,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-26",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -559,7 +704,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -581,7 +726,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -605,7 +750,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -629,7 +774,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-25",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -653,7 +798,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-24",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -678,7 +823,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-23",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -702,7 +847,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-23",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -724,7 +869,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-22",
    "price_prev": 160,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -748,7 +893,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-22",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -772,7 +917,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-22",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -796,7 +941,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-22",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -820,7 +965,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
    "price_prev": 148,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -844,7 +989,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
    "price_prev": 94,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -869,7 +1014,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -893,7 +1038,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -917,7 +1062,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -941,7 +1086,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-21",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -965,7 +1110,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -989,7 +1134,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1014,7 +1159,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1038,7 +1183,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1062,7 +1207,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1086,7 +1231,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1110,7 +1255,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1134,7 +1279,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1159,7 +1304,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1183,7 +1328,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1207,7 +1352,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1231,7 +1376,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1255,31 +1400,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-18",
    "price_prev": null,
-   "last_seen": "2026-12-29",
-   "active": true
-  },
-  {
-   "id": "mp_m2471358768",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2471358768-motorblok-mercedes-w124-kombi-300td-om603-met-brandstofpomp",
-   "title": "Motorblok Mercedes w124 KOMBI 300TD om603 met brandstofpomp",
-   "price": 1250,
-   "location": "Someren",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b67724c0-27e7-4391-a459-23559fd9c10e?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2915,
-    "priceType": "FIXED",
-    "gearbox": null
-   },
-   "text": "Motorblok mercedes w124 kombi 300td om603 met brandstofpomp (603.912) Motor met dieselpomp en spruitstukken dit is een uitvoering met niveauregelingspomp wat de motor geschikt maakt voor een w124 stationwagen. Prijs is zonder versnellingsbak, startmo...",
-   "onderdelen": [
-    "dieselpomp"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-12-18",
-   "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1303,7 +1424,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1325,7 +1446,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-16",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1334,7 +1455,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/2x-rueckleuchte-links-fuer-mercedes-w124/3599001195-223-14058",
    "title": "2x Rückleuchte links für Mercedes W124",
-   "price": 35,
+   "price": 30,
    "location": "60433 Dornbusch",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c29edec9-1b4e-4f4f-99bd-b3ba8d9f8f2e?rule=$_59.AUTO",
    "attrs": {
@@ -1348,8 +1469,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-14",
-   "price_prev": 40,
-   "last_seen": "2026-12-29",
+   "price_prev": 35,
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1374,7 +1495,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-11",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1398,7 +1519,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-10",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1422,7 +1543,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1446,7 +1567,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-12-08",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1470,7 +1591,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-25",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1495,7 +1616,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-25",
    "price_prev": 25,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1519,7 +1640,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-25",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1543,7 +1664,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-24",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1567,7 +1688,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-23",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1591,7 +1712,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1615,7 +1736,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1639,7 +1760,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-22",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1663,7 +1784,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1688,7 +1809,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-21",
    "price_prev": 60,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1712,7 +1833,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1721,7 +1842,7 @@
    "country": "DE",
    "url": "https://www.kleinanzeigen.de/s-anzeige/rueckleuchten-fuer-mercedes-w124-rechts-und-links-original-hella/3574991847-223-4348",
    "title": "Rückleuchten für Mercedes W124 rechts und links original Hella",
-   "price": 50,
+   "price": 40,
    "location": "61231 Bad Nauheim",
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/475f80a3-10e3-4c12-bc46-5393f0ce3391?rule=$_59.AUTO",
    "attrs": {
@@ -1736,8 +1857,8 @@
    ],
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
-   "price_prev": 60,
-   "last_seen": "2026-12-29",
+   "price_prev": 50,
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1761,7 +1882,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": 120,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1785,7 +1906,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1809,7 +1930,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1833,7 +1954,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1857,7 +1978,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1879,7 +2000,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1903,7 +2024,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1927,7 +2048,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1951,7 +2072,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1975,7 +2096,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -1999,7 +2120,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2023,7 +2144,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2047,7 +2168,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2072,7 +2193,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2096,7 +2217,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2120,7 +2241,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2144,7 +2265,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2168,7 +2289,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2192,7 +2313,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": 80,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2216,7 +2337,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2240,7 +2361,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2264,7 +2385,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2328,7 +2449,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-20",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2353,7 +2474,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-11-09",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2377,7 +2498,7 @@
    "source_module": "marktplaats",
    "first_seen": "2026-11-02",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2399,7 +2520,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-31",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2421,7 +2542,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-29",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2445,7 +2566,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2469,7 +2590,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2493,7 +2614,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2517,7 +2638,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2541,7 +2662,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2565,7 +2686,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2589,7 +2710,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2613,7 +2734,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2637,7 +2758,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2659,7 +2780,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": 60,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2684,7 +2805,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2707,7 +2828,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2729,7 +2850,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2753,7 +2874,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2778,7 +2899,7 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
   },
   {
@@ -2803,8 +2924,32 @@
    "source_module": "kleinanzeigen",
    "first_seen": "2026-10-27",
    "price_prev": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "active": true
+  },
+  {
+   "id": "mp_m2481012269",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2481012269-mercedes-benz-w124-interieur-bekleding-en-onderdelen",
+   "title": "Mercedes-Benz W124 interieur bekleding en onderdelen",
+   "price": null,
+   "location": "Haarlem",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/402119a2-4d9c-43ad-8786-066a7ca55561?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2913,
+    "priceType": "FAST_BID",
+    "gearbox": null
+   },
+   "text": "Complete set interieuronderdelen en plaatwerk voor een klassieke mercedes-benz w124. Inclusief stoffen stoelen, achterbank en diverse carrosseriedelen. Ideaal voor restauratieprojecten of als vervangingsonderdelen. Normale gebruikerssporen. Motor kap...",
+   "onderdelen": [
+    "beplanking-achterscherm"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-27",
+   "price_prev": null,
+   "last_seen": "2026-12-29",
+   "active": false
   },
   {
    "id": "ka_3607308132",
@@ -3018,6 +3163,30 @@
    "first_seen": "2026-12-19",
    "price_prev": null,
    "last_seen": "2026-12-19",
+   "active": false
+  },
+  {
+   "id": "mp_m2471358768",
+   "source": "Marktplaats",
+   "country": "NL",
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2471358768-motorblok-mercedes-w124-kombi-300td-om603-met-brandstofpomp",
+   "title": "Motorblok Mercedes w124 KOMBI 300TD om603 met brandstofpomp",
+   "price": 1250,
+   "location": "Someren",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b67724c0-27e7-4391-a459-23559fd9c10e?rule=ecg_mp_eps$_82.jpg",
+   "attrs": {
+    "categoryId": 2915,
+    "priceType": "FIXED",
+    "gearbox": null
+   },
+   "text": "Motorblok mercedes w124 kombi 300td om603 met brandstofpomp (603.912) Motor met dieselpomp en spruitstukken dit is een uitvoering met niveauregelingspomp wat de motor geschikt maakt voor een w124 stationwagen. Prijs is zonder versnellingsbak, startmo...",
+   "onderdelen": [
+    "dieselpomp"
+   ],
+   "source_module": "marktplaats",
+   "first_seen": "2026-12-18",
+   "price_prev": null,
+   "last_seen": "2026-12-29",
    "active": false
   },
   {
@@ -4908,54 +5077,6 @@
    "active": false
   },
   {
-   "id": "ka_3571767915",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/mercedes-benz-w124-rueckleuchten-set/3571767915-223-1577",
-   "title": "Mercedes Benz W124 Rückleuchten Set",
-   "price": 55,
-   "location": "42349 Cronenberg",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7e8d4236-451b-41d6-927e-d70ea60a23a6?rule=$_59.AUTO",
-   "attrs": {
-    "tags": [
-     "Versand möglich"
-    ]
-   },
-   "text": "Ich biete hier zwei Rückleuchten für einen Mercedes-Benz W124 an. Die Leuchten befinden sich in... · Versand möglich",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-11-29",
-   "active": false
-  },
-  {
-   "id": "mp_m2444962187",
-   "source": "Marktplaats",
-   "country": "NL",
-   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2444962187-mercedes-w124-achterlichten-hella-zwart",
-   "title": "Mercedes w124 achterlichten hella zwart",
-   "price": null,
-   "location": "Elsloo",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e2a5398d-6106-4a13-9e95-e5c615d46f0d?rule=ecg_mp_eps$_82.jpg",
-   "attrs": {
-    "categoryId": 2921,
-    "priceType": "SEE_DESCRIPTION",
-    "gearbox": null
-   },
-   "text": "Te koop originele smoke achterlichten zwart voor w124 ophalen of verzenden whatsapp +32 456 06 17 17",
-   "onderdelen": [
-    "linker-achterlicht-met-reflector"
-   ],
-   "source_module": "marktplaats",
-   "first_seen": "2026-11-20",
-   "price_prev": null,
-   "last_seen": "2026-11-29",
-   "active": false
-  },
-  {
    "id": "ka_3553065903",
    "source": "Kleinanzeigen",
    "country": "DE",
@@ -5050,142 +5171,32 @@
    "price_prev": null,
    "last_seen": "2026-12-05",
    "active": false
-  },
-  {
-   "id": "ka_3403547426",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/orig-mercedes-w124-e-klasse-satz-schwellerverkleidung-r-l-neu/3403547426-223-8375",
-   "title": "Orig Mercedes W124 E-Klasse \" Satz Schwellerverkleidung R+L ! NEU",
-   "price": null,
-   "location": "74626 Bretzfeld",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0ae3f4a6-274a-4b2c-bf5b-f2833983b928?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Zum Verkaufen Original Längsträger Schwellerverkleidung Unten Rechts + Links für Mercedes-Benz W124...",
-   "onderdelen": [
-    "dorpelbekleding"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-10-27",
-   "price_prev": null,
-   "last_seen": "2026-11-29",
-   "active": false
-  },
-  {
-   "id": "ka_3400913115",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/origi-mercedes-w124-e-klasse-schwellerverkleidung-unten-r-l-neu/3400913115-223-8375",
-   "title": "Origi Mercedes W124 E-Klasse Schwellerverkleidung Unten R+L ! NEU",
-   "price": null,
-   "location": "74626 Bretzfeld",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/37/37535909-1693-4421-84cf-d6d102d96fdb?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Zum Verkaufen Original Längsträger Schwellerverkleidung Unten Rechts + Links für Mercedes-Benz W124...",
-   "onderdelen": [
-    "dorpelbekleding"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-10-27",
-   "price_prev": null,
-   "last_seen": "2026-11-29",
-   "active": false
-  },
-  {
-   "id": "ka_3399867610",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/origi-mercedes-w124-e-klasse-set-schwellerverkleidung-r-l-neu/3399867610-223-8375",
-   "title": "Origi Mercedes W124 E-Klasse * Set Schwellerverkleidung R+L ! NEU",
-   "price": null,
-   "location": "74626 Bretzfeld",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5ff3d2a6-efe4-442d-a0a6-0e1215a3511d?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Zum Verkaufen Original Längsträger Schwellerverkleidung Unten Rechts + Links für Mercedes-Benz W124...",
-   "onderdelen": [
-    "dorpelbekleding"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-10-27",
-   "price_prev": null,
-   "last_seen": "2026-11-29",
-   "active": false
-  },
-  {
-   "id": "ka_3399717629",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/origina-mercedes-w124-e-klasse-set-schwellerverkleidung-r-l-neu/3399717629-223-8375",
-   "title": "Origina Mercedes W124 E-Klasse Set Schwellerverkleidung R+L ! NEU",
-   "price": null,
-   "location": "74626 Bretzfeld",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d7/d77f060c-6c01-4892-b598-436279f1f143?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Zum Verkaufen Original Längsträger Schwellerverkleidung Unten Rechts + Links für Mercedes-Benz W124...",
-   "onderdelen": [
-    "dorpelbekleding"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-10-27",
-   "price_prev": null,
-   "last_seen": "2026-11-29",
-   "active": false
-  },
-  {
-   "id": "ka_3399684958",
-   "source": "Kleinanzeigen",
-   "country": "DE",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/origin-mercedes-w124-e-klasse-satz-schwellerverkleidung-r-l-neu/3399684958-223-8375",
-   "title": "Origin Mercedes W124 E-Klasse Satz Schwellerverkleidung R+L ! NEU",
-   "price": null,
-   "location": "74626 Bretzfeld",
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/25/25d15d65-6f46-4ef9-8bfb-ee4da04cc3a7?rule=$_59.AUTO",
-   "attrs": {
-    "tags": []
-   },
-   "text": "Zum Verkaufen Original Längsträger Schwellerverkleidung Unten Rechts + Links für Mercedes-Benz W124...",
-   "onderdelen": [
-    "dorpelbekleding"
-   ],
-   "source_module": "kleinanzeigen",
-   "first_seen": "2026-10-27",
-   "price_prev": null,
-   "last_seen": "2026-11-29",
-   "active": false
   }
  ],
  "bronnen": [
   {
    "module": "kleinanzeigen",
    "ok": true,
-   "found": 146,
-   "matched": 87,
+   "found": 149,
+   "matched": 89,
    "error": null,
    "name": "Kleinanzeigen",
    "country": "DE",
-   "secs": 36,
-   "last_run": "2026-12-29T12:57:56+00:00",
-   "last_ok": "2026-12-29T12:57:56+00:00"
+   "secs": 35,
+   "last_run": "2026-12-30T12:10:07+00:00",
+   "last_ok": "2026-12-30T12:10:07+00:00"
   },
   {
    "module": "marktplaats",
    "ok": true,
-   "found": 123,
-   "matched": 23,
+   "found": 122,
+   "matched": 26,
    "error": null,
    "name": "Marktplaats",
    "country": "NL",
-   "secs": 26,
-   "last_run": "2026-12-29T12:58:21+00:00",
-   "last_ok": "2026-12-29T12:58:21+00:00"
+   "secs": 28,
+   "last_run": "2026-12-30T12:10:35+00:00",
+   "last_ok": "2026-12-30T12:10:35+00:00"
   },
   {
    "module": "mercedesforum",
@@ -5195,9 +5206,9 @@
    "error": null,
    "name": "MercedesForum.nl",
    "country": "NL",
-   "secs": 6,
-   "last_run": "2026-12-29T12:58:28+00:00",
-   "last_ok": "2026-12-29T12:58:28+00:00"
+   "secs": 7,
+   "last_run": "2026-12-30T12:10:42+00:00",
+   "last_ok": "2026-12-30T12:10:42+00:00"
   },
   {
    "module": "w124board",
@@ -5208,7 +5219,7 @@
    "name": "W124-Board.de",
    "country": "DE",
    "secs": 2,
-   "last_run": "2026-12-29T12:58:30+00:00",
+   "last_run": "2026-12-30T12:10:44+00:00",
    "last_ok": "2026-12-28T13:40:13+00:00"
   }
  ]
