@@ -3279,10 +3279,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 2.0,
-   "prijs": 2.7,
+   "prijs": 2.6,
    "bouwjaar": 4.8
   },
-  "score": 59.3,
+  "score": 59.2,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -3957,10 +3957,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 7.9,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 5.4
   },
-  "score": 68.2,
+  "score": 68.1,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5241,10 +5241,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 6.0
   },
-  "score": 66.6,
+  "score": 66.5,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -5522,10 +5522,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 3.4,
-   "prijs": 0.5,
+   "prijs": 0.4,
    "bouwjaar": 5.4
   },
-  "score": 59.1,
+  "score": 59.0,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -8284,10 +8284,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 5.7,
-   "prijs": 5.0,
+   "prijs": 4.9,
    "bouwjaar": 4.2
   },
-  "score": 62.9,
+  "score": 62.8,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -15333,10 +15333,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 9.7,
-   "prijs": 3.6,
+   "prijs": 3.5,
    "bouwjaar": 6.0
   },
-  "score": 67.3,
+  "score": 67.2,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -19299,7 +19299,7 @@
   "source_module": "car_gr",
   "price_prev": 18000,
   "first_seen": "2026-11-14",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -20085,7 +20085,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -20607,7 +20607,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-11-07",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -23086,7 +23086,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-26",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -23705,10 +23705,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 8.3,
-   "prijs": 4.7,
+   "prijs": 4.6,
    "bouwjaar": 5.4
   },
-  "score": 70.4,
+  "score": 70.3,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -24339,7 +24339,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-14",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30409,7 +30409,7 @@
   "source_module": "car_gr",
   "price_prev": 24500,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [
@@ -30480,7 +30480,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30546,7 +30546,7 @@
   "source_module": "car_gr",
   "price_prev": 12000,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30610,7 +30610,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30674,7 +30674,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30738,7 +30738,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30805,7 +30805,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -30871,7 +30871,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [
@@ -30946,7 +30946,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31012,7 +31012,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31040,10 +31040,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 6.5,
-   "prijs": 6.3,
+   "prijs": 6.2,
    "bouwjaar": 5.4
   },
-  "score": 70.2,
+  "score": 70.1,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -31083,7 +31083,7 @@
   "source_module": "car_gr",
   "price_prev": 3000,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31147,7 +31147,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31189,7 +31189,7 @@
   "country": "GR",
   "url": "https://www.car.gr/classifieds/cars/view/51338346-mercedes-benz-e-250",
   "title": "Mercedes-Benz E 250 1985 Te",
-  "price": 8500,
+  "price": 8000,
   "year": 1985,
   "mileage": 135000,
   "location": "ΗΡΑΚΛΕΙΟ Ν. Ηρακλείου 71409",
@@ -31209,9 +31209,9 @@
   "signals_good": [],
   "signals_bad": [],
   "source_module": "car_gr",
-  "price_prev": 9000,
+  "price_prev": 8500,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -31239,10 +31239,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 8.8,
-   "prijs": 4.6,
+   "prijs": 5.0,
    "bouwjaar": 4.8
   },
-  "score": 70.2,
+  "score": 70.6,
   "ai_reject": false,
   "let_op": [],
   "rust": {
@@ -31282,7 +31282,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -32365,7 +32365,7 @@
   "source_module": "car_gr",
   "price_prev": null,
   "first_seen": "2026-10-12",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "active": true,
   "dup_of": null,
   "also_on": [],
@@ -36089,10 +36089,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 7.4,
-   "prijs": 4.9,
+   "prijs": 4.8,
    "bouwjaar": 6.0
   },
-  "score": 68.1,
+  "score": 68.0,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -37593,10 +37593,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 3.1,
-   "prijs": 1.1,
+   "prijs": 1.0,
    "bouwjaar": 5.4
   },
-  "score": 57.6,
+  "score": 57.5,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -41434,10 +41434,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.7,
-   "prijs": 5.8,
+   "prijs": 5.7,
    "bouwjaar": 5.4
   },
-  "score": 61.9,
+  "score": 61.8,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -41710,10 +41710,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 2.7,
-   "prijs": 5.8,
+   "prijs": 5.7,
    "bouwjaar": 5.4
   },
-  "score": 61.9,
+  "score": 61.8,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -44018,10 +44018,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 6.5,
-   "prijs": 6.1,
+   "prijs": 6.0,
    "bouwjaar": 6.0
   },
-  "score": 68.4,
+  "score": 68.3,
   "ai_reject": false,
   "let_op": [],
   "rust": null
@@ -44154,10 +44154,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 4.0,
-   "prijs": 6.9,
+   "prijs": 6.8,
    "bouwjaar": 6.0
   },
-  "score": 66.7,
+  "score": 66.6,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -48617,10 +48617,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 2.0,
-   "prijs": 2.7,
+   "prijs": 2.6,
    "bouwjaar": 4.8
   },
-  "score": 59.3,
+  "score": 59.2,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -51816,10 +51816,10 @@
    "motor": 18.0,
    "staat": 7.8,
    "km": 0.0,
-   "prijs": 5.0,
+   "prijs": 4.9,
    "bouwjaar": 5.4
   },
-  "score": 60.2,
+  "score": 60.1,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
@@ -59730,10 +59730,10 @@
    "motor": 18.0,
    "staat": 6.0,
    "km": 0.0,
-   "prijs": 6.5,
+   "prijs": 6.4,
    "bouwjaar": 6.0
   },
-  "score": 60.5,
+  "score": 60.4,
   "ai_reject": false,
   "let_op": [
    "Hoge kilometerstand"
